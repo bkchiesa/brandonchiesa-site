@@ -2664,6 +2664,19 @@
   "kind": "hamlet",
   "at": "2026-10-30"
  },
+ "parma, italy": {
+  "raw": "Parma, Italy",
+  "q": "Parma, Italy",
+  "status": "ok",
+  "lat": 44.80153,
+  "lon": 10.32798,
+  "prec": "exact",
+  "matched": "Parma, Italy",
+  "osm": "relation/43452",
+  "display": "Parma, Emilia-Romagna, Italy",
+  "kind": "city",
+  "at": "2026-11-28"
+ },
  "pasquotank county, north carolina": {
   "raw": "Pasquotank County, North Carolina",
   "q": "Pasquotank County, North Carolina",
