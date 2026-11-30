@@ -363,6 +363,19 @@
   "kind": "town",
   "at": "2026-10-30"
  },
+ "blackstone, nottoway county, virginia": {
+  "raw": "Blackstone, Nottoway Co., VA",
+  "q": "Blackstone, Nottoway County, Virginia",
+  "status": "ok",
+  "lat": 37.08043,
+  "lon": -77.99723,
+  "prec": "exact",
+  "matched": "Blackstone, Nottoway County, Virginia",
+  "osm": "relation/206894",
+  "display": "Blackstone, Nottoway County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-11-30"
+ },
  "blandford cemetery": {
   "raw": "Blandford Cemetery",
   "q": "Blandford Cemetery",
@@ -531,6 +544,19 @@
   "display": "Burkes Garden Rural Historic District, Burke's Garden, Tazewell County, Virginia, United States",
   "kind": "park",
   "at": "2026-10-30"
+ },
+ "caledonia, washington county, missouri": {
+  "raw": "Caledonia, Washington Co., MO",
+  "q": "Caledonia, Washington County, Missouri",
+  "status": "ok",
+  "lat": 37.76338,
+  "lon": -90.77291,
+  "prec": "exact",
+  "matched": "Caledonia, Washington County, Missouri",
+  "osm": "relation/141795",
+  "display": "Caledonia, Washington County, Missouri, 63631, United States",
+  "kind": "village",
+  "at": "2026-11-30"
  },
  "california": {
   "raw": "California",
@@ -752,6 +778,19 @@
   "display": "Cleveland, Cuyahoga County, Ohio, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "colonial heights, virginia": {
+  "raw": "Colonial Heights, VA",
+  "q": "Colonial Heights, Virginia",
+  "status": "ok",
+  "lat": 37.25557,
+  "lon": -77.4112,
+  "prec": "exact",
+  "matched": "Colonial Heights, Virginia",
+  "osm": "relation/206600",
+  "display": "Colonial Heights, Virginia, United States",
+  "kind": "town",
+  "at": "2026-11-30"
  },
  "columbus, ohio": {
   "raw": "Columbus, Ohio",
@@ -1286,6 +1325,19 @@
   "kind": "town",
   "at": "2026-10-18"
  },
+ "green bay, prince edward county, virginia": {
+  "raw": "Green Bay, Prince Edward Co., VA",
+  "q": "Green Bay, Prince Edward County, Virginia",
+  "status": "ok",
+  "lat": 37.13376,
+  "lon": -78.31472,
+  "prec": "exact",
+  "matched": "Green Bay, Prince Edward County, Virginia",
+  "osm": "node/157572911",
+  "display": "Green Bay, Prince Edward County, Virginia, 23942, United States",
+  "kind": "hamlet",
+  "at": "2026-11-30"
+ },
  "greenlawn cemetery, caroline county": {
   "raw": "Greenlawn Cemetery, Caroline County",
   "q": "Greenlawn Cemetery, Caroline County",
@@ -1493,6 +1545,19 @@
   "display": "Hampton, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "henderson county, north carolina": {
+  "raw": "Henderson Co., NC",
+  "q": "Henderson County, North Carolina",
+  "status": "ok",
+  "lat": 35.33891,
+  "lon": -82.46639,
+  "prec": "exact",
+  "matched": "Henderson County, North Carolina",
+  "osm": "relation/2528709",
+  "display": "Henderson County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-11-30"
  },
  "henrico county, virginia": {
   "raw": "Henrico County, Virginia",
@@ -2065,6 +2130,19 @@
   "display": "Jamestown Island, James City County, Virginia, 23081, United States",
   "kind": "island",
   "at": "2026-10-18"
+ },
+ "jarratt, virginia": {
+  "raw": "Jarratt, VA",
+  "q": "Jarratt, Virginia",
+  "status": "ok",
+  "lat": 36.81423,
+  "lon": -77.46818,
+  "prec": "exact",
+  "matched": "Jarratt, Virginia",
+  "osm": "relation/207027",
+  "display": "Jarratt, Sussex County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-11-30"
  },
  "jeffersonville district, tazewell county, virginia": {
   "raw": "Jeffersonville District, Tazewell Co., VA",
