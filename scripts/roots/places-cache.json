@@ -2560,6 +2560,32 @@
   "kind": "state",
   "at": "2026-10-18"
  },
+ "northampton co": {
+  "raw": "Northampton Co",
+  "q": "Northampton County, North Carolina",
+  "status": "ok",
+  "lat": 36.41681,
+  "lon": -77.36422,
+  "prec": "exact",
+  "matched": "Northampton County, North Carolina",
+  "osm": "relation/2528728",
+  "display": "Northampton County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-01"
+ },
+ "northampton county, north carolina": {
+  "raw": "Northampton Co., NC",
+  "q": "Northampton County, North Carolina",
+  "status": "ok",
+  "lat": 36.41681,
+  "lon": -77.36422,
+  "prec": "exact",
+  "matched": "Northampton County, North Carolina",
+  "osm": "relation/2528728",
+  "display": "Northampton County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-01"
+ },
  "northern nevada veterans memorial cemetery, fernley, nevada": {
   "raw": "Northern Nevada Veterans Memorial Cemetery, Fernley, NV",
   "q": "Northern Nevada Veterans Memorial Cemetery, Fernley, Nevada",
@@ -3085,6 +3111,19 @@
   "display": "Roanoke Rapids, Halifax County, North Carolina, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "roanoke rapids, north carolina": {
+  "raw": "Roanoke Rapids, NC",
+  "q": "Roanoke Rapids, North Carolina",
+  "status": "ok",
+  "lat": 36.4558,
+  "lon": -77.65735,
+  "prec": "exact",
+  "matched": "Roanoke Rapids, North Carolina",
+  "osm": "relation/180202",
+  "display": "Roanoke Rapids, Halifax County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-01"
  },
  "roanoke, virginia": {
   "raw": "Roanoke, Virginia",
