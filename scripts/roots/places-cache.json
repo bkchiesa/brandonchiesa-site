@@ -2092,6 +2092,19 @@
   "kind": "country",
   "at": "2026-10-18"
  },
+ "ivor, southampton county, virginia": {
+  "raw": "Ivor, Southampton Co., VA",
+  "q": "Ivor, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.90404,
+  "lon": -76.89968,
+  "prec": "exact",
+  "matched": "Ivor, Southampton County, Virginia",
+  "osm": "relation/206920",
+  "display": "Ivor, Southampton County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-02"
+ },
  "ivor, virginia": {
   "raw": "Ivor, VA",
   "q": "Ivor, Virginia",
