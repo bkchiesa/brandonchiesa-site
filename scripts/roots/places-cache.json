@@ -740,6 +740,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "chesterfield county, virginia": {
+  "raw": "Chesterfield Co., VA",
+  "q": "Chesterfield County, Virginia",
+  "status": "ok",
+  "lat": 37.386,
+  "lon": -77.57851,
+  "prec": "exact",
+  "matched": "Chesterfield County, Virginia",
+  "osm": "relation/2534172",
+  "display": "Chesterfield County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-03"
+ },
  "chowan county, north carolina": {
   "raw": "Chowan County, North Carolina",
   "q": "Chowan County, North Carolina",
@@ -2169,6 +2182,19 @@
   "display": "Tazewell County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "jerusalem district, southampton county, virginia": {
+  "raw": "Jerusalem District, Southampton Co., VA",
+  "q": "Jerusalem District, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.69594,
+  "lon": -77.1586,
+  "prec": "broader",
+  "matched": "Southampton County, Virginia",
+  "osm": "relation/2534205",
+  "display": "Southampton County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-03"
  },
  "joyner, southampton county, virginia": {
   "raw": "Joyner, Southampton Co., VA",
