@@ -740,6 +740,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "chesapeake, virginia": {
+  "raw": "Chesapeake, VA",
+  "q": "Chesapeake, Virginia",
+  "status": "ok",
+  "lat": 36.71683,
+  "lon": -76.24945,
+  "prec": "exact",
+  "matched": "Chesapeake, Virginia",
+  "osm": "relation/206671",
+  "display": "Chesapeake, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-04"
+ },
  "chesterfield county, virginia": {
   "raw": "Chesterfield Co., VA",
   "q": "Chesterfield County, Virginia",
@@ -2326,6 +2339,19 @@
   "kind": "city",
   "at": "2026-10-30"
  },
+ "lunenburg county, virginia": {
+  "raw": "Lunenburg Co., VA",
+  "q": "Lunenburg County, Virginia",
+  "status": "ok",
+  "lat": 36.94453,
+  "lon": -78.2562,
+  "prec": "exact",
+  "matched": "Lunenburg County, Virginia",
+  "osm": "relation/2534188",
+  "display": "Lunenburg County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-04"
+ },
  "lynchburg, virginia": {
   "raw": "Lynchburg, Va",
   "q": "Lynchburg, Virginia",
@@ -2429,6 +2455,19 @@
   "display": "Middle Street, Franklin, Virginia, 23851, United States",
   "kind": "residential",
   "at": "2026-10-30"
+ },
+ "midlothian, chesterfield county, virginia": {
+  "raw": "Midlothian, Chesterfield Co., VA",
+  "q": "Midlothian, Chesterfield County, Virginia",
+  "status": "ok",
+  "lat": 37.50627,
+  "lon": -77.64927,
+  "prec": "exact",
+  "matched": "Midlothian, Chesterfield County, Virginia",
+  "osm": "node/158272276",
+  "display": "Midlothian, Chesterfield County, Virginia, 23113, United States",
+  "kind": "town",
+  "at": "2026-12-04"
  },
  "mon valley hospital, pennsylvania": {
   "raw": "Mon Valley Hospital, Pennsylvania",
@@ -3059,6 +3098,19 @@
   "display": "Pittsburgh, Allegheny County, Pennsylvania, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "pope, southampton county, virginia": {
+  "raw": "Pope, Southampton Co., VA",
+  "q": "Pope, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.71959,
+  "lon": -77.16691,
+  "prec": "exact",
+  "matched": "Pope, Southampton County, Virginia",
+  "osm": "node/158483095",
+  "display": "Pope, Southampton County, Virginia, 23829, United States",
+  "kind": "hamlet",
+  "at": "2026-12-04"
  },
  "portsmouth, virginia": {
   "raw": "Portsmouth, VA",
@@ -3904,6 +3956,19 @@
   "display": "Welch, McDowell County, West Virginia, United States",
   "kind": "town",
   "at": "2026-10-30"
+ },
+ "west frankfort, franklin county, illinois": {
+  "raw": "West Frankfort, Franklin Co., IL",
+  "q": "West Frankfort, Franklin County, Illinois",
+  "status": "ok",
+  "lat": 37.89783,
+  "lon": -88.93146,
+  "prec": "exact",
+  "matched": "West Frankfort, Franklin County, Illinois",
+  "osm": "relation/126892",
+  "display": "West Frankfort, Franklin County, Illinois, 62896, United States",
+  "kind": "village",
+  "at": "2026-12-04"
  },
  "west graham, tazewell county, virginia": {
   "raw": "West Graham, Tazewell Co., VA",
