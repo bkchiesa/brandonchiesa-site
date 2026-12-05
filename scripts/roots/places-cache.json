@@ -441,6 +441,19 @@
   "kind": "village",
   "at": "2026-10-18"
  },
+ "boykins, virginia": {
+  "raw": "Boykins, VA",
+  "q": "Boykins, Virginia",
+  "status": "ok",
+  "lat": 36.58321,
+  "lon": -77.19997,
+  "prec": "exact",
+  "matched": "Boykins, Virginia",
+  "osm": "relation/206924",
+  "display": "Boykins, Southampton County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-05"
+ },
  "braceville twp, trumbull county, ohio": {
   "raw": "Braceville Twp., Trumbull Co., Ohio",
   "q": "Braceville Twp, Trumbull County, Ohio",
@@ -2611,6 +2624,19 @@
   "display": "Newsoms, Southampton County, Virginia, United States",
   "kind": "village",
   "at": "2026-10-18"
+ },
+ "newsoms, virginia": {
+  "raw": "Newsoms, VA",
+  "q": "Newsoms, Virginia",
+  "status": "ok",
+  "lat": 36.6246,
+  "lon": -77.12469,
+  "prec": "exact",
+  "matched": "Newsoms, Virginia",
+  "osm": "relation/206919",
+  "display": "Newsoms, Southampton County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-05"
  },
  "norfolk, virginia": {
   "raw": "Norfolk, Virginia",
