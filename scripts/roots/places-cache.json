@@ -571,6 +571,19 @@
   "kind": "park",
   "at": "2026-10-30"
  },
+ "calatia / roanoke rapids, north carolina": {
+  "raw": "Calatia / Roanoke Rapids, NC",
+  "q": "Roanoke Rapids, North Carolina",
+  "status": "ok",
+  "lat": 36.4558,
+  "lon": -77.65735,
+  "prec": "exact",
+  "matched": "Roanoke Rapids, North Carolina",
+  "osm": "relation/180202",
+  "display": "Roanoke Rapids, Halifax County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-07"
+ },
  "caledonia, washington county, missouri": {
   "raw": "Caledonia, Washington Co., MO",
   "q": "Caledonia, Washington County, Missouri",
@@ -1597,6 +1610,19 @@
   "display": "Hampton, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "handsom, southampton county, virginia": {
+  "raw": "Handsom, Southampton Co., VA",
+  "q": "Handsom, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.64237,
+  "lon": -77.03052,
+  "prec": "exact",
+  "matched": "Handsom, Southampton County, Virginia",
+  "osm": "node/158608136",
+  "display": "Handsom, Southampton County, Virginia, 23874, United States",
+  "kind": "hamlet",
+  "at": "2026-12-07"
  },
  "henderson county, north carolina": {
   "raw": "Henderson Co., NC",
@@ -3293,6 +3319,19 @@
   "display": "Roanoke, Virginia, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "robersonville, north carolina": {
+  "raw": "Robersonville, NC",
+  "q": "Robersonville, North Carolina",
+  "status": "ok",
+  "lat": 35.82397,
+  "lon": -77.25342,
+  "prec": "exact",
+  "matched": "Robersonville, North Carolina",
+  "osm": "relation/180298",
+  "display": "Robersonville, Martin County, North Carolina, 27871, United States",
+  "kind": "village",
+  "at": "2026-12-07"
  },
  "rockville, montgomery county, maryland": {
   "raw": "Rockville, Montgomery County, Maryland",
