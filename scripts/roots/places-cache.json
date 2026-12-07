@@ -493,6 +493,19 @@
   "kind": "hamlet",
   "at": "2026-11-05"
  },
+ "brewster, new york": {
+  "raw": "Brewster, NY",
+  "q": "Brewster, New York",
+  "status": "ok",
+  "lat": 41.39439,
+  "lon": -73.61709,
+  "prec": "exact",
+  "matched": "Brewster, New York",
+  "osm": "relation/176035",
+  "display": "Village of Brewster, Town of Southeast, Putnam County, New York, United States",
+  "kind": "town",
+  "at": "2026-12-07"
+ },
  "bridgeville, allegheny, pennsylvania": {
   "raw": "Bridgeville, Allegheny, Pennsylvania",
   "q": "Bridgeville, Allegheny, Pennsylvania",
@@ -1767,6 +1780,19 @@
   "kind": "hamlet",
   "at": "2026-11-16"
  },
+ "hertford county, north carolina": {
+  "raw": "Hertford Co., NC",
+  "q": "Hertford County, North Carolina",
+  "status": "ok",
+  "lat": 36.35605,
+  "lon": -77.01151,
+  "prec": "exact",
+  "matched": "Hertford County, North Carolina",
+  "osm": "relation/1242000",
+  "display": "Hertford County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-07"
+ },
  "hibbard, madison, idaho": {
   "raw": "Hibbard, Madison, Idaho",
   "q": "Hibbard, Madison, Idaho",
@@ -2702,6 +2728,19 @@
   "display": "Northern Nevada Veterans Memorial Cemetery, 14, Fernley, Lyon County, Nevada, 89408, United States",
   "kind": "cemetery",
   "at": "2026-10-18"
+ },
+ "nottoway river at cypress bridge, southampton county, virginia": {
+  "raw": "Nottoway River at Cypress Bridge, Southampton Co., VA",
+  "q": "Nottoway River at Cypress Bridge, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.69594,
+  "lon": -77.1586,
+  "prec": "broader",
+  "matched": "Southampton County, Virginia",
+  "osm": "relation/2534205",
+  "display": "Southampton County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-07"
  },
  "oak grove united methodist church cemetery, aylor": {
   "raw": "Oak Grove UMC Cem., Aylor",
