@@ -597,6 +597,19 @@
   "kind": "hamlet",
   "at": "2026-10-30"
  },
+ "burial barn tavern cemetery, sebrell, virginia": {
+  "raw": "burial Barn Tavern Cemetery, Sebrell, VA",
+  "q": "burial Barn Tavern Cemetery, Sebrell, Virginia",
+  "status": "ok",
+  "lat": 36.78376,
+  "lon": -77.12747,
+  "prec": "broader",
+  "matched": "Sebrell, Virginia",
+  "osm": "node/158283304",
+  "display": "Sebrell, Southampton County, Virginia, United States",
+  "kind": "hamlet",
+  "at": "2026-12-14"
+ },
  "burial beechwood cemetery, boykins, southampton county, virginia": {
   "raw": "burial Beechwood Cemetery, Boykins, Southampton Co., VA",
   "q": "burial Beechwood Cemetery, Boykins, Southampton County, Virginia",
@@ -609,6 +622,19 @@
   "display": "Boykins, Southampton County, Virginia, United States",
   "kind": "village",
   "at": "2026-12-13"
+ },
+ "burial meadowbrook memorial gardens, suffolk, virginia": {
+  "raw": "burial Meadowbrook Memorial Gardens, Suffolk, VA",
+  "q": "burial Meadowbrook Memorial Gardens, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.72813,
+  "lon": -76.58347,
+  "prec": "broader",
+  "matched": "Suffolk, Virginia",
+  "osm": "relation/206528",
+  "display": "Suffolk, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-14"
  },
  "burial riverside cemetery, courtland, virginia": {
   "raw": "burial Riverside Cemetery, Courtland, VA",
@@ -1156,6 +1182,19 @@
   "kind": "town",
   "at": "2026-10-18"
  },
+ "east pavilion, franklin, virginia": {
+  "raw": "East Pavilion, Franklin, VA",
+  "q": "East Pavilion, Franklin, Virginia",
+  "status": "ok",
+  "lat": 36.67765,
+  "lon": -76.92246,
+  "prec": "broader",
+  "matched": "Franklin, Virginia",
+  "osm": "relation/3864687",
+  "display": "Franklin, Virginia, 23851, United States",
+  "kind": "town",
+  "at": "2026-12-14"
+ },
  "edenton, chowan county, north carolina": {
   "raw": "Edenton, Chowan County, North Carolina",
   "q": "Edenton, Chowan County, North Carolina",
@@ -1207,6 +1246,19 @@
   "display": "Ellis Island, Manhattan, Communipaw, Jersey City, Hudson County, New Jersey, United States",
   "kind": "islet",
   "at": "2026-10-18"
+ },
+ "elmwood cemetery, oxford, granville county, north carolina": {
+  "raw": "Elmwood Cemetery, Oxford, Granville Co., NC",
+  "q": "Elmwood Cemetery, Oxford, Granville County, North Carolina",
+  "status": "ok",
+  "lat": 36.30926,
+  "lon": -78.59846,
+  "prec": "exact",
+  "matched": "Elmwood Cemetery, Oxford, Granville County, North Carolina",
+  "osm": "way/166415371",
+  "display": "Elmwood Cemetery, Oxford, Granville County, North Carolina, United States",
+  "kind": "cemetery",
+  "at": "2026-12-14"
  },
  "emporia, greensville county, virginia": {
   "raw": "Emporia, Greensville Co., VA",
@@ -1273,6 +1325,19 @@
   "kind": "village",
   "at": "2026-10-30"
  },
+ "fairview cemetery, warrenton, warren county, north carolina": {
+  "raw": "Fairview Cemetery, Warrenton, Warren Co., NC",
+  "q": "Fairview Cemetery, Warrenton, Warren County, North Carolina",
+  "status": "ok",
+  "lat": 36.40196,
+  "lon": -78.16408,
+  "prec": "exact",
+  "matched": "Fairview Cemetery, Warrenton, Warren County, North Carolina",
+  "osm": "way/431969887",
+  "display": "Fairview Cemetery, Warrenton, Warren County, North Carolina, United States",
+  "kind": "cemetery",
+  "at": "2026-12-14"
+ },
  "falls mills, tazewell county, virginia": {
   "raw": "Falls Mills, Tazewell Co., VA",
   "q": "Falls Mills, Tazewell County, Virginia",
@@ -1311,6 +1376,19 @@
   "display": "Valmozzola, Parma, Emilia-Romagna, 43050, Italy",
   "kind": "municipality",
   "at": "2026-11-06"
+ },
+ "forest lawn cemetery, norfolk, virginia": {
+  "raw": "Forest Lawn Cemetery, Norfolk, Va",
+  "q": "Forest Lawn Cemetery, Norfolk, Virginia",
+  "status": "ok",
+  "lat": 36.92401,
+  "lon": -76.26624,
+  "prec": "exact",
+  "matched": "Forest Lawn Cemetery, Norfolk, Virginia",
+  "osm": "way/47425589",
+  "display": "Forest Lawn Cemetery, Norfolk, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-14"
  },
  "fort bragg, north carolina": {
   "raw": "Fort Bragg, North Carolina",
@@ -1493,6 +1571,32 @@
   "display": "Gates County, North Carolina, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "gatesville cemetery, gatesville, gates county, north carolina": {
+  "raw": "Gatesville Cemetery, Gatesville, Gates Co., NC",
+  "q": "Gatesville Cemetery, Gatesville, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.40412,
+  "lon": -76.75888,
+  "prec": "exact",
+  "matched": "Gatesville Cemetery, Gatesville, Gates County, North Carolina",
+  "osm": "way/1293641209",
+  "display": "Gatesville Cemetery, Gatesville, Gates County, North Carolina, United States",
+  "kind": "cemetery",
+  "at": "2026-12-14"
+ },
+ "gatesville, gates county, north carolina": {
+  "raw": "Gatesville, Gates County, North Carolina",
+  "q": "Gatesville, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.40349,
+  "lon": -76.75301,
+  "prec": "exact",
+  "matched": "Gatesville, Gates County, North Carolina",
+  "osm": "node/158549298",
+  "display": "Gatesville, Gates County, North Carolina, 27938, United States",
+  "kind": "village",
+  "at": "2026-12-14"
  },
  "georgetown university hospital, washington, dc": {
   "raw": "Georgetown University Hospital, Washington, D.C",
@@ -2222,6 +2326,19 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "home of her daughter mrs otto mangum, stem, granville county, north carolina": {
+  "raw": "home of her daughter Mrs. Otto Mangum, Stem, Granville Co., North Carolina",
+  "q": "home of her daughter Mrs. Otto Mangum, Stem, Granville County, North Carolina",
+  "status": "ok",
+  "lat": 36.19987,
+  "lon": -78.72223,
+  "prec": "broader",
+  "matched": "Stem, Granville County, North Carolina",
+  "osm": "relation/179020",
+  "display": "Stem, Granville County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-14"
+ },
  "home, boykins, southampton county, virginia": {
   "raw": "home, Boykins, Southampton Co., VA",
   "q": "Boykins, Southampton County, Virginia",
@@ -2949,6 +3066,19 @@
   "display": "Montgomery County, Maryland, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "mount hope cemetery, san diego, california": {
+  "raw": "Mount Hope Cemetery, San Diego, California",
+  "q": "Mount Hope Cemetery, San Diego, California",
+  "status": "ok",
+  "lat": 32.7089,
+  "lon": -117.11333,
+  "prec": "exact",
+  "matched": "Mount Hope Cemetery, San Diego, California",
+  "osm": "way/44501419",
+  "display": "Mount Hope Cemetery, Logan Heights, San Diego, San Diego County, California, United States",
+  "kind": "cemetery",
+  "at": "2026-12-14"
  },
  "nemours, mercer county, west virginia": {
   "raw": "Nemours, Mercer Co., WV",
@@ -3905,6 +4035,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "san diego county, california": {
+  "raw": "San Diego County, California",
+  "q": "San Diego County, California",
+  "status": "ok",
+  "lat": 32.96378,
+  "lon": -116.77063,
+  "prec": "exact",
+  "matched": "San Diego County, California",
+  "osm": "relation/396482",
+  "display": "San Diego County, California, United States",
+  "kind": "county",
+  "at": "2026-12-14"
+ },
  "san francisco, california": {
   "raw": "San Francisco, California",
   "q": "San Francisco, California",
@@ -4125,6 +4268,19 @@
   "display": "Spotsylvania County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-30"
+ },
+ "stem, granville county, north carolina": {
+  "raw": "Stem, Granville County, North Carolina",
+  "q": "Stem, Granville County, North Carolina",
+  "status": "ok",
+  "lat": 36.19987,
+  "lon": -78.72223,
+  "prec": "exact",
+  "matched": "Stem, Granville County, North Carolina",
+  "osm": "relation/179020",
+  "display": "Stem, Granville County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-14"
  },
  "suffolk, nansemond county, virginia": {
   "raw": "Suffolk, Nansemond Co., VA",
