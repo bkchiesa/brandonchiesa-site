@@ -454,6 +454,19 @@
   "kind": "town",
   "at": "2026-10-30"
  },
+ "blythewood, south carolina": {
+  "raw": "Blythewood, SC",
+  "q": "Blythewood, South Carolina",
+  "status": "ok",
+  "lat": 34.21432,
+  "lon": -80.97398,
+  "prec": "exact",
+  "matched": "Blythewood, South Carolina",
+  "osm": "relation/194078",
+  "display": "Blythewood, Richland County, South Carolina, United States",
+  "kind": "town",
+  "at": "2026-12-15"
+ },
  "bowling green, caroline county, virginia": {
   "raw": "Bowling Green, Caroline County, Virginia",
   "q": "Bowling Green, Caroline County, Virginia",
@@ -636,6 +649,19 @@
   "kind": "city",
   "at": "2026-12-14"
  },
+ "burial oakwood cemetery, richmond, virginia": {
+  "raw": "burial Oakwood Cemetery, Richmond, VA",
+  "q": "burial Oakwood Cemetery, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.53851,
+  "lon": -77.43428,
+  "prec": "broader",
+  "matched": "Richmond, Virginia",
+  "osm": "relation/3864712",
+  "display": "Richmond, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-15"
+ },
  "burial riverside cemetery, courtland, virginia": {
   "raw": "burial Riverside Cemetery, Courtland, VA",
   "q": "burial Riverside Cemetery, Courtland, Virginia",
@@ -661,6 +687,19 @@
   "display": "Sedley, Southampton County, Virginia, 23878, United States",
   "kind": "village",
   "at": "2026-12-13"
+ },
+ "burial sherwood burial park, salem, virginia": {
+  "raw": "burial Sherwood Burial Park, Salem, VA",
+  "q": "burial Sherwood Burial Park, Salem, Virginia",
+  "status": "ok",
+  "lat": 37.29353,
+  "lon": -80.03712,
+  "prec": "exact",
+  "matched": "burial Sherwood Burial Park, Salem, Virginia",
+  "osm": "way/44688741",
+  "display": "Sherwood Burial Park, Salem, Virginia, United States",
+  "kind": "park",
+  "at": "2026-12-15"
  },
  "burial southampton memorial park, southampton county, virginia": {
   "raw": "burial Southampton Memorial Park, Southampton Co., VA",
@@ -1714,6 +1753,19 @@
   "display": "Greensville County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "greenville memorial hospital, virginia": {
+  "raw": "Greenville Memorial Hospital, Virginia",
+  "q": "Greenville Memorial Hospital, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-15"
  },
  "greenville, pitt county, north carolina": {
   "raw": "Greenville, Pitt Co., NC",
@@ -4138,6 +4190,19 @@
   "display": "Sebrell, Southampton County, Virginia, United States",
   "kind": "hamlet",
   "at": "2026-10-18"
+ },
+ "sebrell, virginia": {
+  "raw": "Sebrell, VA",
+  "q": "Sebrell, Virginia",
+  "status": "ok",
+  "lat": 36.78376,
+  "lon": -77.12747,
+  "prec": "exact",
+  "matched": "Sebrell, Virginia",
+  "osm": "node/158283304",
+  "display": "Sebrell, Southampton County, Virginia, United States",
+  "kind": "hamlet",
+  "at": "2026-12-15"
  },
  "smyth county, virginia": {
   "raw": "Smyth Co., VA",
