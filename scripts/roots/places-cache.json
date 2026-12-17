@@ -285,6 +285,19 @@
   "kind": "neighbourhood",
   "at": "2026-10-30"
  },
+ "beaufort county, north carolina": {
+  "raw": "Beaufort Co., NC",
+  "q": "Beaufort County, North Carolina",
+  "status": "ok",
+  "lat": 35.46933,
+  "lon": -76.89275,
+  "prec": "exact",
+  "matched": "Beaufort County, North Carolina",
+  "osm": "relation/2528675",
+  "display": "Beaufort County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-17"
+ },
  "beauvale, nottinghamshire, england": {
   "raw": "Beauvale, Nottinghamshire, England",
   "q": "Beauvale, Nottinghamshire, England",
@@ -310,6 +323,19 @@
   "display": "Bedford County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "belhaven, beaufort county, north carolina": {
+  "raw": "Belhaven, Beaufort Co., NC",
+  "q": "Belhaven, Beaufort County, North Carolina",
+  "status": "ok",
+  "lat": 35.54017,
+  "lon": -76.62299,
+  "prec": "exact",
+  "matched": "Belhaven, Beaufort County, North Carolina",
+  "osm": "relation/179012",
+  "display": "Belhaven, Beaufort County, North Carolina, 27810, United States",
+  "kind": "town",
+  "at": "2026-12-17"
  },
  "belle vernon, fayette, pennsylvania": {
   "raw": "Belle Vernon, Fayette, Pennsylvania",
@@ -661,6 +687,19 @@
   "display": "Richmond, Virginia, United States",
   "kind": "city",
   "at": "2026-12-15"
+ },
+ "burial olive branch cemetery, portsmouth, virginia": {
+  "raw": "burial Olive Branch Cemetery, Portsmouth, VA",
+  "q": "burial Olive Branch Cemetery, Portsmouth, Virginia",
+  "status": "ok",
+  "lat": 36.83201,
+  "lon": -76.2977,
+  "prec": "broader",
+  "matched": "Portsmouth, Virginia",
+  "osm": "relation/206673",
+  "display": "Portsmouth, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-17"
  },
  "burial riverside cemetery, courtland, virginia": {
   "raw": "burial Riverside Cemetery, Courtland, VA",
@@ -1025,6 +1064,19 @@
   "display": "Columbus, Franklin County, Ohio, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "copake, new york": {
+  "raw": "Copake, N.Y",
+  "q": "Copake, New York",
+  "status": "ok",
+  "lat": 42.10356,
+  "lon": -73.54974,
+  "prec": "exact",
+  "matched": "Copake, New York",
+  "osm": "relation/3161204",
+  "display": "Town of Copake, Columbia County, New York, United States",
+  "kind": "village",
+  "at": "2026-12-17"
  },
  "corbin, caroline county, virginia": {
   "raw": "Corbin, Caroline County, Virginia",
@@ -1493,6 +1545,19 @@
   "display": "Fort Eustis, Newport News, James City County, Virginia, 23604, United States",
   "kind": "military",
   "at": "2026-10-18"
+ },
+ "fort lee": {
+  "raw": "Fort Lee",
+  "q": "Fort Lee",
+  "status": "ok",
+  "lat": 40.85093,
+  "lon": -73.97014,
+  "prec": "exact",
+  "matched": "Fort Lee",
+  "osm": "relation/170618",
+  "display": "Fort Lee, Bergen County, New Jersey, 07024, United States",
+  "kind": "town",
+  "at": "2026-12-17"
  },
  "fort monroe": {
   "raw": "Fort Monroe",
@@ -2625,6 +2690,19 @@
   "kind": "village",
   "at": "2026-11-26"
  },
+ "huntington, mass": {
+  "raw": "Huntington, Mass",
+  "q": "Huntington, Mass",
+  "status": "ok",
+  "lat": 42.23439,
+  "lon": -72.8799,
+  "prec": "exact",
+  "matched": "Huntington, Mass",
+  "osm": "relation/1839159",
+  "display": "Huntington, Hampshire County, Massachusetts, United States",
+  "kind": "village",
+  "at": "2026-12-17"
+ },
  "hustle, essex county, virginia": {
   "raw": "Hustle, Essex County, Virginia",
   "q": "Hustle, Essex County, Virginia",
@@ -3041,6 +3119,19 @@
   "kind": "village",
   "at": "2026-10-30"
  },
+ "mechanicsburg, pennsylvania": {
+  "raw": "Mechanicsburg, PA",
+  "q": "Mechanicsburg, Pennsylvania",
+  "status": "ok",
+  "lat": 40.2102,
+  "lon": -77.00473,
+  "prec": "exact",
+  "matched": "Mechanicsburg, Pennsylvania",
+  "osm": "relation/188277",
+  "display": "Mechanicsburg, Cumberland County, Pennsylvania, United States",
+  "kind": "town",
+  "at": "2026-12-17"
+ },
  "mecklenburg county, north carolina": {
   "raw": "Mecklenburg Co., NC",
   "q": "Mecklenburg County, North Carolina",
@@ -3288,6 +3379,19 @@
   "kind": "state",
   "at": "2026-10-18"
  },
+ "north east, new york": {
+  "raw": "North East, N.Y",
+  "q": "North East, New York",
+  "status": "ok",
+  "lat": 41.91676,
+  "lon": -73.56624,
+  "prec": "exact",
+  "matched": "North East, New York",
+  "osm": "relation/3232417",
+  "display": "Town of North East, Dutchess County, New York, 12546, United States",
+  "kind": "municipality",
+  "at": "2026-12-17"
+ },
  "northampton co": {
   "raw": "Northampton Co",
   "q": "Northampton County, North Carolina",
@@ -3313,6 +3417,19 @@
   "display": "Northampton County, North Carolina, United States",
   "kind": "county",
   "at": "2026-12-01"
+ },
+ "northampton, mass": {
+  "raw": "Northampton, Mass",
+  "q": "Northampton, Mass",
+  "status": "ok",
+  "lat": 42.3179,
+  "lon": -72.6311,
+  "prec": "exact",
+  "matched": "Northampton, Mass",
+  "osm": "relation/1839161",
+  "display": "Northampton, Hampshire County, Massachusetts, United States",
+  "kind": "town",
+  "at": "2026-12-17"
  },
  "northern nevada veterans memorial cemetery, fernley, nevada": {
   "raw": "Northern Nevada Veterans Memorial Cemetery, Fernley, NV",
@@ -3560,6 +3677,19 @@
   "display": "Pedro Pitts Road, Farmers Fork, Essex County, Virginia, 22436, United States",
   "kind": "tertiary",
   "at": "2026-10-24"
+ },
+ "peekskill, new york": {
+  "raw": "Peekskill, N.Y",
+  "q": "Peekskill, New York",
+  "status": "ok",
+  "lat": 41.28981,
+  "lon": -73.92049,
+  "prec": "exact",
+  "matched": "Peekskill, New York",
+  "osm": "relation/174879",
+  "display": "City of Peekskill, Westchester County, New York, 10566, United States",
+  "kind": "town",
+  "at": "2026-12-17"
  },
  "pendleton, northampton county, north carolina": {
   "raw": "Pendleton, Northampton Co., NC",
@@ -4632,6 +4762,19 @@
   "display": "Union, Hertford County, North Carolina, United States",
   "kind": "hamlet",
   "at": "2026-10-30"
+ },
+ "unionville, connecticut": {
+  "raw": "Unionville, Conn",
+  "q": "Unionville, Connecticut",
+  "status": "ok",
+  "lat": 41.75794,
+  "lon": -72.88693,
+  "prec": "exact",
+  "matched": "Unionville, Connecticut",
+  "osm": "node/158845394",
+  "display": "Unionville, Farmington, Capitol Planning Region, Connecticut, 06085, United States",
+  "kind": "suburb",
+  "at": "2026-12-17"
  },
  "valentine, brunswick county, virginia": {
   "raw": "Valentine, Brunswick Co., VA",
