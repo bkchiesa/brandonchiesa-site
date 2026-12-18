@@ -324,6 +324,19 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "belfield, greensville county, virginia": {
+  "raw": "Belfield, Greensville Co., VA",
+  "q": "Belfield, Greensville County, Virginia",
+  "status": "ok",
+  "lat": 36.71898,
+  "lon": -77.54924,
+  "prec": "exact",
+  "matched": "Belfield, Greensville County, Virginia",
+  "osm": "way/20271054",
+  "display": "Belfield Road, Greensville County, Virginia, 23847, United States",
+  "kind": "track",
+  "at": "2026-12-18"
+ },
  "belhaven, beaufort county, north carolina": {
   "raw": "Belhaven, Beaufort Co., NC",
   "q": "Belhaven, Beaufort County, North Carolina",
@@ -727,6 +740,19 @@
   "kind": "village",
   "at": "2026-12-13"
  },
+ "burial rosemont cemetery, sedley, virginia": {
+  "raw": "burial Rosemont Cemetery, Sedley, VA",
+  "q": "burial Rosemont Cemetery, Sedley, Virginia",
+  "status": "ok",
+  "lat": 36.77433,
+  "lon": -76.9844,
+  "prec": "broader",
+  "matched": "Sedley, Virginia",
+  "osm": "node/157633466",
+  "display": "Sedley, Southampton County, Virginia, 23878, United States",
+  "kind": "village",
+  "at": "2026-12-18"
+ },
  "burial sherwood burial park, salem, virginia": {
   "raw": "burial Sherwood Burial Park, Salem, VA",
   "q": "burial Sherwood Burial Park, Salem, Virginia",
@@ -844,6 +870,19 @@
   "kind": "cemetery",
   "at": "2026-10-18"
  },
+ "camden county, north carolina": {
+  "raw": "Camden Co., NC",
+  "q": "Camden County, North Carolina",
+  "status": "ok",
+  "lat": 36.31062,
+  "lon": -76.11506,
+  "prec": "exact",
+  "matched": "Camden County, North Carolina",
+  "osm": "relation/1242002",
+  "display": "Camden County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-18"
+ },
  "camp lee, virginia": {
   "raw": "Camp Lee, Virginia",
   "q": "Camp Lee, Virginia",
@@ -870,6 +909,19 @@
   "kind": "state",
   "at": "2026-10-30"
  },
+ "camp shelby, north carolina": {
+  "raw": "Camp Shelby, North Carolina",
+  "q": "Camp Shelby, North Carolina",
+  "status": "ok",
+  "lat": 35.27535,
+  "lon": -81.55345,
+  "prec": "exact",
+  "matched": "Camp Shelby, North Carolina",
+  "osm": "node/6861738707",
+  "display": "Shelby Mission Camp, 302, Sharpton Drive, Olsen Homes, Shelby, Cleveland County, North Carolina, 28152, United States",
+  "kind": "tourism",
+  "at": "2026-12-18"
+ },
  "canonsburg, washington, pennsylvania": {
   "raw": "Canonsburg, Washington, Pennsylvania",
   "q": "Canonsburg, Washington, Pennsylvania",
@@ -895,6 +947,19 @@
   "display": "Capron, Southampton County, Virginia, United States",
   "kind": "village",
   "at": "2026-10-18"
+ },
+ "capron, virginia": {
+  "raw": "Capron, VA",
+  "q": "Capron, Virginia",
+  "status": "ok",
+  "lat": 36.71098,
+  "lon": -77.19997,
+  "prec": "exact",
+  "matched": "Capron, Virginia",
+  "osm": "relation/206922",
+  "display": "Capron, Southampton County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-18"
  },
  "caroline county, virginia": {
   "raw": "Caroline County, Virginia",
@@ -1234,6 +1299,19 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "dover, new york": {
+  "raw": "Dover, N.Y",
+  "q": "Dover, New York",
+  "status": "ok",
+  "lat": 41.68944,
+  "lon": -73.58083,
+  "prec": "exact",
+  "matched": "Dover, New York",
+  "osm": "relation/3233158",
+  "display": "Town of Dover, Dutchess County, New York, United States",
+  "kind": "municipality",
+  "at": "2026-12-18"
+ },
  "drewryville, southampton county, virginia": {
   "raw": "Drewryville, Southampton Co., VA",
   "q": "Drewryville, Southampton County, Virginia",
@@ -1272,6 +1350,32 @@
   "display": "Dublin, Pulaski County, Virginia, United States",
   "kind": "town",
   "at": "2026-10-18"
+ },
+ "durham, north carolina": {
+  "raw": "Durham, NC",
+  "q": "Durham, North Carolina",
+  "status": "ok",
+  "lat": 35.99665,
+  "lon": -78.90181,
+  "prec": "exact",
+  "matched": "Durham, North Carolina",
+  "osm": "relation/179868",
+  "display": "Durham, Durham County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-18"
+ },
+ "dutchess county, new york": {
+  "raw": "Dutchess County, N.Y",
+  "q": "Dutchess County, New York",
+  "status": "ok",
+  "lat": 41.71943,
+  "lon": -73.75162,
+  "prec": "exact",
+  "matched": "Dutchess County, New York",
+  "osm": "relation/1427979",
+  "display": "Dutchess County, New York, United States",
+  "kind": "county",
+  "at": "2026-12-18"
  },
  "east pavilion, franklin, virginia": {
   "raw": "East Pavilion, Franklin, VA",
@@ -1975,6 +2079,19 @@
   "kind": "hamlet",
   "at": "2026-12-07"
  },
+ "hanover county, virginia": {
+  "raw": "Hanover Co., VA",
+  "q": "Hanover County, Virginia",
+  "status": "ok",
+  "lat": 37.74478,
+  "lon": -77.44642,
+  "prec": "exact",
+  "matched": "Hanover County, Virginia",
+  "osm": "relation/2534182",
+  "display": "Hanover County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-18"
+ },
  "henderson county, north carolina": {
   "raw": "Henderson Co., NC",
   "q": "Henderson County, North Carolina",
@@ -2248,6 +2365,19 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "hillsdale, new york": {
+  "raw": "Hillsdale, N.Y",
+  "q": "Hillsdale, New York",
+  "status": "ok",
+  "lat": 42.17898,
+  "lon": -73.52595,
+  "prec": "exact",
+  "matched": "Hillsdale, New York",
+  "osm": "relation/3161098",
+  "display": "Town of Hillsdale, Columbia County, New York, United States",
+  "kind": "village",
+  "at": "2026-12-18"
+ },
  "hilton village, newport news, virginia": {
   "raw": "Hilton Village, Newport News, VA",
   "q": "Hilton Village, Newport News, Virginia",
@@ -2286,6 +2416,19 @@
   "display": "San Siro Chiesa, Mormorola, Valmozzola, Parma, Emilia-Romagna, 43050, Italy",
   "kind": "hamlet",
   "at": "2026-11-04"
+ },
+ "his home near concord depot, virginia": {
+  "raw": "his home near Concord Depot, Virginia",
+  "q": "his home near Concord Depot, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-18"
  },
  "his house at gusaliggio, valmozzola, parma, italy": {
   "raw": "his house at Gusaliggio, Valmozzola, Parma, Italy",
@@ -3184,6 +3327,19 @@
   "kind": "town",
   "at": "2026-12-04"
  },
+ "millerton, new york": {
+  "raw": "Millerton, N.Y",
+  "q": "Millerton, New York",
+  "status": "ok",
+  "lat": 41.95383,
+  "lon": -73.51052,
+  "prec": "exact",
+  "matched": "Millerton, New York",
+  "osm": "relation/175812",
+  "display": "Village of Millerton, Town of North East, Dutchess County, New York, United States",
+  "kind": "town",
+  "at": "2026-12-18"
+ },
  "mon valley hospital, pennsylvania": {
   "raw": "Mon Valley Hospital, Pennsylvania",
   "q": "Mon Valley Hospital, Pennsylvania",
@@ -3957,6 +4113,19 @@
   "kind": "city",
   "at": "2026-10-30"
  },
+ "pittsylvania county, virginia": {
+  "raw": "Pittsylvania Co., VA",
+  "q": "Pittsylvania County, Virginia",
+  "status": "ok",
+  "lat": 36.81217,
+  "lon": -79.43641,
+  "prec": "exact",
+  "matched": "Pittsylvania County, Virginia",
+  "osm": "relation/2532631",
+  "display": "Pittsylvania County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-18"
+ },
  "pope, southampton county, virginia": {
   "raw": "Pope, Southampton Co., VA",
   "q": "Pope, Southampton County, Virginia",
@@ -4308,6 +4477,32 @@
   "kind": "hamlet",
   "at": "2026-10-30"
  },
+ "santa cruz, cal": {
+  "raw": "Santa Cruz, Cal",
+  "q": "Santa Cruz, Cal",
+  "status": "ok",
+  "lat": 37.05739,
+  "lon": -122.24824,
+  "prec": "exact",
+  "matched": "Santa Cruz, Cal",
+  "osm": "way/187993919",
+  "display": "Cal Poly Bluffs, Santa Cruz County, California, 95017, United States",
+  "kind": "cliff",
+  "at": "2026-12-18"
+ },
+ "schenevus, new york": {
+  "raw": "Schenevus, N.Y",
+  "q": "Schenevus, New York",
+  "status": "ok",
+  "lat": 42.54884,
+  "lon": -74.82138,
+  "prec": "exact",
+  "matched": "Schenevus, New York",
+  "osm": "node/158804751",
+  "display": "Schenevus, Town of Maryland, Otsego County, New York, 12155, United States",
+  "kind": "village",
+  "at": "2026-12-18"
+ },
  "sebrell, southampton county, virginia": {
   "raw": "Sebrell, Southampton Co., VA",
   "q": "Sebrell, Southampton County, Virginia",
@@ -4333,6 +4528,45 @@
   "display": "Sebrell, Southampton County, Virginia, United States",
   "kind": "hamlet",
   "at": "2026-12-15"
+ },
+ "sedley, virginia": {
+  "raw": "Sedley, VA",
+  "q": "Sedley, Virginia",
+  "status": "ok",
+  "lat": 36.77433,
+  "lon": -76.9844,
+  "prec": "exact",
+  "matched": "Sedley, Virginia",
+  "osm": "node/157633466",
+  "display": "Sedley, Southampton County, Virginia, 23878, United States",
+  "kind": "village",
+  "at": "2026-12-18"
+ },
+ "sheffield, mass": {
+  "raw": "Sheffield, Mass",
+  "q": "Sheffield, Mass",
+  "status": "ok",
+  "lat": 42.11047,
+  "lon": -73.35334,
+  "prec": "exact",
+  "matched": "Sheffield, Mass",
+  "osm": "relation/1839567",
+  "display": "Sheffield, Berkshire County, Massachusetts, United States",
+  "kind": "village",
+  "at": "2026-12-18"
+ },
+ "shelby, cleveland county, north carolina": {
+  "raw": "Shelby, Cleveland Co., NC",
+  "q": "Shelby, Cleveland County, North Carolina",
+  "status": "ok",
+  "lat": 35.29235,
+  "lon": -81.53565,
+  "prec": "exact",
+  "matched": "Shelby, Cleveland County, North Carolina",
+  "osm": "relation/178989",
+  "display": "Shelby, Cleveland County, North Carolina, 28051, United States",
+  "kind": "town",
+  "at": "2026-12-18"
  },
  "smyth county, virginia": {
   "raw": "Smyth Co., VA",
