@@ -506,6 +506,19 @@
   "kind": "town",
   "at": "2026-12-15"
  },
+ "boston, massachusetts": {
+  "raw": "Boston, Massachusetts",
+  "q": "Boston, Massachusetts",
+  "status": "ok",
+  "lat": 42.35883,
+  "lon": -71.05783,
+  "prec": "exact",
+  "matched": "Boston, Massachusetts",
+  "osm": "relation/2315704",
+  "display": "Boston, Suffolk County, Massachusetts, United States",
+  "kind": "city",
+  "at": "2026-12-22"
+ },
  "bowling green, caroline county, virginia": {
   "raw": "Bowling Green, Caroline County, Virginia",
   "q": "Bowling Green, Caroline County, Virginia",
@@ -3041,6 +3054,19 @@
   "kind": "hamlet",
   "at": "2026-10-30"
  },
+ "ipswich, massachusetts": {
+  "raw": "Ipswich, Massachusetts",
+  "q": "Ipswich, Massachusetts",
+  "status": "ok",
+  "lat": 42.67927,
+  "lon": -70.84116,
+  "prec": "exact",
+  "matched": "Ipswich, Massachusetts",
+  "osm": "relation/2379500",
+  "display": "Ipswich, Essex County, Massachusetts, 01938, United States",
+  "kind": "town",
+  "at": "2026-12-22"
+ },
  "iroquois, wyoming county, west virginia": {
   "raw": "Iroquois, Wyoming Co., WV",
   "q": "Iroquois, Wyoming County, West Virginia",
@@ -3600,6 +3626,19 @@
   "kind": "county",
   "at": "2026-12-21"
  },
+ "mosterne, dorset, england": {
+  "raw": "Mosterne, Dorset, England",
+  "q": "Mosterne, Dorset, England",
+  "status": "ok",
+  "lat": 50.79684,
+  "lon": -2.34473,
+  "prec": "broader",
+  "matched": "Dorset, England",
+  "osm": "relation/2698375",
+  "display": "Dorset, England, United Kingdom",
+  "kind": "ceremonial",
+  "at": "2026-12-22"
+ },
  "mount hope cemetery, san diego, california": {
   "raw": "Mount Hope Cemetery, San Diego, California",
   "q": "Mount Hope Cemetery, San Diego, California",
@@ -3625,6 +3664,19 @@
   "display": "Mount Riga, Town of North East, Dutchess County, New York, 12546, United States",
   "kind": "hamlet",
   "at": "2026-12-21"
+ },
+ "narragansett, rhode island": {
+  "raw": "Narragansett, Rhode Island",
+  "q": "Narragansett, Rhode Island",
+  "status": "ok",
+  "lat": 41.43256,
+  "lon": -71.45798,
+  "prec": "exact",
+  "matched": "Narragansett, Rhode Island",
+  "osm": "relation/4147360",
+  "display": "Narragansett, South County, Rhode Island, 02882, United States",
+  "kind": "town",
+  "at": "2026-12-22"
  },
  "narragansett, ri": {
   "raw": "Narragansett, R.I",
@@ -3690,6 +3742,19 @@
   "display": "New Kent County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "new london, connecticut": {
+  "raw": "New London, Connecticut",
+  "q": "New London, Connecticut",
+  "status": "ok",
+  "lat": 41.35562,
+  "lon": -72.09978,
+  "prec": "exact",
+  "matched": "New London, Connecticut",
+  "osm": "relation/4836510",
+  "display": "New London, Southeastern Connecticut Planning Region, Connecticut, 06320, United States",
+  "kind": "city",
+  "at": "2026-12-22"
  },
  "new york city, new york": {
   "raw": "New York City, NY",
@@ -4054,6 +4119,19 @@
   "display": "Orne, Normandy, Metropolitan France, France",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "ossining, westchester county, new york": {
+  "raw": "Ossining, Westchester County, New York",
+  "q": "Ossining, Westchester County, New York",
+  "status": "ok",
+  "lat": 41.16132,
+  "lon": -73.86204,
+  "prec": "exact",
+  "matched": "Ossining, Westchester County, New York",
+  "osm": "relation/174882",
+  "display": "Village of Ossining, Town of Ossining, Westchester County, New York, 10562, United States",
+  "kind": "town",
+  "at": "2026-12-22"
  },
  "our lady of pompei church, manhattan, new york city": {
   "raw": "Our Lady of Pompei church, Manhattan, New York City",
@@ -4464,6 +4542,19 @@
   "kind": "county",
   "at": "2026-12-18"
  },
+ "plainfield, connecticut": {
+  "raw": "Plainfield, Connecticut",
+  "q": "Plainfield, Connecticut",
+  "status": "ok",
+  "lat": 41.67994,
+  "lon": -71.91473,
+  "prec": "exact",
+  "matched": "Plainfield, Connecticut",
+  "osm": "relation/11052647",
+  "display": "Plainfield, Northeastern Connecticut Planning Region, Connecticut, United States",
+  "kind": "town",
+  "at": "2026-12-22"
+ },
  "plantville, connecticut": {
   "raw": "Plantville, Conn",
   "q": "Plantville, Connecticut",
@@ -4580,6 +4671,19 @@
   "display": "Richmond, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "ringstead, northamptonshire, england": {
+  "raw": "Ringstead, Northamptonshire, England",
+  "q": "Ringstead, Northamptonshire, England",
+  "status": "ok",
+  "lat": 52.36395,
+  "lon": -0.5534,
+  "prec": "exact",
+  "matched": "Ringstead, Northamptonshire, England",
+  "osm": "relation/1674654",
+  "display": "Ringstead, North Northamptonshire, England, United Kingdom",
+  "kind": "suburb",
+  "at": "2026-12-22"
  },
  "roanoke rapids hospital, halifax county, north carolina": {
   "raw": "Roanoke Rapids Hospital, Halifax Co., NC",
@@ -4886,6 +4990,19 @@
   "kind": "village",
   "at": "2026-12-18"
  },
+ "scotland": {
+  "raw": "Scotland",
+  "q": "Scotland",
+  "status": "ok",
+  "lat": 56.78611,
+  "lon": -4.11405,
+  "prec": "exact",
+  "matched": "Scotland",
+  "osm": "relation/58446",
+  "display": "Scotland, United Kingdom",
+  "kind": "state",
+  "at": "2026-12-22"
+ },
  "sebrell, southampton county, virginia": {
   "raw": "Sebrell, Southampton Co., VA",
   "q": "Sebrell, Southampton County, Virginia",
@@ -5132,6 +5249,19 @@
   "display": "Stem, Granville County, North Carolina, United States",
   "kind": "village",
   "at": "2026-12-14"
+ },
+ "stonington, connecticut": {
+  "raw": "Stonington, Connecticut",
+  "q": "Stonington, Connecticut",
+  "status": "ok",
+  "lat": 41.33593,
+  "lon": -71.9059,
+  "prec": "exact",
+  "matched": "Stonington, Connecticut",
+  "osm": "relation/11059194",
+  "display": "Stonington, Southeastern Connecticut Planning Region, Connecticut, United States",
+  "kind": "town",
+  "at": "2026-12-22"
  },
  "stony creek, sussex county, virginia": {
   "raw": "Stony Creek, Sussex Co., VA",
@@ -5549,6 +5679,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "voluntown, connecticut": {
+  "raw": "Voluntown, Connecticut",
+  "q": "Voluntown, Connecticut",
+  "status": "ok",
+  "lat": 41.57316,
+  "lon": -71.86613,
+  "prec": "exact",
+  "matched": "Voluntown, Connecticut",
+  "osm": "relation/11059196",
+  "display": "Voluntown, Northeastern Connecticut Planning Region, Connecticut, 06384, United States",
+  "kind": "village",
+  "at": "2026-12-22"
+ },
  "wakefield, virginia": {
   "raw": "Wakefield, VA",
   "q": "Wakefield, Virginia",
@@ -5704,6 +5847,19 @@
   "display": "Wexford, Pine Township, Allegheny County, Pennsylvania, 15090, United States",
   "kind": "town",
   "at": "2026-10-30"
+ },
+ "wheatland, platte county, wyoming": {
+  "raw": "Wheatland, Platte County, Wyoming",
+  "q": "Wheatland, Platte County, Wyoming",
+  "status": "ok",
+  "lat": 42.05442,
+  "lon": -104.95273,
+  "prec": "exact",
+  "matched": "Wheatland, Platte County, Wyoming",
+  "osm": "relation/252220",
+  "display": "Wheatland, Platte County, Wyoming, United States",
+  "kind": "town",
+  "at": "2026-12-22"
  },
  "williamsburg, virginia": {
   "raw": "Williamsburg, VA",
