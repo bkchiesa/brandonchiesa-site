@@ -3249,6 +3249,32 @@
   "kind": "hamlet",
   "at": "2026-10-18"
  },
+ "kenilworth, warwickshire, england": {
+  "raw": "Kenilworth, Warwickshire, England",
+  "q": "Kenilworth, Warwickshire, England",
+  "status": "ok",
+  "lat": 52.34505,
+  "lon": -1.5816,
+  "prec": "exact",
+  "matched": "Kenilworth, Warwickshire, England",
+  "osm": "relation/3383548",
+  "display": "Kenilworth, Warwick, Warwickshire, England, United Kingdom",
+  "kind": "town",
+  "at": "2026-12-23"
+ },
+ "killingworth, connecticut": {
+  "raw": "Killingworth, Connecticut",
+  "q": "Killingworth, Connecticut",
+  "status": "ok",
+  "lat": 41.35815,
+  "lon": -72.5637,
+  "prec": "exact",
+  "matched": "Killingworth, Connecticut",
+  "osm": "relation/11059422",
+  "display": "Killingworth, Lower Connecticut River Valley Planning Region, Connecticut, 06419, United States",
+  "kind": "town",
+  "at": "2026-12-23"
+ },
  "king george county, virginia": {
   "raw": "King George County, Virginia",
   "q": "King George County, Virginia",
@@ -3443,6 +3469,19 @@
   "display": "Concord, Merrimack County, New Hampshire, United States",
   "kind": "city",
   "at": "2026-12-21"
+ },
+ "marshfield, massachusetts": {
+  "raw": "Marshfield, Massachusetts",
+  "q": "Marshfield, Massachusetts",
+  "status": "ok",
+  "lat": 42.09177,
+  "lon": -70.70559,
+  "prec": "exact",
+  "matched": "Marshfield, Massachusetts",
+  "osm": "relation/2387529",
+  "display": "Marshfield, Plymouth County, Massachusetts, 02050, United States",
+  "kind": "town",
+  "at": "2026-12-23"
  },
  "mary immaculate hospital, newport news, virginia": {
   "raw": "Mary Immaculate Hospital, Newport News, Virginia",
