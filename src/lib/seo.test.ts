@@ -192,6 +192,8 @@ describe("llms.txt", () => {
     expect(llms).toContain(ABOUT_OPENER);
     expect(llms).toContain("https://brandonchiesa.com/about/");
     expect(llms).toContain("https://brandonchiesa.com/sitemap.xml");
+    expect(llms).toContain("https://brandonchiesa.com/mb/");
+    expect(llms).not.toContain("https://brandonchiesa.com/alpha-gal/");
     const summary = llms.split("\n").slice(0, 8).join("\n");
     expect(summary).not.toMatch(DASH);
   });

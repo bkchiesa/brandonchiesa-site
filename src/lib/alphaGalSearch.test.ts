@@ -7,6 +7,7 @@ import {
   dailymedSearchUrl,
 } from "../data/alphaGalMeds";
 import { ALPHA_GAL_REFERENCE_SOURCES, sourcesForMedication } from "../data/alphaGalSources";
+import { existsSync, readFileSync } from "node:fs";
 import { findAlphaGalMedById, normalizeSearchText, searchAlphaGalMeds } from "./alphaGalSearch";
 
 const DASH = /[\u2013\u2014]/;
@@ -94,6 +95,21 @@ describe("alpha-gal dataset integrity", () => {
   it("keeps visitor-facing dataset copy free of em dashes", () => {
     const blob = JSON.stringify(ALPHA_GAL_MEDS) + JSON.stringify(RISK_LABELS);
     expect(blob).not.toMatch(DASH);
+  });
+});
+
+describe("alpha-gal public route", () => {
+  it("publishes the lookup at /mb/ and no longer keeps /alpha-gal/", () => {
+    expect(existsSync("src/pages/mb.astro")).toBe(true);
+    expect(existsSync("src/pages/alpha-gal.astro")).toBe(false);
+    expect(existsSync("public/mb.html")).toBe(true);
+    expect(readFileSync("public/mb.html", "utf8")).toContain('url=/mb/');
+    const page = readFileSync("src/pages/mb.astro", "utf8");
+    const coding = readFileSync("src/pages/coding.astro", "utf8");
+    expect(page).toContain('path: "/mb/"');
+    expect(page).not.toContain("/alpha-gal/");
+    expect(coding).toContain('withBase("mb/")');
+    expect(coding).not.toContain("alpha-gal/");
   });
 });
 
