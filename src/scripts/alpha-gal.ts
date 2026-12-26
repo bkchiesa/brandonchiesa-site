@@ -7,6 +7,7 @@ import {
   type AlphaGalMed,
   type AlphaGalRisk,
 } from "../data/alphaGalMeds";
+import { sourcesForMedication } from "../data/alphaGalSources";
 import { searchAlphaGalMeds } from "../lib/alphaGalSearch";
 
 const EXAMPLES = ["Advil Liqui-Gels", "Heparin", "Armour Thyroid", "Benadryl", "Tylenol"] as const;
@@ -35,6 +36,12 @@ function cardHtml(med: AlphaGalMed): string {
     med.alternatives.length > 0
       ? `<h3>Suggested alternatives and formulation swaps</h3>${listHtml(med.alternatives)}`
       : "";
+  const sources = sourcesForMedication(med)
+    .map(
+      (source) =>
+        `<li><a class="alpha-gal-dailymed" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a></li>`,
+    )
+    .join("");
   return `<li>
     <article class="alpha-gal-card" data-risk="${med.risk}">
       <p class="alpha-gal-badge alpha-gal-badge--${med.risk}">${escapeHtml(RISK_LABELS[med.risk])}</p>
@@ -44,7 +51,8 @@ function cardHtml(med: AlphaGalMed): string {
       <p>${escapeHtml(med.explanation)}</p>
       ${concern}
       ${alternatives}
-      <p><a class="alpha-gal-dailymed" href="${dailymedSearchUrl(med.dailymedQuery)}" target="_blank" rel="noopener noreferrer">Check this product on FDA DailyMed</a></p>
+      <h3>Sources</h3>
+      <ul class="alpha-gal-sources">${sources}</ul>
     </article>
   </li>`;
 }

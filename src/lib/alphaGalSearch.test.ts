@@ -6,6 +6,7 @@ import {
   RISK_LABELS,
   dailymedSearchUrl,
 } from "../data/alphaGalMeds";
+import { ALPHA_GAL_REFERENCE_SOURCES, sourcesForMedication } from "../data/alphaGalSources";
 import { findAlphaGalMedById, normalizeSearchText, searchAlphaGalMeds } from "./alphaGalSearch";
 
 const DASH = /[\u2013\u2014]/;
@@ -17,6 +18,33 @@ describe("alpha-gal dataset integrity", () => {
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of ids) {
       expect(id).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+    }
+  });
+
+  it("labels the caution tier as Medium Risk", () => {
+    expect(RISK_LABELS.high).toMatch(/^High Risk/);
+    expect(RISK_LABELS.caution).toMatch(/^Medium Risk/);
+    expect(RISK_LABELS.low).toMatch(/^Low Risk/);
+  });
+
+  it("gives every medication labeled source links, with multiple sources for high and medium risk", () => {
+    const referenceUrls = new Set(Object.values(ALPHA_GAL_REFERENCE_SOURCES).map((source) => source.url));
+    for (const med of ALPHA_GAL_MEDS) {
+      const sources = sourcesForMedication(med);
+      expect(sources.length, med.id).toBeGreaterThanOrEqual(1);
+      if (med.risk === "high" || med.risk === "caution") {
+        expect(sources.length, med.id).toBeGreaterThanOrEqual(3);
+      }
+      const urls = sources.map((source) => source.url);
+      expect(new Set(urls).size).toBe(urls.length);
+      for (const source of sources) {
+        expect(source.label.trim().length).toBeGreaterThan(8);
+        expect(source.url.startsWith("https://")).toBe(true);
+        if (!source.url.startsWith("https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=")) {
+          expect(referenceUrls.has(source.url), `${med.id} ${source.url}`).toBe(true);
+        }
+      }
+      expect(sources.some((source) => source.url.includes("dailymed.nlm.nih.gov"))).toBe(true);
     }
   });
 

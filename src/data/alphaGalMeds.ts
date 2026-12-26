@@ -40,7 +40,7 @@ export type AlphaGalCategory = (typeof ALPHA_GAL_CATEGORIES)[number];
 
 export const RISK_LABELS: Record<AlphaGalRisk, string> = {
   high: "High Risk: Direct Mammalian Ingredient",
-  caution: "Caution: Excipient-Dependent (Verify Manufacturer/NDC)",
+  caution: "Medium Risk: Excipient-Dependent",
   low: "Low Risk: Typically Mammalian-Free",
 };
 
