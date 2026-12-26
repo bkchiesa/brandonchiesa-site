@@ -129,6 +129,19 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "alwalton, huntingdonshire, england": {
+  "raw": "Alwalton, Huntingdonshire, England",
+  "q": "Alwalton, Huntingdonshire, England",
+  "status": "ok",
+  "lat": 52.53411,
+  "lon": -0.31878,
+  "prec": "exact",
+  "matched": "Alwalton, Huntingdonshire, England",
+  "osm": "relation/1610876",
+  "display": "Alwalton, Huntingdonshire, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+  "kind": "suburb",
+  "at": "2026-12-26"
+ },
  "amelia county, virginia": {
   "raw": "Amelia Co., VA",
   "q": "Amelia County, Virginia",
@@ -883,6 +896,19 @@
   "kind": "park",
   "at": "2026-10-30"
  },
+ "burying ground at colemans station, north east, dutchess county, new york": {
+  "raw": "burying ground at Coleman's Station, North East, Dutchess County, N.Y",
+  "q": "burying ground at Coleman's Station, North East, Dutchess County, New York",
+  "status": "ok",
+  "lat": 41.91676,
+  "lon": -73.56624,
+  "prec": "broader",
+  "matched": "North East, Dutchess County, New York",
+  "osm": "relation/3232417",
+  "display": "Town of North East, Dutchess County, New York, 12546, United States",
+  "kind": "municipality",
+  "at": "2026-12-26"
+ },
  "calatia / roanoke rapids, north carolina": {
   "raw": "Calatia / Roanoke Rapids, NC",
   "q": "Roanoke Rapids, North Carolina",
@@ -1220,6 +1246,25 @@
   "display": "San Siro Chiesa, Mormorola, Valmozzola, Parma, Emilia-Romagna, 43050, Italy",
   "kind": "hamlet",
   "at": "2026-10-18"
+ },
+ "church of the blessed trinity, blythborough, suffolk": {
+  "raw": "Church of the Blessed Trinity, Blythborough, Suffolk",
+  "q": "the Blessed Trinity, Blythborough, Suffolk",
+  "status": "ok",
+  "lat": 36.72813,
+  "lon": -76.58347,
+  "prec": "broader",
+  "matched": "Suffolk",
+  "osm": "relation/206528",
+  "display": "Suffolk, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-26"
+ },
+ "church of the holy trinity, blythborough, suffolk, by her husband": {
+  "raw": "Church of the Holy Trinity, Blythborough, Suffolk, by her husband",
+  "q": "the Holy Trinity, Blythborough, Suffolk, by her husband",
+  "status": "not-found",
+  "at": "2026-12-26"
  },
  "cleveland, ohio": {
   "raw": "Cleveland, Ohio",
@@ -3132,6 +3177,19 @@
   "kind": "town",
   "at": "2026-12-22"
  },
+ "irchester, northamptonshire, england": {
+  "raw": "Irchester, Northamptonshire, England",
+  "q": "Irchester, Northamptonshire, England",
+  "status": "ok",
+  "lat": 52.28174,
+  "lon": -0.64677,
+  "prec": "exact",
+  "matched": "Irchester, Northamptonshire, England",
+  "osm": "relation/1674129",
+  "display": "Irchester, North Northamptonshire, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-26"
+ },
  "iroquois, wyoming county, west virginia": {
   "raw": "Iroquois, Wyoming Co., WV",
   "q": "Iroquois, Wyoming County, West Virginia",
@@ -4080,6 +4138,19 @@
   "display": "Northampton, Hampshire County, Massachusetts, United States",
   "kind": "town",
   "at": "2026-12-17"
+ },
+ "northampton, massachusetts": {
+  "raw": "Northampton, Massachusetts",
+  "q": "Northampton, Massachusetts",
+  "status": "ok",
+  "lat": 42.3179,
+  "lon": -72.6311,
+  "prec": "exact",
+  "matched": "Northampton, Massachusetts",
+  "osm": "relation/1839161",
+  "display": "Northampton, Hampshire County, Massachusetts, United States",
+  "kind": "town",
+  "at": "2026-12-26"
  },
  "northamptonshire, england": {
   "raw": "Northamptonshire, England",
@@ -5476,6 +5547,12 @@
   "display": "Spartanburg, Spartanburg County, South Carolina, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "spencers corner burying yard": {
+  "raw": "Spencer's Corner burying yard",
+  "q": "Spencer's Corner burying yard",
+  "status": "not-found",
+  "at": "2026-12-26"
  },
  "spotsylvania county / fredericksburg, virginia": {
   "raw": "Spotsylvania County / Fredericksburg, Virginia",
