@@ -11,8 +11,8 @@ import { findAlphaGalMedById, normalizeSearchText, searchAlphaGalMeds } from "./
 const DASH = /[\u2013\u2014]/;
 
 describe("alpha-gal dataset integrity", () => {
-  it("has a thorough starter list with unique ids", () => {
-    expect(ALPHA_GAL_MEDS.length).toBeGreaterThanOrEqual(60);
+  it("has a thorough reference list with unique ids", () => {
+    expect(ALPHA_GAL_MEDS.length).toBeGreaterThanOrEqual(350);
     const ids = ALPHA_GAL_MEDS.map((med) => med.id);
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of ids) {
@@ -25,6 +25,12 @@ describe("alpha-gal dataset integrity", () => {
       expect(ALPHA_GAL_RISKS).toContain(med.risk);
       expect(ALPHA_GAL_CATEGORIES).toContain(med.category);
       expect(RISK_LABELS[med.risk].length).toBeGreaterThan(0);
+    }
+    for (const category of ALPHA_GAL_CATEGORIES) {
+      expect(ALPHA_GAL_MEDS.some((med) => med.category === category), category).toBe(true);
+    }
+    for (const risk of ALPHA_GAL_RISKS) {
+      expect(ALPHA_GAL_MEDS.some((med) => med.risk === risk), risk).toBe(true);
     }
   });
 
@@ -77,6 +83,9 @@ describe("alpha-gal search", () => {
     expect(searchAlphaGalMeds("Erbitux")[0]?.id).toBe("cetuximab");
     expect(searchAlphaGalMeds("Z-Pak")[0]?.id).toBe("azithromycin");
     expect(searchAlphaGalMeds("SSRI").some((med) => med.drugClass.includes("SSRI"))).toBe(true);
+    expect(searchAlphaGalMeds("Ozempic")[0]?.id).toBe("semaglutide-injection");
+    expect(searchAlphaGalMeds("Humira")[0]?.id).toBe("adalimumab");
+    expect(searchAlphaGalMeds("Floseal")[0]?.risk).toBe("high");
   });
 
   it("returns partial matches while typing", () => {

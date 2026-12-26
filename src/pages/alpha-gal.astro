@@ -103,10 +103,13 @@ const examples = ["Advil Liqui-Gels", "Heparin", "Armour Thyroid", "Benadryl", "
       </details>
 
       <p class="alpha-gal-status" data-ag-status aria-live="polite">
-        {ALPHA_GAL_MEDS.length} medications in this starter list. Type a name or tap an example.
+        {ALPHA_GAL_MEDS.length} medications in this reference list. Type a name or tap an example.
       </p>
       <div data-ag-empty hidden></div>
       <ul class="alpha-gal-results" data-ag-results></ul>
+      <p class="alpha-gal-more-wrap" data-ag-more-wrap hidden>
+        <button class="alpha-gal-chip" type="button" data-ag-more>Show more matches</button>
+      </p>
     </main>
     <SiteFooter showDisclaimer />
   </LeatherPad>

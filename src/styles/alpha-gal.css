@@ -242,6 +242,10 @@ body[data-room="alpha-gal"] .site-footer,
   box-shadow: inset 0 0 0 1px rgba(181, 154, 98, 0.38);
 }
 
+.alpha-gal-more-wrap {
+  margin: 0.85rem 0 0;
+}
+
 .alpha-gal-more-filters {
   margin: 1rem 0 0;
 }

@@ -2,7 +2,7 @@
  * Alpha-gal syndrome medication lookup dataset.
  *
  * How to add or edit an entry:
- * 1. Copy an existing object in ALPHA_GAL_MEDS.
+ * 1. Copy an existing object in ALPHA_GAL_MEDS or ALPHA_GAL_MEDS_EXTRA.
  * 2. Give it a unique `id` (lowercase, hyphenated).
  * 3. Fill names, aliases, risk, explanation, and DailyMed query.
  * 4. High Risk and Caution entries must include at least one alternative.
@@ -13,6 +13,8 @@
  * medical advice. Inactive ingredients change. Always verify DailyMed and the
  * dispensing pharmacist.
  */
+
+import { ALPHA_GAL_MEDS_EXTRA } from "./alphaGalMedsExtra";
 
 export const ALPHA_GAL_RISKS = ["high", "caution", "low"] as const;
 export type AlphaGalRisk = (typeof ALPHA_GAL_RISKS)[number];
@@ -25,6 +27,11 @@ export const ALPHA_GAL_CATEGORIES = [
   "thyroid-endocrine",
   "antibiotics",
   "mental-health-neuro",
+  "respiratory",
+  "dermatology",
+  "eye-ent",
+  "hormones",
+  "oncology",
   "biologics-vaccines",
   "vitamins-supplements",
   "perioperative",
@@ -45,6 +52,11 @@ export const CATEGORY_LABELS: Record<AlphaGalCategory, string> = {
   "thyroid-endocrine": "Thyroid and endocrine",
   antibiotics: "Antibiotics",
   "mental-health-neuro": "Mental health and neuro",
+  respiratory: "Respiratory and inhalers",
+  dermatology: "Skin and topicals",
+  "eye-ent": "Eye and ENT",
+  hormones: "Hormones and urology",
+  oncology: "Cancer and biologics",
   "biologics-vaccines": "Biologics and vaccines",
   "vitamins-supplements": "Vitamins and supplements",
   perioperative: "Hospital and perioperative",
@@ -72,7 +84,7 @@ export function dailymedSearchUrl(query: string): string {
   return `${DAILYMED_SEARCH_BASE}?query=${encodeURIComponent(trimmed)}`;
 }
 
-export const ALPHA_GAL_MEDS: AlphaGalMed[] = [
+const ALPHA_GAL_MEDS_CORE: AlphaGalMed[] = [
   {
     id: "acetaminophen-tablet",
     name: "Acetaminophen tablet",
@@ -2137,3 +2149,5 @@ export const ALPHA_GAL_MEDS: AlphaGalMed[] = [
     dailymedQuery: "ondansetron injection",
   },
 ];
+
+export const ALPHA_GAL_MEDS: AlphaGalMed[] = [...ALPHA_GAL_MEDS_CORE, ...ALPHA_GAL_MEDS_EXTRA];
