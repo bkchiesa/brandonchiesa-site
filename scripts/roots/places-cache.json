@@ -688,6 +688,19 @@
   "kind": "hamlet",
   "at": "2026-12-14"
  },
+ "burial beaver dam baptist church cemetery, carrsville, isle of wight county, virginia": {
+  "raw": "burial Beaver Dam Baptist Church Cemetery, Carrsville, Isle of Wight Co., VA",
+  "q": "burial Beaver Dam Baptist Church Cemetery, Carrsville, Isle of Wight County, Virginia",
+  "status": "ok",
+  "lat": 36.71182,
+  "lon": -76.82607,
+  "prec": "broader",
+  "matched": "Carrsville, Isle of Wight County, Virginia",
+  "osm": "node/158550631",
+  "display": "Carrsville, Isle of Wight County, Virginia, 23315, United States",
+  "kind": "village",
+  "at": "2026-12-26"
+ },
  "burial beechwood cemetery, boykins, southampton county, virginia": {
   "raw": "burial Beechwood Cemetery, Boykins, Southampton Co., VA",
   "q": "burial Beechwood Cemetery, Boykins, Southampton County, Virginia",
@@ -1260,6 +1273,19 @@
   "kind": "town",
   "at": "2026-12-21"
  },
+ "connecticut": {
+  "raw": "Connecticut",
+  "q": "Connecticut",
+  "status": "ok",
+  "lat": 41.65002,
+  "lon": -72.73422,
+  "prec": "exact",
+  "matched": "Connecticut",
+  "osm": "relation/165794",
+  "display": "Connecticut, United States",
+  "kind": "state",
+  "at": "2026-12-26"
+ },
  "copake, new york": {
   "raw": "Copake, N.Y",
   "q": "Copake, New York",
@@ -1402,6 +1428,19 @@
   "display": "Dinwiddie County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-30"
+ },
+ "dorchester, england": {
+  "raw": "Dorchester, England",
+  "q": "Dorchester, England",
+  "status": "ok",
+  "lat": 50.71321,
+  "lon": -2.43712,
+  "prec": "exact",
+  "matched": "Dorchester, England",
+  "osm": "relation/5669393",
+  "display": "Dorchester, Dorset, England, United Kingdom",
+  "kind": "town",
+  "at": "2026-12-26"
  },
  "dormont, allegheny, pennsylvania": {
   "raw": "Dormont, Allegheny, Pennsylvania",
@@ -1909,6 +1948,19 @@
   "display": "Freeburn, Pike County, Kentucky, 41528, United States",
   "kind": "hamlet",
   "at": "2026-12-21"
+ },
+ "freeman, virginia": {
+  "raw": "Freeman, VA",
+  "q": "Freeman, Virginia",
+  "status": "ok",
+  "lat": 36.75487,
+  "lon": -77.69332,
+  "prec": "exact",
+  "matched": "Freeman, Virginia",
+  "osm": "node/158489458",
+  "display": "Freeman, Brunswick County, Virginia, 23856, United States",
+  "kind": "hamlet",
+  "at": "2026-12-26"
  },
  "freethorpe, norfolk, england": {
   "raw": "Freethorpe, Norfolk, England",
@@ -2546,6 +2598,19 @@
   "display": "Greensville County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "high point, north carolina": {
+  "raw": "High Point, NC",
+  "q": "High Point, North Carolina",
+  "status": "ok",
+  "lat": 35.95569,
+  "lon": -80.00532,
+  "prec": "exact",
+  "matched": "High Point, North Carolina",
+  "osm": "relation/180329",
+  "display": "High Point, Guilford County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-26"
  },
  "hillsdale, new york": {
   "raw": "Hillsdale, N.Y",
@@ -3379,6 +3444,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "little preston, preston capes, northamptonshire, england": {
+  "raw": "Little Preston, Preston Capes, Northamptonshire, England",
+  "q": "Little Preston, Preston Capes, Northamptonshire, England",
+  "status": "ok",
+  "lat": 52.18178,
+  "lon": -1.14322,
+  "prec": "exact",
+  "matched": "Little Preston, Preston Capes, Northamptonshire, England",
+  "osm": "node/242983602",
+  "display": "Little Preston, Preston Capes, West Northamptonshire, England, NN11 3TF, United Kingdom",
+  "kind": "hamlet",
+  "at": "2026-12-26"
+ },
  "littleton, north carolina": {
   "raw": "Littleton, NC",
   "q": "Littleton, North Carolina",
@@ -3430,6 +3508,19 @@
   "display": "Lynchburg, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "lynn, massachusetts": {
+  "raw": "Lynn, Massachusetts",
+  "q": "Lynn, Massachusetts",
+  "status": "ok",
+  "lat": 42.46676,
+  "lon": -70.94949,
+  "prec": "exact",
+  "matched": "Lynn, Massachusetts",
+  "osm": "relation/2372904",
+  "display": "Lynn, Essex County, Massachusetts, United States",
+  "kind": "city",
+  "at": "2026-12-26"
  },
  "madison heights, amherst county, virginia": {
   "raw": "Madison Heights, Amherst Co., VA",
@@ -3508,6 +3599,19 @@
   "display": "Maryland, United States",
   "kind": "state",
   "at": "2026-10-18"
+ },
+ "massachusetts bay": {
+  "raw": "Massachusetts Bay",
+  "q": "Massachusetts Bay",
+  "status": "ok",
+  "lat": 42.3751,
+  "lon": -70.74949,
+  "prec": "exact",
+  "matched": "Massachusetts Bay",
+  "osm": "node/368985071",
+  "display": "Massachusetts Bay, Massachusetts, United States",
+  "kind": "bay",
+  "at": "2026-12-26"
  },
  "mcmurray, peters twp, washington, pennsylvania": {
   "raw": "McMurray, Peters Twp, Washington, Pennsylvania",
@@ -3703,6 +3807,19 @@
   "display": "Mount Riga, Town of North East, Dutchess County, New York, 12546, United States",
   "kind": "hamlet",
   "at": "2026-12-21"
+ },
+ "mystic, stonington, connecticut": {
+  "raw": "Mystic, Stonington, Connecticut",
+  "q": "Mystic, Stonington, Connecticut",
+  "status": "ok",
+  "lat": 41.35424,
+  "lon": -71.9664,
+  "prec": "exact",
+  "matched": "Mystic, Stonington, Connecticut",
+  "osm": "node/158813549",
+  "display": "Mystic, Stonington, Southeastern Connecticut Planning Region, Connecticut, 06388, United States",
+  "kind": "town",
+  "at": "2026-12-26"
  },
  "narragansett, rhode island": {
   "raw": "Narragansett, Rhode Island",
@@ -3964,6 +4081,19 @@
   "kind": "town",
   "at": "2026-12-17"
  },
+ "northamptonshire, england": {
+  "raw": "Northamptonshire, England",
+  "q": "Northamptonshire, England",
+  "status": "ok",
+  "lat": 52.31061,
+  "lon": -0.86591,
+  "prec": "exact",
+  "matched": "Northamptonshire, England",
+  "osm": "relation/63375",
+  "display": "Northamptonshire, England, United Kingdom",
+  "kind": "ceremonial",
+  "at": "2026-12-26"
+ },
  "northern nevada veterans memorial cemetery, fernley, nevada": {
   "raw": "Northern Nevada Veterans Memorial Cemetery, Fernley, NV",
   "q": "Northern Nevada Veterans Memorial Cemetery, Fernley, Nevada",
@@ -4028,6 +4158,19 @@
   "display": "Norwich, Huntington, Hampshire County, Massachusetts, 01052, United States",
   "kind": "hamlet",
   "at": "2026-12-21"
+ },
+ "norwich, norfolk, england": {
+  "raw": "Norwich, Norfolk, England",
+  "q": "Norwich, Norfolk, England",
+  "status": "ok",
+  "lat": 52.62856,
+  "lon": 1.2924,
+  "prec": "exact",
+  "matched": "Norwich, Norfolk, England",
+  "osm": "relation/172506",
+  "display": "Norwich, Norfolk, England, United Kingdom",
+  "kind": "city",
+  "at": "2026-12-26"
  },
  "nottoway river at cypress bridge, southampton county, virginia": {
   "raw": "Nottoway River at Cypress Bridge, Southampton Co., VA",
@@ -4659,6 +4802,58 @@
   "kind": "hamlet",
   "at": "2026-12-13"
  },
+ "preston capes, northamptonshire, england": {
+  "raw": "Preston Capes, Northamptonshire, England",
+  "q": "Preston Capes, Northamptonshire, England",
+  "status": "ok",
+  "lat": 52.18116,
+  "lon": -1.15787,
+  "prec": "exact",
+  "matched": "Preston Capes, Northamptonshire, England",
+  "osm": "relation/1742757",
+  "display": "Preston Capes, West Northamptonshire, England, United Kingdom",
+  "kind": "suburb",
+  "at": "2026-12-26"
+ },
+ "preston, connecticut": {
+  "raw": "Preston, Connecticut",
+  "q": "Preston, Connecticut",
+  "status": "ok",
+  "lat": 41.52853,
+  "lon": -71.97655,
+  "prec": "exact",
+  "matched": "Preston, Connecticut",
+  "osm": "relation/11059191",
+  "display": "Preston, Southeastern Connecticut Planning Region, Connecticut, 06365, United States",
+  "kind": "village",
+  "at": "2026-12-26"
+ },
+ "preston, england": {
+  "raw": "Preston, England",
+  "q": "Preston, England",
+  "status": "ok",
+  "lat": 53.75934,
+  "lon": -2.69927,
+  "prec": "exact",
+  "matched": "Preston, England",
+  "osm": "node/21436318",
+  "display": "Preston, Lancashire, England, PR1 2AR, United Kingdom",
+  "kind": "city",
+  "at": "2026-12-26"
+ },
+ "quinebaug river, preston, connecticut": {
+  "raw": "Quinebaug River, Preston, Connecticut",
+  "q": "Quinebaug River, Preston, Connecticut",
+  "status": "ok",
+  "lat": 41.64969,
+  "lon": -71.96952,
+  "prec": "exact",
+  "matched": "Quinebaug River (near Preston, Connecticut)",
+  "osm": "way/952448988",
+  "display": "Quinebaug River Boat Launch, Canterbury, Northeastern Connecticut Planning Region, Connecticut, United States",
+  "kind": "nature_reserve",
+  "at": "2026-12-26"
+ },
  "raiford memorial hospital, franklin, virginia": {
   "raw": "Raiford Memorial Hospital, Franklin, VA",
   "q": "Raiford Memorial Hospital, Franklin, Virginia",
@@ -4684,6 +4879,19 @@
   "display": "Virginia, United States",
   "kind": "state",
   "at": "2026-11-26"
+ },
+ "raleigh county, west virginia": {
+  "raw": "Raleigh Co., WV",
+  "q": "Raleigh County, West Virginia",
+  "status": "ok",
+  "lat": 37.74935,
+  "lon": -81.22509,
+  "prec": "exact",
+  "matched": "Raleigh County, West Virginia",
+  "osm": "relation/2535274",
+  "display": "Raleigh County, West Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-26"
  },
  "richmond county, virginia": {
   "raw": "Richmond County, Virginia",
@@ -4814,6 +5022,19 @@
   "display": "Rostraver Township, Westmoreland County, Pennsylvania, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "roxbury, massachusetts": {
+  "raw": "Roxbury, Massachusetts",
+  "q": "Roxbury, Massachusetts",
+  "status": "ok",
+  "lat": 42.32891,
+  "lon": -71.08509,
+  "prec": "exact",
+  "matched": "Roxbury, Massachusetts",
+  "osm": "relation/4033679",
+  "display": "Roxbury, Boston, Suffolk County, Massachusetts, 02119, United States",
+  "kind": "suburb",
+  "at": "2026-12-26"
  },
  "ruckersville, virginia": {
   "raw": "Ruckersville, Virginia",
@@ -5041,6 +5262,12 @@
   "display": "Scotland, United Kingdom",
   "kind": "state",
   "at": "2026-12-22"
+ },
+ "sea, on the voyage to new england": {
+  "raw": "sea, on the voyage to New England",
+  "q": "sea, on the voyage to New England",
+  "status": "not-found",
+  "at": "2026-12-26"
  },
  "sebrell, southampton county, virginia": {
   "raw": "Sebrell, Southampton Co., VA",
@@ -5861,6 +6088,19 @@
   "kind": "state",
   "at": "2026-10-18"
  },
+ "westhall, suffolk, england": {
+  "raw": "Westhall, Suffolk, England",
+  "q": "Westhall, Suffolk, England",
+  "status": "ok",
+  "lat": 52.36967,
+  "lon": 1.56453,
+  "prec": "exact",
+  "matched": "Westhall, Suffolk, England",
+  "osm": "relation/4807007",
+  "display": "Westhall, East Suffolk, Suffolk, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-26"
+ },
  "westmoreland county, virginia": {
   "raw": "Westmoreland County, Virginia",
   "q": "Westmoreland County, Virginia",
@@ -5873,6 +6113,19 @@
   "display": "Westmoreland County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "wethersfield, connecticut": {
+  "raw": "Wethersfield, Connecticut",
+  "q": "Wethersfield, Connecticut",
+  "status": "ok",
+  "lat": 41.71427,
+  "lon": -72.65259,
+  "prec": "exact",
+  "matched": "Wethersfield, Connecticut",
+  "osm": "relation/3909994",
+  "display": "Wethersfield, Capitol Planning Region, Connecticut, 06109, United States",
+  "kind": "town",
+  "at": "2026-12-26"
  },
  "wexford, pine twp, allegheny, pennsylvania": {
   "raw": "Wexford, Pine Twp, Allegheny, Pennsylvania",
@@ -5951,6 +6204,32 @@
   "display": "Winchester, Virginia, United States",
   "kind": "city",
   "at": "2026-11-27"
+ },
+ "windsor, connecticut": {
+  "raw": "Windsor, Connecticut",
+  "q": "Windsor, Connecticut",
+  "status": "ok",
+  "lat": 41.8526,
+  "lon": -72.6437,
+  "prec": "exact",
+  "matched": "Windsor, Connecticut",
+  "osm": "relation/5970133",
+  "display": "Windsor, Capitol Planning Region, Connecticut, United States",
+  "kind": "town",
+  "at": "2026-12-26"
+ },
+ "winston-salem, forsyth county, north carolina": {
+  "raw": "Winston-Salem, Forsyth Co., NC",
+  "q": "Winston-Salem, Forsyth County, North Carolina",
+  "status": "ok",
+  "lat": 36.09981,
+  "lon": -80.24405,
+  "prec": "exact",
+  "matched": "Winston-Salem, Forsyth County, North Carolina",
+  "osm": "relation/180101",
+  "display": "Winston-Salem, Forsyth County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-26"
  },
  "wittens fort, virginia": {
   "raw": "Wittens Fort, VA",
