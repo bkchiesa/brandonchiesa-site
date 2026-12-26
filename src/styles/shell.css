@@ -788,6 +788,44 @@ html[data-reduce-motion="true"] body[data-room="career"] .career-deck .leather-p
   color: rgba(42, 44, 40, 0.82);
 }
 
+.coding-feature-media--lookup {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(181, 154, 98, 0.18), transparent 62%),
+    linear-gradient(165deg, rgba(244, 236, 220, 0.5), rgba(28, 16, 12, 0.1));
+}
+
+.coding-lookup-plate {
+  display: grid;
+  gap: 0.7rem;
+  width: min(78%, 22rem);
+  padding: 1rem 1.05rem 1.1rem;
+  border-radius: 8px;
+  background: rgba(247, 241, 228, 0.82);
+  box-shadow: inset 0 0 0 1px rgba(181, 154, 98, 0.45);
+}
+
+.coding-lookup-plate span {
+  display: block;
+  height: 0.7rem;
+  border-radius: 999px;
+  background: rgba(61, 74, 56, 0.16);
+}
+
+.coding-lookup-plate-label {
+  margin: 0;
+  font-family: "PT Serif", "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  color: #2a2c28;
+}
+
+.coding-lookup-plate span:first-of-type {
+  height: 1.55rem;
+  background: rgba(247, 241, 228, 0.95);
+  box-shadow: inset 0 0 0 1px rgba(61, 52, 40, 0.28);
+}
+
 body[data-room="coding"] .room-icon,
 body[data-room="contact"] .room-icon {
   display: none;

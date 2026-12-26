@@ -123,13 +123,14 @@ describe("page titles and descriptions", () => {
       titled("Disclaimer"),
       titled("Videography"),
       titled("Contact"),
+      titled("Alpha-gal medication lookup"),
       titled("Lost in the woods"),
       ABOUT_TITLE,
     ];
     const descriptions = [
       SITE_BIO_LEAD,
       "Public bio of Brandon Chiesa: education, work, and community.",
-      "Apps Brandon Chiesa builds: Sensei Moose’s Dojo, an anonymized Italy travel app, and more to come.",
+      "Apps Brandon Chiesa builds: Sensei Moose’s Dojo, an anonymized Italy travel app, and an alpha-gal medication lookup.",
       BANKING_INTRO,
       LOAN_DESCRIPTION,
       DSCR_DESCRIPTION,
@@ -141,6 +142,7 @@ describe("page titles and descriptions", () => {
       DISCLAIMER_PAGE_DESCRIPTION,
       "Films by Brandon Chiesa — church media, family travel, and journeys — from two YouTube channels.",
       "Reach Brandon Chiesa on X (@bkchiesa) and LinkedIn. A personal site, not affiliated with any employer.",
+      "Search medications for alpha-gal syndrome risk, with plain-language explanations, formulation swaps, and FDA DailyMed links. Educational reference only.",
       "This room is not on the home plan.",
       ABOUT_DESCRIPTION,
     ];
