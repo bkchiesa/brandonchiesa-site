@@ -7,7 +7,7 @@ import SiteHeader from "../components/SiteHeader.astro";
 import VideoShell from "../components/VideoShell.astro";
 import Base from "../layouts/Base.astro";
 import { ART, artUrl } from "../lib/art";
-import { DOJO_URL, ITALY_URL } from "../lib/site";
+import { DOJO_URL, ITALY_URL, withBase } from "../lib/site";
 
 const publicDir = join(process.cwd(), "public");
 const brassRel = ART.v3.careerBrassRule;
@@ -23,7 +23,7 @@ const brassUrl = hasBrass ? artUrl(brassRel) : "";
   title="Coding"
   room="coding"
   videoShell
-  description="Apps Brandon Chiesa builds: Sensei Moose’s Dojo, an anonymized Italy travel app, and more to come."
+  description="Apps Brandon Chiesa builds: Sensei Moose’s Dojo, an anonymized Italy travel app, and an alpha-gal medication lookup."
 >
   <VideoShell />
   <LeatherPad title="Coding">
@@ -116,17 +116,22 @@ const brassUrl = hasBrass ? artUrl(brassRel) : "";
         </li>
 
         <li>
-          <article class="coding-feature coding-feature--soon">
-            <div
-              class="coding-feature-media coding-feature-media--teaser"
-              aria-hidden="true"
-            >
-              <div class="coding-teaser">
-                <span class="coding-teaser-rule"></span>
+          <article class="coding-feature">
+            <a class="coding-feature-media coding-feature-media--lookup" href={withBase("mb/")}>
+              <div class="coding-lookup-plate" aria-hidden="true">
+                <p class="coding-lookup-plate-label">Search a medication</p>
+                <span></span>
+                <span></span>
               </div>
-            </div>
-            <h2 class="coding-feature-title">Coming soon</h2>
-            <p class="coding-feature-copy">A future app will sit on this plate.</p>
+            </a>
+            <h2 class="coding-feature-title">
+              <a href={withBase("mb/")}>Alpha-gal medication lookup</a>
+            </h2>
+            <p class="coding-feature-copy">
+              A searchable reference for medicines that may matter in alpha-gal syndrome. Type a
+              brand or generic name to see the risk, why it matters, and formulation swaps to
+              discuss with a pharmacist.
+            </p>
           </article>
         </li>
       </ul>

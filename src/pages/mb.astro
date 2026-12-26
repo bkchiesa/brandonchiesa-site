@@ -1,0 +1,122 @@
+---
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import LeatherPad from "../components/LeatherPad.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import VideoShell from "../components/VideoShell.astro";
+import {
+  ALPHA_GAL_CATEGORIES,
+  ALPHA_GAL_MEDS,
+  CATEGORY_LABELS,
+} from "../data/alphaGalMeds";
+import Base from "../layouts/Base.astro";
+import { ART, artUrl } from "../lib/art";
+import { graphJsonLd, webPageJsonLd } from "../lib/banking/seo";
+import "../styles/alpha-gal.css";
+
+const publicDir = join(process.cwd(), "public");
+const brassRel = ART.v3.careerBrassRule;
+const hasBrass = existsSync(join(publicDir, brassRel));
+const brassUrl = hasBrass ? artUrl(brassRel) : "";
+const title = "Alpha-gal medication lookup";
+const description =
+  "Search medications for alpha-gal syndrome risk, with plain-language explanations, formulation swaps, and FDA DailyMed links. Educational reference only.";
+const jsonLd = graphJsonLd([
+  webPageJsonLd({ name: title, path: "/mb/", description }),
+]);
+const examples = ["Advil Liqui-Gels", "Heparin", "Armour Thyroid", "Benadryl", "Tylenol"];
+---
+
+<Base title={title} description={description} room="alpha-gal" videoShell jsonLd={jsonLd}>
+  <VideoShell />
+  <LeatherPad title={title}>
+    <SiteHeader label="Alpha-gal" />
+    <main
+      id="main"
+      class="page-main alpha-gal-room"
+      data-brass={hasBrass ? "true" : "false"}
+      style={brassUrl ? `--career-brass-rule: url('${brassUrl}')` : undefined}
+      data-alpha-gal
+    >
+      <h1 class="room-title">Alpha-gal medication lookup</h1>
+      <p class="lede">
+        Type a brand or generic name to see whether a medicine is a direct mammalian product,
+        depends on the manufacturer’s inactive ingredients, or is typically mammalian-free.
+      </p>
+
+      <p class="alpha-gal-disclaimer">
+        Educational reference only. This is not medical advice, not a complete drug list, and not a
+        substitute for a pharmacist, allergist, or prescriber. Inactive ingredients vary by
+        manufacturer and NDC, and they can change. Always verify the bottle in hand on FDA DailyMed
+        and with a pharmacist before taking or stopping a medicine.
+      </p>
+
+      <div class="alpha-gal-search">
+        <label for="alpha-gal-search">Medication name</label>
+        <input
+          id="alpha-gal-search"
+          data-ag-search
+          type="search"
+          name="q"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Brand or generic name"
+        />
+        <p class="alpha-gal-help">
+          Search matches brand names, generic names, common aliases, and drug class. Results update
+          as you type.
+        </p>
+      </div>
+
+      <div class="alpha-gal-chips" aria-label="Example medications">
+        {examples.map((example) => (
+          <button class="alpha-gal-chip" type="button" data-ag-example={example}>
+            {example}
+          </button>
+        ))}
+      </div>
+
+      <div class="alpha-gal-filters" aria-label="Filter by risk">
+        <button class="alpha-gal-filter alpha-gal-filter--high" type="button" data-ag-risk="high" aria-pressed="false">
+          High risk
+        </button>
+        <button class="alpha-gal-filter alpha-gal-filter--caution" type="button" data-ag-risk="caution" aria-pressed="false">
+          Medium risk
+        </button>
+        <button class="alpha-gal-filter alpha-gal-filter--low" type="button" data-ag-risk="low" aria-pressed="false">
+          Low risk
+        </button>
+      </div>
+
+      <details class="alpha-gal-more-filters">
+        <summary>Filter by category</summary>
+        <div class="alpha-gal-filters" aria-label="Filter by category">
+          {
+            ALPHA_GAL_CATEGORIES.map((category) => (
+              <button class="alpha-gal-filter" type="button" data-ag-category={category} aria-pressed="false">
+                {CATEGORY_LABELS[category]}
+              </button>
+            ))
+          }
+        </div>
+      </details>
+
+      <p class="alpha-gal-status" data-ag-status aria-live="polite">
+        {ALPHA_GAL_MEDS.length} medications in this reference list. Type a name or tap an example.
+      </p>
+      <div data-ag-empty hidden></div>
+      <ul class="alpha-gal-results" data-ag-results></ul>
+      <p class="alpha-gal-more-wrap" data-ag-more-wrap hidden>
+        <button class="alpha-gal-chip" type="button" data-ag-more>Show more matches</button>
+      </p>
+    </main>
+    <SiteFooter showDisclaimer />
+  </LeatherPad>
+</Base>
+
+<script>
+  import { bindAlphaGalLookup } from "../scripts/alpha-gal";
+
+  bindAlphaGalLookup(document.querySelector<HTMLElement>("[data-alpha-gal]"));
+</script>
