@@ -80,6 +80,8 @@ The build script maps each record's `status` to the PDF key:
 
 Edit `public/roots/assets/style.css` and `app.js`. These are plain files with no build step.
 
+The visualization menu (Radial Fan, Living Tree, Lifespan Timeline, Migration Map, 3D Constellation) lives in `public/roots/assets/views.js`. Radial Fan is the default view on `/roots/` and `/roots/holly/`. A hash or query such as `#view=tree` or `?view=3d` opens that visualization instead. Every view reads the same `public/roots/data/*.json` files, so a `build-data.mjs` run feeds all of them. Three.js is vendored at `public/roots/assets/vendor/three.min.js`.
+
 ## Search engines
 
 `/roots` pages carry `noindex`. `public/_headers` also sends `X-Robots-Tag` on Cloudflare Pages.
