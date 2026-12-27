@@ -22,7 +22,7 @@ const WAR = {
 };
 const WAR_ORDER = ["rev", "1812", "civil", "ww1", "ww2", "korea", "vietnam", "service"];
 
-let D, P = {}, KIDS = {}, PRIV = null, FOCAL, LAYOUT, view = { s: 1, x: 0, y: 0 }, state = { sel: null, filter: null };
+let D, P = {}, KIDS = {}, PRIV = null, FOCAL, LAYOUT, view = { s: 1, x: 0, y: 0 }, state = { sel: null, filter: null, viz: "tree", fanFocal: null };
 
 // ---------- data ----------
 async function load() {
@@ -227,10 +227,13 @@ function render() {
   <div class="tools" id="tools">
     <div class="seg"><a href="${BASE}" class="${TREE === "brandon" ? "on" : ""}"><span class="dot"></span>Brandon’s tree</a><a href="${BASE}holly/" class="${TREE === "holly" ? "on" : ""}"><span class="dot"></span>Holly’s tree</a></div>
     <div class="vsep"></div>
+    <div class="vizmenu" id="vizmenu" role="tablist" aria-label="Visualization">${vizMenuHTML()}</div>
+    <div class="vsep"></div>
     ${Object.entries(FILTERS).filter(([k]) => k !== "jt" || hasJT).map(([k, f]) => `<button class="chip" data-f="${k}">${I[f.icon]}${f.label}<span class="cnt">${D.people.filter(f.test).length}</span></button>`).join("")}
     <div class="meta">${ic("filter", "color:#b0893c")}<span>Living relatives show names only · details need the family password</span></div>
   </div>
   <div class="stage" id="stage"><div class="world" id="world"></div></div>
+  <div class="vizroot" id="vizroot" hidden></div>
   <div id="edges"></div>
   <div class="ruler" id="ruler"></div>
   <div class="zoom" id="zoom"><button data-z="in" aria-label="Zoom in">${I.plus}</button><button data-z="out" aria-label="Zoom out">${I.minus}</button><div class="lvl" id="lvl">100%</div><button data-z="fit" aria-label="Fit whole tree">${I.fit}</button><button data-z="home" aria-label="Center on ${TREE === "holly" ? "Holly" : "Brandon"}">${I.target}</button></div>
@@ -239,7 +242,7 @@ function render() {
   <div id="feat"></div>
   <div id="toast"></div>
   <nav class="tabbar" id="tabbar">
-    <button class="on" data-tab="tree">${I.tree}Tree</button><button data-tab="stories">${I.book}Stories</button><button data-tab="search">${I.search}Search</button><button data-tab="key">${I.filter}Key</button><button data-tab="lock">${I.lock}<span id="tabLock">Sign in</span></button>
+    <button class="on" data-tab="tree">${I.tree}Tree</button><button data-tab="views">${I.views}Views</button><button data-tab="stories">${I.book}Stories</button><button data-tab="search">${I.search}Search</button><button data-tab="lock">${I.lock}<span id="tabLock">Sign in</span></button>
   </nav>
   <div class="msearch hide" id="msearch"><div class="row"><div class="search" style="flex:1">${searchBox("mq")}</div><button data-close>Cancel</button></div></div>
   <div id="layer"></div>`;
@@ -249,7 +252,45 @@ function render() {
   bindUI();
   updateLock();
   renderFeature();
+  document.body.dataset.viz = state.viz || "tree";
+  if (window.RootsViews) RootsViews.attach();
   requestAnimationFrame(() => { home(false); handleHash(); });
+}
+const VIZ = [
+  { id: "tree", label: "Living Tree", short: "Tree", icon: "tree" },
+  { id: "fan", label: "Radial Fan", short: "Fan", icon: "fan" },
+  { id: "timeline", label: "Lifespan Timeline", short: "Timeline", icon: "timeline" },
+  { id: "map", label: "Migration Map", short: "Map", icon: "pin" },
+  { id: "3d", label: "3D Constellation", short: "3D", icon: "cube" },
+];
+function vizMenuHTML() {
+  return VIZ.map((v) => `<button type="button" class="vizbtn${(state.viz || "tree") === v.id ? " on" : ""}" role="tab" aria-selected="${(state.viz || "tree") === v.id}" data-viz="${v.id}" title="${esc(v.label)}">${I[v.icon] || ""}<span class="vl">${esc(v.label)}</span><span class="vs">${esc(v.short)}</span></button>`).join("");
+}
+function writeHash() {
+  if ($("#layer .panel") && $("#layer .panel").dataset.kind === "story") return;
+  const parts = [];
+  if (state.viz && state.viz !== "tree") parts.push("view=" + encodeURIComponent(state.viz));
+  if (state.sel) parts.push("p=" + encodeURIComponent(state.sel));
+  const next = parts.length ? "#" + parts.join("&") : "";
+  history.replaceState(null, "", location.pathname + next);
+}
+function setViz(id, opts = {}) {
+  const viz = VIZ.some((v) => v.id === id) ? id : "tree";
+  state.viz = viz;
+  document.body.dataset.viz = viz;
+  document.querySelectorAll(".vizbtn").forEach((b) => { const on = b.dataset.viz === viz; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
+  const treeOn = viz === "tree";
+  const stageEl = $("#stage"), vizEl = $("#vizroot");
+  if (stageEl) stageEl.hidden = !treeOn;
+  if (vizEl) vizEl.hidden = treeOn;
+  ["ruler", "mini", "zoom", "edges", "feat", "legend"].forEach((k) => { const el = $("#" + k); if (el) el.classList.toggle("viz-hide", !treeOn); });
+  if (treeOn) {
+    if (window.RootsViews) RootsViews.hide();
+    applyView(false);
+    renderFeature();
+  } else if (window.RootsViews) RootsViews.show(viz);
+  if (!opts.silent) writeHash();
+  setTab(viz === "map" ? "places" : "tree");
 }
 function searchBox(id) { return `<label>${I.search}<input id="${id}" type="search" placeholder="Search people & places…" autocomplete="off" aria-label="Search people and places"><span class="kbd">/</span></label><div class="results" id="${id}r" hidden></div>`; }
 function legendHTML() {
@@ -417,6 +458,7 @@ function home(anim) {
   applyView(anim);
 }
 function focusPerson(id, anim = true) {
+  if (state.viz && state.viz !== "tree") { if (window.RootsViews) RootsViews.focus(id); return; }
   const v = LAYOUT.pos[id]; if (!v) return;
   const r = stage.getBoundingClientRect();
   const s = clampS(Math.max(view.s, isMobile() ? 0.6 : 0.8));
@@ -476,10 +518,11 @@ function applyFilter() {
     p.classList.toggle("dimp", !!f && !on); p.classList.toggle("hl", !!f && on && state.filter === "jt");
   }
   const tags = $("#tags"); let th = "";
-  if (f && state.filter === "war") for (const id of hl) { const p = P[id], v = LAYOUT.pos[id]; const w = WAR[p.wars[0]] || WAR.service; th += `<div class="tag" style="left:${X(v.x)}px;top:${Y(v.g) + CH + 6}px">${I[w.icon]}${esc(w.short)}</div>`; }
-  if (f && state.filter === "imm") for (const id of hl) { const p = P[id], v = LAYOUT.pos[id]; const y = immYear(p); th += `<div class="tag" style="left:${X(v.x)}px;top:${Y(v.g) + CH + 6}px">${I.ship}${y ? "Arrived " + y : p.arr && arrShort(p.arr) ? "Arrived " + esc(arrShort(p.arr)) : "Immigrant"}</div>`; }
+  if (f && state.filter === "war") for (const id of hl) { const p = P[id], v = LAYOUT.pos[id]; if (!v) continue; const w = WAR[p.wars[0]] || WAR.service; th += `<div class="tag" style="left:${X(v.x)}px;top:${Y(v.g) + CH + 6}px">${I[w.icon]}${esc(w.short)}</div>`; }
+  if (f && state.filter === "imm") for (const id of hl) { const p = P[id], v = LAYOUT.pos[id]; if (!v) continue; const y = immYear(p); th += `<div class="tag" style="left:${X(v.x)}px;top:${Y(v.g) + CH + 6}px">${I.ship}${y ? "Arrived " + y : p.arr && arrShort(p.arr) ? "Arrived " + esc(arrShort(p.arr)) : "Immigrant"}</div>`; }
   if (tags) tags.innerHTML = th;
   for (const c of document.querySelectorAll(".chip[data-f]")) c.classList.toggle("on", c.dataset.f === state.filter);
+  if (window.RootsViews && state.viz && state.viz !== "tree") RootsViews.applyFilter();
   const t = $("#toast");
   if (t) t.innerHTML = f ? `<div class="toast">${ic("filter", "color:#dcc58f")}<span><b>${f.label}</b> · ${hl.size} highlighted${state.filter === "proven" ? "" : ", the rest dimmed"}</span><button id="clearF">Clear</button></div>` : "";
   const cf = $("#clearF"); if (cf) cf.onclick = () => setFilter(null);
@@ -498,6 +541,7 @@ function setFilter(k) {
   state.filter = k && state.filter !== k ? k : null; applyFilter();
   if (state.filter && state.filter !== "proven") openFilterPanel(state.filter);
   else { const pn = $("#layer .panel"); if (pn && pn.dataset.kind === "filter") closeLayer(); }
+  if (state.viz && state.viz !== "tree") return;
   if (state.filter && state.filter !== "proven") {
     const ids = D.people.filter((p) => LAYOUT.pos[p.id] && FILTERS[state.filter].test(p)).map((p) => p.id);
     if (ids.length) {
@@ -556,8 +600,8 @@ function openLayer(kind, html, cls = "") {
   return layer;
 }
 function closeLayer() {
-  $("#layer").innerHTML = ""; state.sel = null; applyFilter(); setTab("tree");
-  if (location.hash) history.replaceState(null, "", location.pathname);
+  $("#layer").innerHTML = ""; state.sel = null; applyFilter(); setTab(state.viz === "map" ? "places" : "tree");
+  writeHash();
 }
 function bindSwipeClose(panel, kind) {
   if (!panel || !isMobile()) return; const grab = panel.querySelector(".grab"); let y0 = null;
@@ -576,7 +620,7 @@ function linkify(s) { return esc(s).replace(/(https?:\/\/[^\s<;,)"]+[^\s<;,.)"])
 function openPerson(id) {
   const p = view_(id); if (!p) return;
   state.sel = id; applyFilter();
-  history.replaceState(null, "", "#p=" + encodeURIComponent(id));
+  writeHash();
   const locked = p.liv && !p.unlocked;
   const kids = kidsOf(id).sort((a, b) => by(a) - by(b));
   const fam = famRow("Parents", parentsOf(id), p.lk) + famRow(p.sp.length > 1 ? "Spouses" : "Spouse", p.sp) + famRow("Children", kids) + famRow("Siblings", siblingsOf(id));
@@ -783,11 +827,11 @@ async function drawPersonMap(p) {
   const pins = mapPlaces(p.pl || []);
   const list = $("#pmaplist");
   const nomap = (p.plx || []).length ? `<li class="nomap"><span class="num ap" style="--c:#8a7a55">?</span><span>Not yet on the map: ${esc(p.plx.map((x) => x.l).join(" · "))}</span></li>` : "";
-  if (!pins.length) { box.classList.add("empty"); box.querySelector("svg").style.display = "none"; $("#pmapcap").textContent = "No places recorded for this person yet."; if (list) list.innerHTML = nomap; return; }
-  await loadBasemap(); if (state.sel !== p.id) return;
+  if (!pins.length) { box.classList.add("empty"); box.querySelector("svg").style.display = "none"; const cap0 = $("#pmapcap"); if (cap0) cap0.textContent = "No places recorded for this person yet."; if (list) list.innerHTML = nomap; return; }
+  await loadBasemap(); if (state.sel !== p.id || !$("#pmap")) return;
   const vf = (p.pl || []).find((s) => s.k === "departed" || s.k === "emigrated"), vt = (p.pl || []).find((s) => s.k === "arrived");
   await renderMap(box.querySelector("svg"), pins, { seq: p.pl, voyage: p.arr && vf && vt ? [vf, vt] : null, voyagePh: p.arr && p.arr.ph ? { th: p.arr.ph.th, ship: p.arr.ship } : null, onPin: (i) => { const li = list && list.querySelector(`[data-pin="${i}"]`); if (li) { li.classList.add("hl"); li.scrollIntoView({ block: "nearest", behavior: "smooth" }); setTimeout(() => li.classList.remove("hl"), 1400); } } });
-  $("#pmapcap").textContent = pins.length === 1 ? "1 place" : `${pins.length} places, numbered in the order of the records`;
+  const cap = $("#pmapcap"); if (cap) cap.textContent = pins.length === 1 ? "1 place" : `${pins.length} places, numbered in the order of the records`;
   if (list) list.innerHTML = pins.map((q, i) => q.items.map((s, j) => { const K = PLACE_KIND[s.k] || [s.k, "#a8402f"];
     return `<li data-pin="${j ? "" : i}"><span class="num${s.a ? " ap" : ""}" style="--c:${K[1]}">${j ? "" : i + 1}</span><span><b>${esc(K[0])}</b>${s.y ? " " + s.y : ""} · ${esc(s.l)}${precNote(s)}${s.n ? ` <small>· ${esc(s.n)}</small>` : ""} <a href="${osmLink(s)}" target="_blank" rel="noopener nofollow" class="osm">map ↗</a>${isVill(s.l) ? " " + vLink("Valmozzola page") : ""}</span></li>`; }).join("")).join("") + nomap;
 }
@@ -806,6 +850,7 @@ async function openPlaces(region) {
   let h = `<div class="flt-h"><span class="bi">${I.pin || I.tree}</span><h3>Family places</h3></div><div class="flt-sub">Every birth, home, voyage, military post and grave in the records, ${pins.length} places in all. Larger pins mean more people. Tap a pin to see who was there.${TREE === "brandon" ? ` ${vLink("Valmozzola: San Siro and San Martino")}` : ""}</div>
     <div class="regions">${regs.map(([n]) => `<button class="chip${n === cur[0] ? " on" : ""}" data-region="${esc(n)}">${esc(n)}</button>`).join("")}</div>
     <div class="mapbox wide" id="fmap"><svg viewBox="0 0 560 360"></svg><div class="mapcap" id="fmapcap">Loading map…</div></div><div id="fmapwho" class="fmapwho"></div>`;
+  if (state.viz !== "map") setViz("map", { silent: true });
   openLayer("places", h, "wide"); setTab("places");
   document.querySelectorAll("[data-region]").forEach((b) => b.addEventListener("click", () => openPlaces(b.dataset.region)));
   const people = (q) => [...new Set(q.items.map((s) => s.pid))];
@@ -899,7 +944,7 @@ async function tryAutoUnlock() {
   } catch (_) { PRIV = null; }
 }
 function lockAgain() { PRIV = null; try { sessionStorage.removeItem(KEYSTORE); } catch (_) {} afterLockChange(); }
-function afterLockChange() { const sel = state.sel; const v = Object.assign({}, view); drawTree(); Object.assign(view, v); applyView(false); updateLock(); if (sel) openPerson(sel); }
+function afterLockChange() { const sel = state.sel; const v = Object.assign({}, view); drawTree(); Object.assign(view, v); applyView(false); updateLock(); if (window.RootsViews && state.viz && state.viz !== "tree") RootsViews.refresh(); if (sel) openPerson(sel); }
 function updateLock() {
   const b = $("#lockBtn"); if (b) { b.classList.toggle("open", !!PRIV); b.innerHTML = PRIV ? `${I.check}<span class="lbl">Family view on</span>` : `${I.lock}<span class="lbl">Family sign-in</span>`; }
   const t = $("#tabLock"); if (t) t.textContent = PRIV ? "Family" : "Sign in";
@@ -953,7 +998,7 @@ function bindSearch(inputId) {
 
 // ---------- UI bindings ----------
 function setTab(t) {
-  document.querySelectorAll(".tabbar button").forEach((b) => b.classList.toggle("on", b.dataset.tab === (t === "places" ? "stories" : t)));
+  document.querySelectorAll(".tabbar button").forEach((b) => b.classList.toggle("on", b.dataset.tab === (t === "places" ? "views" : t === "key" ? "views" : t)));
   document.querySelectorAll(".nav button").forEach((b) => b.classList.toggle("on", b.dataset.nav === (t === "key" || t === "lock" || t === "search" ? "tree" : t)));
 }
 function toggleKey() {
@@ -964,15 +1009,17 @@ function toggleKey() {
 function bindUI() {
   bindPanZoom();
   document.querySelectorAll(".chip[data-f]").forEach((c) => c.addEventListener("click", () => setFilter(c.dataset.f)));
+  document.querySelectorAll(".vizbtn").forEach((b) => b.addEventListener("click", () => setViz(b.dataset.viz)));
   $("#zoom").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return; const r = stage.getBoundingClientRect(); const z = b.dataset.z;
     if (z === "in") zoomAt(r.width / 2, r.height / 2, 1.25); else if (z === "out") zoomAt(r.width / 2, r.height / 2, 0.8); else if (z === "fit") fit(true); else home(true);
   });
   $("#lockBtn").addEventListener("click", openSignIn);
-  document.querySelectorAll(".nav button").forEach((b) => b.addEventListener("click", () => { const n = b.dataset.nav; if (n === "stories") openStories(); else if (n === "places") openPlaces(); else if (n === "key") toggleKey(); else { closeLayer(); } }));
+  document.querySelectorAll(".nav button").forEach((b) => b.addEventListener("click", () => { const n = b.dataset.nav; if (n === "stories") openStories(); else if (n === "places") { setViz("map"); } else if (n === "key") toggleKey(); else { closeLayer(); setViz("tree"); } }));
   document.querySelectorAll(".tabbar button").forEach((b) => b.addEventListener("click", () => {
     const t = b.dataset.tab;
-    if (t === "tree") { closeLayer(); $("#legend").classList.remove("show"); }
+    if (t === "tree") { closeLayer(); $("#legend").classList.remove("show"); setViz("tree"); }
+    else if (t === "views") openVizSheet();
     else if (t === "stories") openStories();
     else if (t === "search") { $("#msearch").classList.remove("hide"); setTimeout(() => $("#mq").focus(), 30); }
     else if (t === "key") toggleKey();
@@ -987,13 +1034,35 @@ function bindUI() {
   });
   addEventListener("hashchange", handleHash);
 }
-function handleHash() {
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith("p=") && P[h.slice(2)]) openPerson(h.slice(2));
-  else if (h.startsWith("story=")) openStory(h.slice(6));
-  else if (h === "jamestown" && D.people.some((p) => p.jt)) setFilter("jt");
-  else if (h === "places" || h.startsWith("places=")) openPlaces(h.slice(7) || undefined);
+function openVizSheet() {
+  const h = `<div class="flt-h"><span class="bi">${I.views}</span><h3>Visualizations</h3></div><div class="flt-sub">Switch views without losing search, filters, or the open person card. Links keep the current view.</div><div class="vizsheet">${VIZ.map((v) => `<button type="button" class="vizcard${state.viz === v.id ? " on" : ""}" data-viz="${v.id}">${I[v.icon] || ""}<span><b>${esc(v.label)}</b><small>${esc({ tree: "The zoomable family chart", fan: "Ancestor rings around a focal person", timeline: "Who lived at the same time", map: "Places and generational migration", "3d": "Interactive WebGL family constellation" }[v.id])}</small></span></button>`).join("")}</div>`;
+  openLayer("views", h, "narrow half");
+  $("#layer").querySelectorAll("[data-viz]").forEach((b) => b.addEventListener("click", () => { closeLayer(); setViz(b.dataset.viz); }));
+  setTab("views");
 }
+function handleHash() {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  if (!raw) return;
+  const params = new URLSearchParams(raw.includes("=") ? raw : "");
+  const view = params.get("view");
+  const pid = params.get("p") || (raw.startsWith("p=") ? raw.slice(2) : "");
+  if (view && VIZ.some((v) => v.id === view)) setViz(view, { silent: true });
+  if (pid && P[pid]) openPerson(pid);
+  else if (raw.startsWith("story=")) openStory(raw.slice(6));
+  else if (raw === "jamestown" && D.people.some((p) => p.jt)) setFilter("jt");
+  else if (raw === "places" || raw.startsWith("places=")) { setViz("map", { silent: true }); openPlaces(raw.slice(7) || undefined); }
+  else if (raw.startsWith("view=") && !pid) writeHash();
+}
+
+window.Roots = {
+  TREE, BASE, $, esc, isMobile, ic, YR,
+  get D() { return D; }, get P() { return P; }, get FOCAL() { return FOCAL; }, get PRIV() { return PRIV; },
+  get LAYOUT() { return LAYOUT; }, get state() { return state; }, get DIRECT() { return DIRECT; },
+  view_, kidsOf, parentsOf, siblingsOf, fatherMother, by, computeDirect, relLabel,
+  FILTERS, RATING_LABEL, WAR, PLACE_KIND, REGIONS,
+  openPerson, applyFilter, setFilter, setViz, writeHash, personRow,
+  loadBasemap, renderMap, mapPlaces, I,
+};
 
 // ---------- boot ----------
 load().then(render).catch((e) => { $("#app").innerHTML = `<div class="boot">Sorry, the family tree could not load. ${esc(e.message)}</div>`; console.error(e); });
