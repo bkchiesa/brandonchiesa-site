@@ -30,9 +30,12 @@ describe("Roots public data privacy", () => {
   it("visualization assets stay decoupled from hardcoded people", () => {
     const views = readFileSync(new URL("../../public/roots/assets/views.js", import.meta.url), "utf8");
     const html = readFileSync(new URL("../../public/roots/index.html", import.meta.url), "utf8");
+    const app = readFileSync(new URL("../../public/roots/assets/app.js", import.meta.url), "utf8");
     expect(html).toContain("/roots/assets/views.js");
     expect(html).toContain("/roots/assets/vendor/three.min.js");
     expect(views).toContain("window.Roots");
     expect(views).not.toMatch(/pietro-chiesa|living-5/);
+    expect(app).toContain('const DEFAULT_VIZ = "fan"');
+    expect(app).toContain('viz: DEFAULT_VIZ');
   });
 });

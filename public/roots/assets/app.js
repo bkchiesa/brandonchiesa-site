@@ -22,7 +22,8 @@ const WAR = {
 };
 const WAR_ORDER = ["rev", "1812", "civil", "ww1", "ww2", "korea", "vietnam", "service"];
 
-let D, P = {}, KIDS = {}, PRIV = null, FOCAL, LAYOUT, view = { s: 1, x: 0, y: 0 }, state = { sel: null, filter: null, viz: "tree", fanFocal: null };
+const DEFAULT_VIZ = "fan";
+let D, P = {}, KIDS = {}, PRIV = null, FOCAL, LAYOUT, view = { s: 1, x: 0, y: 0 }, state = { sel: null, filter: null, viz: DEFAULT_VIZ, fanFocal: null };
 
 // ---------- data ----------
 async function load() {
@@ -252,30 +253,39 @@ function render() {
   bindUI();
   updateLock();
   renderFeature();
-  document.body.dataset.viz = state.viz || "tree";
+  document.body.dataset.viz = state.viz || DEFAULT_VIZ;
   if (window.RootsViews) RootsViews.attach();
+  setViz(requestedViz() || DEFAULT_VIZ, { silent: true });
   requestAnimationFrame(() => { home(false); handleHash(); });
 }
 const VIZ = [
-  { id: "tree", label: "Living Tree", short: "Tree", icon: "tree" },
   { id: "fan", label: "Radial Fan", short: "Fan", icon: "fan" },
+  { id: "tree", label: "Living Tree", short: "Tree", icon: "tree" },
   { id: "timeline", label: "Lifespan Timeline", short: "Timeline", icon: "timeline" },
   { id: "map", label: "Migration Map", short: "Map", icon: "pin" },
   { id: "3d", label: "3D Constellation", short: "3D", icon: "cube" },
 ];
 function vizMenuHTML() {
-  return VIZ.map((v) => `<button type="button" class="vizbtn${(state.viz || "tree") === v.id ? " on" : ""}" role="tab" aria-selected="${(state.viz || "tree") === v.id}" data-viz="${v.id}" title="${esc(v.label)}">${I[v.icon] || ""}<span class="vl">${esc(v.label)}</span><span class="vs">${esc(v.short)}</span></button>`).join("");
+  return VIZ.map((v) => `<button type="button" class="vizbtn${(state.viz || DEFAULT_VIZ) === v.id ? " on" : ""}" role="tab" aria-selected="${(state.viz || DEFAULT_VIZ) === v.id}" data-viz="${v.id}" title="${esc(v.label)}">${I[v.icon] || ""}<span class="vl">${esc(v.label)}</span><span class="vs">${esc(v.short)}</span></button>`).join("");
+}
+function requestedViz() {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  const hashParams = new URLSearchParams(raw.includes("=") ? raw : "");
+  const view = hashParams.get("view") || new URLSearchParams(location.search).get("view");
+  if (view && VIZ.some((v) => v.id === view)) return view;
+  if (raw === "places" || raw.startsWith("places=")) return "map";
+  return null;
 }
 function writeHash() {
   if ($("#layer .panel") && $("#layer .panel").dataset.kind === "story") return;
   const parts = [];
-  if (state.viz && state.viz !== "tree") parts.push("view=" + encodeURIComponent(state.viz));
+  if (state.viz && state.viz !== DEFAULT_VIZ) parts.push("view=" + encodeURIComponent(state.viz));
   if (state.sel) parts.push("p=" + encodeURIComponent(state.sel));
   const next = parts.length ? "#" + parts.join("&") : "";
-  history.replaceState(null, "", location.pathname + next);
+  history.replaceState(null, "", location.pathname + location.search + next);
 }
 function setViz(id, opts = {}) {
-  const viz = VIZ.some((v) => v.id === id) ? id : "tree";
+  const viz = VIZ.some((v) => v.id === id) ? id : DEFAULT_VIZ;
   state.viz = viz;
   document.body.dataset.viz = viz;
   document.querySelectorAll(".vizbtn").forEach((b) => { const on = b.dataset.viz === viz; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
@@ -290,7 +300,7 @@ function setViz(id, opts = {}) {
     renderFeature();
   } else if (window.RootsViews) RootsViews.show(viz);
   if (!opts.silent) writeHash();
-  setTab(viz === "map" ? "places" : "tree");
+  setTab(viz === "map" ? "places" : viz === "tree" ? "tree" : "views");
 }
 function searchBox(id) { return `<label>${I.search}<input id="${id}" type="search" placeholder="Search people & places…" autocomplete="off" aria-label="Search people and places"><span class="kbd">/</span></label><div class="results" id="${id}r" hidden></div>`; }
 function legendHTML() {
@@ -1042,16 +1052,17 @@ function openVizSheet() {
 }
 function handleHash() {
   const raw = decodeURIComponent(location.hash.slice(1));
-  if (!raw) return;
+  const qView = new URLSearchParams(location.search).get("view");
+  if (!raw && !qView) return;
   const params = new URLSearchParams(raw.includes("=") ? raw : "");
-  const view = params.get("view");
+  const view = params.get("view") || qView;
   const pid = params.get("p") || (raw.startsWith("p=") ? raw.slice(2) : "");
   if (view && VIZ.some((v) => v.id === view)) setViz(view, { silent: true });
   if (pid && P[pid]) openPerson(pid);
   else if (raw.startsWith("story=")) openStory(raw.slice(6));
   else if (raw === "jamestown" && D.people.some((p) => p.jt)) setFilter("jt");
   else if (raw === "places" || raw.startsWith("places=")) { setViz("map", { silent: true }); openPlaces(raw.slice(7) || undefined); }
-  else if (raw.startsWith("view=") && !pid) writeHash();
+  else if ((raw.startsWith("view=") || qView) && !pid) writeHash();
 }
 
 window.Roots = {

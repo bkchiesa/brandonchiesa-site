@@ -100,6 +100,7 @@ function rootEl() { return $("#vizroot"); }
 function attach() {
   mounted = true;
   if (R().state.viz && R().state.viz !== "tree") show(R().state.viz);
+  else if (!R().state.viz) show("fan");
 }
 function hide() {
   current = null;
