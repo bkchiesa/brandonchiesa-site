@@ -5892,6 +5892,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "twyford, buckinghamshire": {
+  "raw": "Twyford, Buckinghamshire",
+  "q": "Twyford, Buckinghamshire",
+  "status": "ok",
+  "lat": 51.93156,
+  "lon": -1.03584,
+  "prec": "exact",
+  "matched": "Twyford, Buckinghamshire",
+  "osm": "relation/3816747",
+  "display": "Twyford, Buckinghamshire, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-27"
+ },
  "union, hertford county, north carolina": {
   "raw": "Union, Hertford Co., NC",
   "q": "Union, Hertford County, North Carolina",
