@@ -1,4 +1,43 @@
 {
+ "1814 3rd ave, huntington, west virginia": {
+  "raw": "1814 3rd Ave., Huntington, West Virginia",
+  "q": "1814 3rd Ave, Huntington, West Virginia",
+  "status": "ok",
+  "lat": 38.4251,
+  "lon": -82.42633,
+  "prec": "exact",
+  "matched": "1814 3rd Ave, Huntington, West Virginia",
+  "osm": "way/819968546",
+  "display": "1814, 3rd Avenue, Huntington, Cabell County, West Virginia, 25703, United States",
+  "kind": "place",
+  "at": "2026-12-28"
+ },
+ "213 1/central ave, suffolk, virginia": {
+  "raw": "213 1/Central Ave., Suffolk, Virginia",
+  "q": "213 1/Central Ave, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.73204,
+  "lon": -76.57751,
+  "prec": "exact",
+  "matched": "213 1/Central Ave, Suffolk, Virginia",
+  "osm": "way/20633583",
+  "display": "Central Avenue, Suffolk, Virginia, 23434, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
+ "719 31st street, newport news, virginia": {
+  "raw": "719 31st St., Newport News, Virginia",
+  "q": "719 31st Street, Newport News, Virginia",
+  "status": "ok",
+  "lat": 36.9868,
+  "lon": -76.42008,
+  "prec": "exact",
+  "matched": "719 31st Street, Newport News, Virginia",
+  "osm": "way/333153146",
+  "display": "719, 31st Street, Brooks Crossing, Newport News, Virginia, 23607, United States",
+  "kind": "building",
+  "at": "2026-12-28"
+ },
  "78 e 111th street, manhattan, new york": {
   "raw": "78 E 111th St, Manhattan, New York",
   "q": "78 E 111th Street, Manhattan, New York",
@@ -38,18 +77,31 @@
   "kind": "place",
   "at": "2026-10-18"
  },
- "abbs valley, tazewell county, virginia": {
-  "raw": "Abbs Valley, Tazewell County, Virginia",
-  "q": "Abbs Valley, Tazewell County, Virginia",
+ "926 f st, copeland park, elizabeth city county, virginia": {
+  "raw": "926 F St., Copeland Park, Elizabeth City County, Virginia",
+  "q": "926 F St, Copeland Park, Elizabeth City County, Virginia",
   "status": "ok",
-  "lat": 37.244,
-  "lon": -81.45233,
-  "prec": "exact",
-  "matched": "Abbs Valley, Tazewell County, Virginia",
-  "osm": "node/154160032",
-  "display": "Abbs Valley, Tazewell County, Virginia, United States",
-  "kind": "village",
-  "at": "2026-10-30"
+  "lat": 36.68081,
+  "lon": -79.88901,
+  "prec": "fuzzy",
+  "matched": "926 F St, Virginia",
+  "osm": "way/20587641",
+  "display": "926, F Street, Martinsville, Virginia, 24112, United States",
+  "kind": "place",
+  "at": "2026-12-28"
+ },
+ "adkin district, mcdowell, west virginia": {
+  "raw": "Adkin District, McDowell, West Virginia",
+  "q": "Adkin District, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.40289,
+  "lon": -81.38038,
+  "prec": "broader",
+  "matched": "McDowell, West Virginia",
+  "osm": "node/154341823",
+  "display": "McDowell, McDowell County, West Virginia, 24868, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
  },
  "ahoskie, hertford county, north carolina": {
   "raw": "Ahoskie, Hertford Co., NC",
@@ -63,6 +115,19 @@
   "display": "Ahoskie, Hertford County, North Carolina, 27910, United States",
   "kind": "town",
   "at": "2026-12-13"
+ },
+ "ahoskie, north carolina": {
+  "raw": "Ahoskie, NC",
+  "q": "Ahoskie, North Carolina",
+  "status": "ok",
+  "lat": 36.28552,
+  "lon": -76.98577,
+  "prec": "exact",
+  "matched": "Ahoskie, North Carolina",
+  "osm": "relation/179691",
+  "display": "Ahoskie, Hertford County, North Carolina, 27910, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "aiken, aiken county, south carolina": {
   "raw": "Aiken, Aiken Co., SC",
@@ -90,6 +155,19 @@
   "kind": "city",
   "at": "2026-10-30"
  },
+ "alamance memorial park, burlington, north carolina": {
+  "raw": "Alamance Memorial Park, Burlington, NC",
+  "q": "Alamance Memorial Park, Burlington, North Carolina",
+  "status": "ok",
+  "lat": 36.08299,
+  "lon": -79.53581,
+  "prec": "exact",
+  "matched": "Alamance Memorial Park, Burlington, North Carolina",
+  "osm": "way/259959346",
+  "display": "Alamance Memorial Park, Burlington, Alamance County, North Carolina, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "albemarle parish, surry county, virginia": {
   "raw": "Albemarle Parish, Surry Co., VA",
   "q": "Albemarle Parish, Surry County, Virginia",
@@ -102,6 +180,19 @@
   "display": "Surry County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "albemarle parish, sussex county, virginia": {
+  "raw": "Albemarle Parish, Sussex Co., VA",
+  "q": "Albemarle Parish, Sussex County, Virginia",
+  "status": "ok",
+  "lat": 36.90969,
+  "lon": -77.27411,
+  "prec": "broader",
+  "matched": "Sussex County, Virginia",
+  "osm": "relation/2534207",
+  "display": "Sussex County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "alexandria, virginia": {
   "raw": "Alexandria, Virginia",
@@ -116,6 +207,19 @@
   "kind": "city",
   "at": "2026-10-30"
  },
+ "alleghany county, virginia": {
+  "raw": "Alleghany Co., VA",
+  "q": "Alleghany County, Virginia",
+  "status": "ok",
+  "lat": 37.8167,
+  "lon": -80.02272,
+  "prec": "exact",
+  "matched": "Alleghany County, Virginia",
+  "osm": "relation/2532612",
+  "display": "Alleghany County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "allegheny county, pennsylvania": {
   "raw": "Allegheny County, Pennsylvania",
   "q": "Allegheny County, Pennsylvania",
@@ -128,6 +232,19 @@
   "display": "Allegheny County, Pennsylvania, United States",
   "kind": "county",
   "at": "2026-10-30"
+ },
+ "allen county, ky": {
+  "raw": "Allen Co., KY",
+  "q": "Allen County, KY",
+  "status": "ok",
+  "lat": 36.7529,
+  "lon": -86.19241,
+  "prec": "exact",
+  "matched": "Allen County, KY",
+  "osm": "relation/1846496",
+  "display": "Allen County, Kentucky, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "alwalton, huntingdonshire, england": {
   "raw": "Alwalton, Huntingdonshire, England",
@@ -207,6 +324,84 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "amherst, amherst, virginia": {
+  "raw": "Amherst, Amherst, Virginia",
+  "q": "Amherst, Amherst, Virginia",
+  "status": "ok",
+  "lat": 37.58514,
+  "lon": -79.05141,
+  "prec": "exact",
+  "matched": "Amherst, Amherst, Virginia",
+  "osm": "relation/206956",
+  "display": "Amherst, Amherst County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "anawalt, west virginia": {
+  "raw": "Anawalt, West Virginia",
+  "q": "Anawalt, West Virginia",
+  "status": "ok",
+  "lat": 37.33595,
+  "lon": -81.43649,
+  "prec": "exact",
+  "matched": "Anawalt, West Virginia",
+  "osm": "relation/240101",
+  "display": "Anawalt, McDowell County, West Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "annapolis, anne arundel county, maryland": {
+  "raw": "Annapolis, Anne Arundel County, Maryland",
+  "q": "Annapolis, Anne Arundel County, Maryland",
+  "status": "ok",
+  "lat": 38.97864,
+  "lon": -76.49279,
+  "prec": "exact",
+  "matched": "Annapolis, Anne Arundel County, Maryland",
+  "osm": "relation/133571",
+  "display": "Annapolis, Anne Arundel County, Maryland, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "antioch baptist church cemetery, yale, sussex county, virginia": {
+  "raw": "Antioch Baptist Church Cemetery, Yale, Sussex Co., VA",
+  "q": "Antioch Baptist Church Cemetery, Yale, Sussex County, Virginia",
+  "status": "ok",
+  "lat": 36.84571,
+  "lon": -77.28747,
+  "prec": "broader",
+  "matched": "Yale, Sussex County, Virginia",
+  "osm": "node/158261014",
+  "display": "Yale, Sussex County, Virginia, 23897, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "apt 76 c, fredericksburg, virginia": {
+  "raw": "Apt 76 C, Fredericksburg, Virginia",
+  "q": "Apt 76 C, Fredericksburg, Virginia",
+  "status": "ok",
+  "lat": 38.30493,
+  "lon": -77.48593,
+  "prec": "exact",
+  "matched": "Apt 76 C, Fredericksburg, Virginia",
+  "osm": "way/192355286",
+  "display": "Monticello Apartment Complex, College Heights, Fredericksburg, Virginia, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
+ "arlington national cemetery, arlington, virginia": {
+  "raw": "Arlington National Cemetery, Arlington, Virginia",
+  "q": "Arlington National Cemetery, Arlington, Virginia",
+  "status": "ok",
+  "lat": 38.87854,
+  "lon": -77.06911,
+  "prec": "exact",
+  "matched": "Arlington National Cemetery, Arlington, Virginia",
+  "osm": "relation/2475077",
+  "display": "Arlington National Cemetery, 1, Rosslyn, Arlington, Arlington County, Virginia, 22211, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "augusta county, virginia": {
   "raw": "Augusta Co., VA",
   "q": "Augusta County, Virginia",
@@ -232,6 +427,19 @@
   "display": "Aurora, Aurora Township, Kane County, Illinois, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "baden-wurttemberg, germany": {
+  "raw": "Baden-Wurttemberg, Germany",
+  "q": "Baden-Wurttemberg, Germany",
+  "status": "ok",
+  "lat": 48.53775,
+  "lon": 9.04117,
+  "prec": "exact",
+  "matched": "Baden-Wurttemberg, Germany",
+  "osm": "relation/62611",
+  "display": "Baden-Württemberg, Germany",
+  "kind": "state",
+  "at": "2026-12-28"
  },
  "baldwin, pennsylvania": {
   "raw": "Baldwin, Pennsylvania",
@@ -298,6 +506,19 @@
   "kind": "neighbourhood",
   "at": "2026-10-30"
  },
+ "bartley, mcdowell, west virginia": {
+  "raw": "Bartley, McDowell, West Virginia",
+  "q": "Bartley, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.33913,
+  "lon": -81.73591,
+  "prec": "exact",
+  "matched": "Bartley, McDowell, West Virginia",
+  "osm": "node/154176082",
+  "display": "Bartley, McDowell County, West Virginia, 24813, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "beaufort county, north carolina": {
   "raw": "Beaufort Co., NC",
   "q": "Beaufort County, North Carolina",
@@ -323,6 +544,19 @@
   "display": "Beauvale, Hucknall, Ashfield, Nottinghamshire, East Midlands, England, NG15 6PH, United Kingdom",
   "kind": "suburb",
   "at": "2026-10-30"
+ },
+ "beaver pond district, mercer, west virginia": {
+  "raw": "Beaver Pond District, Mercer, West Virginia",
+  "q": "Beaver Pond District, Mercer, West Virginia",
+  "status": "ok",
+  "lat": 37.40719,
+  "lon": -81.11072,
+  "prec": "broader",
+  "matched": "Mercer, West Virginia",
+  "osm": "relation/2535270",
+  "display": "Mercer County, West Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "bedford county, virginia": {
   "raw": "Bedford Co., Virginia",
@@ -402,6 +636,19 @@
   "kind": "hamlet",
   "at": "2026-11-26"
  },
+ "bennetts creek, frederick county, maryland": {
+  "raw": "Bennett's Creek, Frederick County, Maryland",
+  "q": "Bennett's Creek, Frederick County, Maryland",
+  "status": "ok",
+  "lat": 39.46085,
+  "lon": -77.41181,
+  "prec": "broader",
+  "matched": "Frederick County, Maryland",
+  "osm": "relation/936973",
+  "display": "Frederick County, Maryland, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "berceto, parma, italy": {
   "raw": "Berceto, Parma, Italy",
   "q": "Berceto, Parma, Italy",
@@ -414,6 +661,19 @@
   "display": "Berceto, Parma, Emilia-Romagna, 43042, Italy",
   "kind": "village",
   "at": "2026-11-02"
+ },
+ "berea church cemetery, new hope, perquimans county, north carolina": {
+  "raw": "Berea Church Cemetery, New Hope, Perquimans County, North Carolina",
+  "q": "Berea Church Cemetery, New Hope, Perquimans County, North Carolina",
+  "status": "ok",
+  "lat": 36.15433,
+  "lon": -76.31438,
+  "prec": "broader",
+  "matched": "New Hope, Perquimans County, North Carolina",
+  "osm": "node/158630658",
+  "display": "New Hope, Perquimans County, North Carolina, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
  },
  "bergenfield, new jersey": {
   "raw": "Bergenfield, NJ",
@@ -428,6 +688,19 @@
   "kind": "town",
   "at": "2026-10-18"
  },
+ "bern": {
+  "raw": "Bern",
+  "q": "Bern",
+  "status": "ok",
+  "lat": 46.94847,
+  "lon": 7.45217,
+  "prec": "exact",
+  "matched": "Bern",
+  "osm": "relation/1682378",
+  "display": "Bern, Bern-Mittelland administrative district, Bernese Mittelland administrative region, Bern, Switzerland",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "bethel park, allegheny, pennsylvania": {
   "raw": "Bethel Park, Allegheny, Pennsylvania",
   "q": "Bethel Park, Allegheny, Pennsylvania",
@@ -440,6 +713,97 @@
   "display": "Bethel Park, Allegheny County, Pennsylvania, 15102, United States",
   "kind": "town",
   "at": "2026-10-30"
+ },
+ "beulaville cemetery, beulaville, duplin county, north carolina": {
+  "raw": "Beulaville Cemetery, Beulaville, Duplin County, North Carolina",
+  "q": "Beulaville Cemetery, Beulaville, Duplin County, North Carolina",
+  "status": "ok",
+  "lat": 34.92378,
+  "lon": -77.77387,
+  "prec": "broader",
+  "matched": "Beulaville, Duplin County, North Carolina",
+  "osm": "relation/179766",
+  "display": "Beulaville, Duplin County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "beulaville, duplin county, north carolina": {
+  "raw": "Beulaville, Duplin County, North Carolina",
+  "q": "Beulaville, Duplin County, North Carolina",
+  "status": "ok",
+  "lat": 34.92378,
+  "lon": -77.77387,
+  "prec": "exact",
+  "matched": "Beulaville, Duplin County, North Carolina",
+  "osm": "relation/179766",
+  "display": "Beulaville, Duplin County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "beulaville, duplin, north carolina": {
+  "raw": "Beulaville, Duplin, North Carolina",
+  "q": "Beulaville, Duplin, North Carolina",
+  "status": "ok",
+  "lat": 34.92378,
+  "lon": -77.77387,
+  "prec": "exact",
+  "matched": "Beulaville, Duplin, North Carolina",
+  "osm": "relation/179766",
+  "display": "Beulaville, Duplin County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "beulaville, limestone township, duplin, north carolina": {
+  "raw": "Beulaville, Limestone Township, Duplin, North Carolina",
+  "q": "Beulaville, Limestone Township, Duplin, North Carolina",
+  "status": "ok",
+  "lat": 34.92378,
+  "lon": -77.77387,
+  "prec": "exact",
+  "matched": "Beulaville (near Duplin, North Carolina)",
+  "osm": "relation/179766",
+  "display": "Beulaville, Duplin County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "big creek district, mcdowell, west virginia": {
+  "raw": "Big Creek District, McDowell, West Virginia",
+  "q": "Big Creek District, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.40289,
+  "lon": -81.38038,
+  "prec": "broader",
+  "matched": "McDowell, West Virginia",
+  "osm": "node/154341823",
+  "display": "McDowell, McDowell County, West Virginia, 24868, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "big creek, mcdowell, west virginia": {
+  "raw": "Big Creek, McDowell, West Virginia",
+  "q": "Big Creek, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.30824,
+  "lon": -81.63951,
+  "prec": "exact",
+  "matched": "Big Creek, McDowell, West Virginia",
+  "osm": "way/664685169",
+  "display": "Big Creek, McDowell County, West Virginia, United States",
+  "kind": "river",
+  "at": "2026-12-28"
+ },
+ "birmingham, jefferson county, alabama": {
+  "raw": "Birmingham, Jefferson County, Alabama",
+  "q": "Birmingham, Jefferson County, Alabama",
+  "status": "ok",
+  "lat": 33.52068,
+  "lon": -86.80243,
+  "prec": "exact",
+  "matched": "Birmingham, Jefferson County, Alabama",
+  "osm": "relation/111031",
+  "display": "Birmingham, Jefferson County, Alabama, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "black creek, southampton county, virginia": {
   "raw": "Black Creek, Southampton Co., VA",
@@ -480,6 +844,19 @@
   "kind": "cemetery",
   "at": "2026-11-24"
  },
+ "blandford cemetery, petersburg, virginia": {
+  "raw": "Blandford Cemetery, Petersburg, VA",
+  "q": "Blandford Cemetery, Petersburg, Virginia",
+  "status": "ok",
+  "lat": 37.22672,
+  "lon": -77.3835,
+  "prec": "exact",
+  "matched": "Blandford Cemetery, Petersburg, Virginia",
+  "osm": "way/993814643",
+  "display": "Blandford Cemetery, Petersburg, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "blofield, norfolk, england": {
   "raw": "Blofield, Norfolk, England",
   "q": "Blofield, Norfolk, England",
@@ -492,6 +869,97 @@
   "display": "Blofield, Broadland, Norfolk, England, United Kingdom",
   "kind": "village",
   "at": "2026-10-30"
+ },
+ "blountville, sullivan county, tennessee": {
+  "raw": "Blountville, Sullivan County, Tennessee",
+  "q": "Blountville, Sullivan County, Tennessee",
+  "status": "ok",
+  "lat": 36.53316,
+  "lon": -82.32681,
+  "prec": "exact",
+  "matched": "Blountville, Sullivan County, Tennessee",
+  "osm": "relation/195998",
+  "display": "Blountville, Sullivan County, East Tennessee, Tennessee, 37617, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "blountville, sullivan, tennessee": {
+  "raw": "Blountville, Sullivan, Tennessee",
+  "q": "Blountville, Sullivan, Tennessee",
+  "status": "ok",
+  "lat": 36.53316,
+  "lon": -82.32681,
+  "prec": "exact",
+  "matched": "Blountville, Sullivan, Tennessee",
+  "osm": "relation/195998",
+  "display": "Blountville, Sullivan County, East Tennessee, Tennessee, 37617, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "blue ridge sanatorium, charlottesville, virginia": {
+  "raw": "Blue Ridge Sanatorium, Charlottesville, Virginia",
+  "q": "Blue Ridge Sanatorium, Charlottesville, Virginia",
+  "status": "ok",
+  "lat": 38.0076,
+  "lon": -78.47353,
+  "prec": "exact",
+  "matched": "Blue Ridge Sanatorium (near Charlottesville, Virginia)",
+  "osm": "way/844694805",
+  "display": "Blue Ridge Sanatorium, I 64, Albemarle County, Virginia, 22902, United States",
+  "kind": "historic",
+  "at": "2026-12-28"
+ },
+ "bluefield, mercer county, west virginia": {
+  "raw": "Bluefield, Mercer County, West Virginia",
+  "q": "Bluefield, Mercer County, West Virginia",
+  "status": "ok",
+  "lat": 37.26984,
+  "lon": -81.22232,
+  "prec": "exact",
+  "matched": "Bluefield, Mercer County, West Virginia",
+  "osm": "relation/239903",
+  "display": "Bluefield, Mercer County, West Virginia, 24701, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "bluefield, mercer, west virginia": {
+  "raw": "Bluefield, Mercer, West Virginia",
+  "q": "Bluefield, Mercer, West Virginia",
+  "status": "ok",
+  "lat": 37.26984,
+  "lon": -81.22232,
+  "prec": "exact",
+  "matched": "Bluefield, Mercer, West Virginia",
+  "osm": "relation/239903",
+  "display": "Bluefield, Mercer County, West Virginia, 24701, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "bluefield, tazewell county, virginia": {
+  "raw": "Bluefield, Tazewell County, Virginia",
+  "q": "Bluefield, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.25261,
+  "lon": -81.27134,
+  "prec": "exact",
+  "matched": "Bluefield, Tazewell County, Virginia",
+  "osm": "relation/206936",
+  "display": "Bluefield, Tazewell County, Virginia, 24605, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "bluefield, tazewell, virginia": {
+  "raw": "Bluefield, Tazewell, Virginia",
+  "q": "Bluefield, Tazewell, Virginia",
+  "status": "ok",
+  "lat": 37.25261,
+  "lon": -81.27134,
+  "prec": "exact",
+  "matched": "Bluefield, Tazewell, Virginia",
+  "osm": "relation/206936",
+  "display": "Bluefield, Tazewell County, Virginia, 24605, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "bluefield, virginia": {
   "raw": "Bluefield, Virginia",
@@ -532,6 +1000,19 @@
   "kind": "city",
   "at": "2026-12-22"
  },
+ "bowling green township, caroline county, virginia": {
+  "raw": "Bowling Green Township, Caroline County, Virginia",
+  "q": "Bowling Green Township, Caroline County, Virginia",
+  "status": "ok",
+  "lat": 38.03203,
+  "lon": -77.36236,
+  "prec": "broader",
+  "matched": "Caroline County, Virginia",
+  "osm": "relation/2534169",
+  "display": "Caroline County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "bowling green, caroline county, virginia": {
   "raw": "Bowling Green, Caroline County, Virginia",
   "q": "Bowling Green, Caroline County, Virginia",
@@ -544,6 +1025,32 @@
   "display": "Bowling Green, Caroline County, Virginia, United States",
   "kind": "town",
   "at": "2026-10-30"
+ },
+ "box 32, madison, virginia": {
+  "raw": "Box 32, Madison, Virginia",
+  "q": "Box 32, Madison, Virginia",
+  "status": "ok",
+  "lat": 38.37999,
+  "lon": -78.25768,
+  "prec": "broader",
+  "matched": "Madison, Virginia",
+  "osm": "relation/206944",
+  "display": "Madison, Madison County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "boykins depot, southampton county, virginia": {
+  "raw": "Boykin's Depot, Southampton Co., VA",
+  "q": "Boykin's Depot, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.69594,
+  "lon": -77.1586,
+  "prec": "broader",
+  "matched": "Southampton County, Virginia",
+  "osm": "relation/2534205",
+  "display": "Southampton County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "boykins, southampton county, virginia": {
   "raw": "Boykins, Southampton Co., VA",
@@ -636,6 +1143,19 @@
   "kind": "village",
   "at": "2026-10-30"
  },
+ "bronx, new york city, new york": {
+  "raw": "Bronx, New York City, New York",
+  "q": "Bronx, New York City, New York",
+  "status": "ok",
+  "lat": 40.84665,
+  "lon": -73.87859,
+  "prec": "exact",
+  "matched": "Bronx, New York City, New York",
+  "osm": "relation/9691916",
+  "display": "The Bronx, Bronx County, New York, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
  "brunswick county, virginia": {
   "raw": "Brunswick Co., VA",
   "q": "Brunswick County, Virginia",
@@ -661,6 +1181,32 @@
   "display": "Brunswick County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "buckhorn, nansemond county, virginia": {
+  "raw": "Buckhorn, Nansemond Co., VA",
+  "q": "Buckhorn, Nansemond County, Virginia",
+  "status": "ok",
+  "lat": 36.73755,
+  "lon": -76.58223,
+  "prec": "broader",
+  "matched": "Nansemond County, Virginia",
+  "osm": "way/384049622",
+  "display": "Suffolk Visitor Center, 524, North Main Street, Suffolk, Virginia, 23434, United States",
+  "kind": "information",
+  "at": "2026-12-28"
+ },
+ "buckingham county, virginia": {
+  "raw": "Buckingham County, Virginia",
+  "q": "Buckingham County, Virginia",
+  "status": "ok",
+  "lat": 37.55588,
+  "lon": -78.55472,
+  "prec": "exact",
+  "matched": "Buckingham County, Virginia",
+  "osm": "relation/2534168",
+  "display": "Buckingham County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "bulger, smith twp, washington, pennsylvania": {
   "raw": "Bulger, Smith Twp, Washington, Pennsylvania",
@@ -896,6 +1442,32 @@
   "kind": "park",
   "at": "2026-10-30"
  },
+ "burlington, alamance county, north carolina": {
+  "raw": "Burlington, Alamance Co., NC",
+  "q": "Burlington, Alamance County, North Carolina",
+  "status": "ok",
+  "lat": 36.09569,
+  "lon": -79.4378,
+  "prec": "exact",
+  "matched": "Burlington, Alamance County, North Carolina",
+  "osm": "relation/179970",
+  "display": "Burlington, Alamance County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "burlington, north carolina": {
+  "raw": "Burlington, NC",
+  "q": "Burlington, North Carolina",
+  "status": "ok",
+  "lat": 36.09569,
+  "lon": -79.4378,
+  "prec": "exact",
+  "matched": "Burlington, North Carolina",
+  "osm": "relation/179970",
+  "display": "Burlington, Alamance County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "burying ground at colemans station, north east, dutchess county, new york": {
   "raw": "burying ground at Coleman's Station, North East, Dutchess County, N.Y",
   "q": "burying ground at Coleman's Station, North East, Dutchess County, New York",
@@ -1039,6 +1611,19 @@
   "kind": "tourism",
   "at": "2026-12-18"
  },
+ "campbell, virginia": {
+  "raw": "Campbell, Virginia",
+  "q": "Campbell, Virginia",
+  "status": "ok",
+  "lat": 38.03181,
+  "lon": -78.30223,
+  "prec": "exact",
+  "matched": "Campbell, Virginia",
+  "osm": "node/158515367",
+  "display": "Campbell, Albemarle County, Virginia, 22947, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "canonsburg, washington, pennsylvania": {
   "raw": "Canonsburg, Washington, Pennsylvania",
   "q": "Canonsburg, Washington, Pennsylvania",
@@ -1064,6 +1649,19 @@
   "display": "Cape Girardeau, Cape Girardeau County, Missouri, United States",
   "kind": "city",
   "at": "2026-12-21"
+ },
+ "capron cemetery, virginia": {
+  "raw": "Capron Cemetery, Virginia",
+  "q": "Capron Cemetery, Virginia",
+  "status": "ok",
+  "lat": 36.70294,
+  "lon": -77.20711,
+  "prec": "exact",
+  "matched": "Capron Cemetery, Virginia",
+  "osm": "way/1473292678",
+  "display": "Capron Cemetery, Southampton County, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "capron, southampton county, virginia": {
   "raw": "Capron, Southampton Co., VA",
@@ -1104,6 +1702,32 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "carrsville, virginia": {
+  "raw": "Carrsville, VA",
+  "q": "Carrsville, Virginia",
+  "status": "ok",
+  "lat": 36.71182,
+  "lon": -76.82607,
+  "prec": "exact",
+  "matched": "Carrsville, Virginia",
+  "osm": "node/158550631",
+  "display": "Carrsville, Isle of Wight County, Virginia, 23315, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "carson city, ormsby, nevada": {
+  "raw": "Carson City, Ormsby, Nevada",
+  "q": "Carson City, Ormsby, Nevada",
+  "status": "ok",
+  "lat": 39.16633,
+  "lon": -119.76704,
+  "prec": "exact",
+  "matched": "Carson City (near Ormsby, Nevada)",
+  "osm": "relation/166460",
+  "display": "Carson City, Nevada, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "casa pesci, pietramogolana, berceto, parma, italy": {
   "raw": "Casa Pesci, Pietramogolana, Berceto, Parma, Italy",
   "q": "Casa Pesci, Pietramogolana, Berceto, Parma, Italy",
@@ -1116,6 +1740,45 @@
   "display": "Casa Pesci, Gaietta, Pagazzano, Berceto, Parma, Emilia-Romagna, 43040, Italy",
   "kind": "isolated_dwelling",
   "at": "2026-11-02"
+ },
+ "caversfield, buckinghamshire, england": {
+  "raw": "Caversfield, Buckinghamshire, England",
+  "q": "Caversfield, Buckinghamshire, England",
+  "status": "ok",
+  "lat": 51.91991,
+  "lon": -1.14749,
+  "prec": "exact",
+  "matched": "Caversfield (near Buckinghamshire, England)",
+  "osm": "relation/4176615",
+  "display": "Caversfield, Oxfordshire, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "cedar hill cemetery, suffolk, virginia": {
+  "raw": "Cedar Hill Cemetery, Suffolk, Virginia",
+  "q": "Cedar Hill Cemetery, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.73628,
+  "lon": -76.5795,
+  "prec": "exact",
+  "matched": "Cedar Hill Cemetery, Suffolk, Virginia",
+  "osm": "way/48823116",
+  "display": "Cedar Hill Cemetery, Suffolk, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
+ "cedar hill, suffolk, virginia": {
+  "raw": "Cedar Hill, Suffolk, Virginia",
+  "q": "Cedar Hill, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.73628,
+  "lon": -76.5795,
+  "prec": "exact",
+  "matched": "Cedar Hill, Suffolk, Virginia",
+  "osm": "way/48823116",
+  "display": "Cedar Hill Cemetery, Suffolk, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "cemetery at spencers corners, town of north east": {
   "raw": "cemetery at Spencer's Corners, Town of North East",
@@ -1155,6 +1818,19 @@
   "display": "Chapel Hill, Orange County, North Carolina, United States",
   "kind": "city",
   "at": "2026-12-21"
+ },
+ "charlestown, massachusetts": {
+  "raw": "Charlestown, Massachusetts",
+  "q": "Charlestown, Massachusetts",
+  "status": "ok",
+  "lat": 42.37787,
+  "lon": -71.062,
+  "prec": "exact",
+  "matched": "Charlestown, Massachusetts",
+  "osm": "relation/4033666",
+  "display": "Charlestown, Boston, Suffolk County, Massachusetts, 02129, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
  },
  "charlotte county, virginia": {
   "raw": "Charlotte Co., VA",
@@ -1234,6 +1910,19 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "chowan precinct, north carolina": {
+  "raw": "Chowan Precinct, NC",
+  "q": "Chowan Precinct, North Carolina",
+  "status": "ok",
+  "lat": 35.67296,
+  "lon": -79.03929,
+  "prec": "region",
+  "matched": "North Carolina",
+  "osm": "relation/224045",
+  "display": "North Carolina, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
  "church of san siro, valmozzola": {
   "raw": "church of San Siro, Valmozzola",
   "q": "San Siro, Valmozzola",
@@ -1266,6 +1955,45 @@
   "status": "not-found",
   "at": "2026-12-26"
  },
+ "clear fork district, tazewell county, virginia": {
+  "raw": "Clear Fork District, Tazewell County, Virginia",
+  "q": "Clear Fork District, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.1236,
+  "lon": -81.56841,
+  "prec": "broader",
+  "matched": "Tazewell County, Virginia",
+  "osm": "relation/2532638",
+  "display": "Tazewell County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "clear fork district, tazewell, virginia": {
+  "raw": "Clear Fork District, Tazewell, Virginia",
+  "q": "Clear Fork District, Tazewell, Virginia",
+  "status": "ok",
+  "lat": 37.11625,
+  "lon": -81.51946,
+  "prec": "broader",
+  "matched": "Tazewell, Virginia",
+  "osm": "relation/206934",
+  "display": "Tazewell, Tazewell County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "clear fork magisterial district, tazewell, virginia": {
+  "raw": "Clear Fork Magisterial District, Tazewell, Virginia",
+  "q": "Clear Fork Magisterial District, Tazewell, Virginia",
+  "status": "ok",
+  "lat": 37.11625,
+  "lon": -81.51946,
+  "prec": "broader",
+  "matched": "Tazewell, Virginia",
+  "osm": "relation/206934",
+  "display": "Tazewell, Tazewell County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "cleveland, ohio": {
   "raw": "Cleveland, Ohio",
   "q": "Cleveland, Ohio",
@@ -1278,6 +2006,58 @@
   "display": "Cleveland, Cuyahoga County, Ohio, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "cleveland, russell, virginia": {
+  "raw": "Cleveland, Russell, Virginia",
+  "q": "Cleveland, Russell, Virginia",
+  "status": "ok",
+  "lat": 36.944,
+  "lon": -82.15189,
+  "prec": "exact",
+  "matched": "Cleveland, Russell, Virginia",
+  "osm": "relation/206962",
+  "display": "Cleveland, Russell County, Virginia, 24225, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "clifton street, hampton, virginia": {
+  "raw": "Clifton Street, Hampton, Virginia",
+  "q": "Clifton Street, Hampton, Virginia",
+  "status": "ok",
+  "lat": 36.99933,
+  "lon": -76.38505,
+  "prec": "exact",
+  "matched": "Clifton Street, Hampton, Virginia",
+  "osm": "way/20579932",
+  "display": "Clifton Street, Wythe, Hampton, Virginia, 23661, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
+ "clover, south carolina": {
+  "raw": "Clover, SC",
+  "q": "Clover, South Carolina",
+  "status": "ok",
+  "lat": 35.11125,
+  "lon": -81.22646,
+  "prec": "exact",
+  "matched": "Clover, South Carolina",
+  "osm": "relation/194086",
+  "display": "Clover, York County, South Carolina, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "colonial grove memorial park, virginia": {
+  "raw": "Colonial Grove Memorial Park, Virginia",
+  "q": "Colonial Grove Memorial Park, Virginia",
+  "status": "ok",
+  "lat": 36.77352,
+  "lon": -76.09157,
+  "prec": "exact",
+  "matched": "Colonial Grove Memorial Park, Virginia",
+  "osm": "way/47609118",
+  "display": "Colonial Grove Memorial Park, Landstown, Virginia Beach, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "colonial heights, virginia": {
   "raw": "Colonial Heights, VA",
@@ -1435,6 +2215,19 @@
   "kind": "island",
   "at": "2026-10-18"
  },
+ "cross-hill cemetery, sunbury, gates county, north carolina": {
+  "raw": "Cross-Hill Cemetery, Sunbury, Gates County, North Carolina",
+  "q": "Cross-Hill Cemetery, Sunbury, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.43839,
+  "lon": -76.61094,
+  "prec": "exact",
+  "matched": "Cross-Hill Cemetery, Sunbury, Gates County, North Carolina",
+  "osm": "way/1285166111",
+  "display": "Cross-Hill Cemetery, Sunbury, Gates County, North Carolina, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "culpeper county, virginia": {
   "raw": "Culpeper Co., Virginia",
   "q": "Culpeper County, Virginia",
@@ -1447,6 +2240,58 @@
   "display": "Culpeper County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "cumberland district, new kent, virginia": {
+  "raw": "Cumberland District, New Kent, Virginia",
+  "q": "Cumberland District, New Kent, Virginia",
+  "status": "ok",
+  "lat": 37.51786,
+  "lon": -76.97836,
+  "prec": "broader",
+  "matched": "New Kent, Virginia",
+  "osm": "node/158517937",
+  "display": "New Kent, New Kent County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "cumberland, new kent, virginia": {
+  "raw": "Cumberland, New Kent, Virginia",
+  "q": "Cumberland, New Kent, Virginia",
+  "status": "ok",
+  "lat": 37.54475,
+  "lon": -76.98765,
+  "prec": "exact",
+  "matched": "Cumberland, New Kent, Virginia",
+  "osm": "relation/11823763",
+  "display": "Vandell Preserve at Cumberland Marsh, New Kent, New Kent County, Virginia, United States",
+  "kind": "nature_reserve",
+  "at": "2026-12-28"
+ },
+ "damascus christian church cemetery, sunbury, gates county, north carolina": {
+  "raw": "Damascus Christian Church Cemetery, Sunbury, Gates County, North Carolina",
+  "q": "Damascus Christian Church Cemetery, Sunbury, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44129,
+  "lon": -76.61054,
+  "prec": "broader",
+  "matched": "Sunbury, Gates County, North Carolina",
+  "osm": "node/158318633",
+  "display": "Sunbury, Gates County, North Carolina, 27979, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "damascus church, sunbury, gates county, north carolina": {
+  "raw": "Damascus Church, Sunbury, Gates County, North Carolina",
+  "q": "Damascus Church, Sunbury, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44619,
+  "lon": -76.60719,
+  "prec": "exact",
+  "matched": "Damascus Church, Sunbury, Gates County, North Carolina",
+  "osm": "way/1284914624",
+  "display": "Damascus Christian Church, 84, NC 32, Kellogs Fork, Sunbury, Gates County, North Carolina, 27979, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
  },
  "davidson county, north carolina": {
   "raw": "Davidson County, North Carolina",
@@ -1461,6 +2306,32 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "dayton, maryland": {
+  "raw": "Dayton, Maryland",
+  "q": "Dayton, Maryland",
+  "status": "ok",
+  "lat": 39.23927,
+  "lon": -76.98664,
+  "prec": "exact",
+  "matched": "Dayton, Maryland",
+  "osm": "node/158624712",
+  "display": "Dayton, Howard County, Maryland, 21036, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "dilley, frio county, tx": {
+  "raw": "Dilley, Frio Co., TX",
+  "q": "Dilley, Frio County, TX",
+  "status": "ok",
+  "lat": 28.6696,
+  "lon": -99.1672,
+  "prec": "exact",
+  "matched": "Dilley, Frio County, TX",
+  "osm": "relation/113275",
+  "display": "Dilley, Frio County, Texas, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "dinwiddie county, virginia": {
   "raw": "Dinwiddie County, Virginia",
   "q": "Dinwiddie County, Virginia",
@@ -1474,6 +2345,32 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "dolphin, brunswick county, virginia": {
+  "raw": "Dolphin, Brunswick Co., VA",
+  "q": "Dolphin, Brunswick County, Virginia",
+  "status": "ok",
+  "lat": 36.82931,
+  "lon": -77.78694,
+  "prec": "exact",
+  "matched": "Dolphin, Brunswick County, Virginia",
+  "osm": "node/158262103",
+  "display": "Dolphin, Brunswick County, Virginia, 23843, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "dorchester, dorset, england": {
+  "raw": "Dorchester, Dorset, England",
+  "q": "Dorchester, Dorset, England",
+  "status": "ok",
+  "lat": 50.71321,
+  "lon": -2.43712,
+  "prec": "exact",
+  "matched": "Dorchester, Dorset, England",
+  "osm": "relation/5669393",
+  "display": "Dorchester, Dorset, England, United Kingdom",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "dorchester, england": {
   "raw": "Dorchester, England",
   "q": "Dorchester, England",
@@ -1486,6 +2383,19 @@
   "display": "Dorchester, Dorset, England, United Kingdom",
   "kind": "town",
   "at": "2026-12-26"
+ },
+ "dorchester, massachusetts": {
+  "raw": "Dorchester, Massachusetts",
+  "q": "Dorchester, Massachusetts",
+  "status": "ok",
+  "lat": 42.29732,
+  "lon": -71.0745,
+  "prec": "exact",
+  "matched": "Dorchester, Massachusetts",
+  "osm": "relation/4033668",
+  "display": "Dorchester, Boston, Suffolk County, Massachusetts, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
  },
  "dormont, allegheny, pennsylvania": {
   "raw": "Dormont, Allegheny, Pennsylvania",
@@ -1513,6 +2423,19 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "douglas, nevada": {
+  "raw": "Douglas, Nevada",
+  "q": "Douglas, Nevada",
+  "status": "ok",
+  "lat": 38.90726,
+  "lon": -119.62018,
+  "prec": "exact",
+  "matched": "Douglas, Nevada",
+  "osm": "relation/166454",
+  "display": "Douglas County, Nevada, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "dover, new york": {
   "raw": "Dover, N.Y",
   "q": "Dover, New York",
@@ -1525,6 +2448,32 @@
   "display": "Town of Dover, Dutchess County, New York, United States",
   "kind": "municipality",
   "at": "2026-12-18"
+ },
+ "drewryville baptist church cemetery, southampton county, virginia": {
+  "raw": "Drewryville Baptist Church Cemetery, Southampton Co., VA",
+  "q": "Drewryville Baptist Church Cemetery, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.69594,
+  "lon": -77.1586,
+  "prec": "broader",
+  "matched": "Southampton County, Virginia",
+  "osm": "relation/2534205",
+  "display": "Southampton County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "drewryville baptist church cemetery, virginia": {
+  "raw": "Drewryville Baptist Church Cemetery, Virginia",
+  "q": "Drewryville Baptist Church Cemetery, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-28"
  },
  "drewryville, southampton county, virginia": {
   "raw": "Drewryville, Southampton Co., VA",
@@ -1551,6 +2500,19 @@
   "display": "Drewryville, Southampton County, Virginia, 23844, United States",
   "kind": "hamlet",
   "at": "2026-10-18"
+ },
+ "drum hill": {
+  "raw": "Drum Hill",
+  "q": "Drum Hill",
+  "status": "ok",
+  "lat": 36.54186,
+  "lon": -76.72549,
+  "prec": "exact",
+  "matched": "Drum Hill",
+  "osm": "node/158636578",
+  "display": "Drum Hill, Gates County, North Carolina, 23438, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
  },
  "dublin, pulaski county, virginia": {
   "raw": "Dublin, Pulaski Co., Virginia",
@@ -1656,6 +2618,19 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "el dorado, ks": {
+  "raw": "El Dorado, KS",
+  "q": "El Dorado, KS",
+  "status": "ok",
+  "lat": 37.8173,
+  "lon": -96.85374,
+  "prec": "exact",
+  "matched": "El Dorado, KS",
+  "osm": "relation/129764",
+  "display": "El Dorado, Butler County, Kansas, 67042, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "elams, north carolina": {
   "raw": "Elams, NC",
   "q": "Elams, North Carolina",
@@ -1668,6 +2643,51 @@
   "display": "Elams, Warren County, North Carolina, United States",
   "kind": "hamlet",
   "at": "2026-12-13"
+ },
+ "electric ave, wythe magisterial district, elizabeth city county, virginia": {
+  "raw": "Electric Ave., Wythe Magisterial District, Elizabeth City County, Virginia",
+  "q": "Electric Ave, Wythe Magisterial District, Elizabeth City County, Virginia",
+  "status": "ok",
+  "lat": 38.89802,
+  "lon": -77.22641,
+  "prec": "fuzzy",
+  "matched": "Electric Ave, Virginia",
+  "osm": "way/8830632",
+  "display": "Electric Avenue, Glenmere, Dunn Loring, Fairfax County, Virginia, 22180, United States",
+  "kind": "tertiary",
+  "at": "2026-12-28"
+ },
+ "elizabeth buxton hospital": {
+  "raw": "Elizabeth Buxton Hospital",
+  "q": "Elizabeth Buxton Hospital",
+  "status": "not-found",
+  "at": "2026-12-28"
+ },
+ "elizabeth city, north carolina": {
+  "raw": "Elizabeth City, NC",
+  "q": "Elizabeth City, North Carolina",
+  "status": "ok",
+  "lat": 36.30102,
+  "lon": -76.22037,
+  "prec": "exact",
+  "matched": "Elizabeth City, North Carolina",
+  "osm": "relation/179745",
+  "display": "Elizabeth City, Pasquotank County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "elizabeth city, pasquotank county, north carolina": {
+  "raw": "Elizabeth City, Pasquotank County, North Carolina",
+  "q": "Elizabeth City, Pasquotank County, North Carolina",
+  "status": "ok",
+  "lat": 36.30102,
+  "lon": -76.22037,
+  "prec": "exact",
+  "matched": "Elizabeth City, Pasquotank County, North Carolina",
+  "osm": "relation/179745",
+  "display": "Elizabeth City, Pasquotank County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "ellis island, new york": {
   "raw": "Ellis Island, New York",
@@ -1694,6 +2714,45 @@
   "display": "Elmwood Cemetery, Oxford, Granville County, North Carolina, United States",
   "kind": "cemetery",
   "at": "2026-12-14"
+ },
+ "elon, alamance county, north carolina": {
+  "raw": "Elon, Alamance Co., NC",
+  "q": "Elon, Alamance County, North Carolina",
+  "status": "ok",
+  "lat": 36.10291,
+  "lon": -79.50669,
+  "prec": "exact",
+  "matched": "Elon, Alamance County, North Carolina",
+  "osm": "relation/179968",
+  "display": "Elon, Alamance County, North Carolina, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "elon, amherst, virginia": {
+  "raw": "Elon, Amherst, Virginia",
+  "q": "Elon, Amherst, Virginia",
+  "status": "ok",
+  "lat": 37.51764,
+  "lon": -79.19503,
+  "prec": "exact",
+  "matched": "Elon, Amherst, Virginia",
+  "osm": "node/158566578",
+  "display": "Elon, Amherst County, Virginia, 24574, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "emporia cemetery, virginia": {
+  "raw": "Emporia Cemetery, Virginia",
+  "q": "Emporia Cemetery, Virginia",
+  "status": "ok",
+  "lat": 36.68924,
+  "lon": -77.5491,
+  "prec": "exact",
+  "matched": "Emporia Cemetery, Virginia",
+  "osm": "way/48850393",
+  "display": "Emporia Cemetery, Emporia, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "emporia, greensville county, virginia": {
   "raw": "Emporia, Greensville Co., VA",
@@ -1760,6 +2819,32 @@
   "kind": "village",
   "at": "2026-10-30"
  },
+ "fairpoint cemetery, fairmont, north carolina": {
+  "raw": "Fairpoint Cemetery, Fairmont, NC",
+  "q": "Fairpoint Cemetery, Fairmont, North Carolina",
+  "status": "ok",
+  "lat": 34.49683,
+  "lon": -79.1142,
+  "prec": "broader",
+  "matched": "Fairmont, North Carolina",
+  "osm": "relation/179885",
+  "display": "Fairmont, Robeson County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "fairpoint freewill baptist church cemetery, robeson county, north carolina": {
+  "raw": "Fairpoint Freewill Baptist Church Cemetery, Robeson Co., NC",
+  "q": "Fairpoint Freewill Baptist Church Cemetery, Robeson County, North Carolina",
+  "status": "ok",
+  "lat": 34.64851,
+  "lon": -79.09549,
+  "prec": "broader",
+  "matched": "Robeson County, North Carolina",
+  "osm": "relation/2528738",
+  "display": "Robeson County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "fairview cemetery, warrenton, warren county, north carolina": {
   "raw": "Fairview Cemetery, Warrenton, Warren Co., NC",
   "q": "Fairview Cemetery, Warrenton, Warren County, North Carolina",
@@ -1785,6 +2870,19 @@
   "display": "Falls Mills, Tazewell County, Virginia, 24613, United States",
   "kind": "village",
   "at": "2026-10-18"
+ },
+ "family cemetery, 9 mar 1932": {
+  "raw": "Family cemetery, 9 Mar 1932",
+  "q": "Family cemetery, 9 Mar 1932",
+  "status": "ok",
+  "lat": 38.33013,
+  "lon": -82.80444,
+  "prec": "exact",
+  "matched": "Family cemetery, 9 Mar 1932",
+  "osm": "way/16130722",
+  "display": "9, Fannin Family Cemetery Road, North Branch, Carter County, Kentucky, 41168, United States",
+  "kind": "place",
+  "at": "2026-12-28"
  },
  "family house, place called cascina, san martino, valmozzola, parma, italy": {
   "raw": "family house, place called Cascina, San Martino, Valmozzola, Parma, Italy",
@@ -1812,6 +2910,58 @@
   "kind": "municipality",
   "at": "2026-11-06"
  },
+ "fayette county, pennsylvania": {
+  "raw": "Fayette County, Pennsylvania",
+  "q": "Fayette County, Pennsylvania",
+  "status": "ok",
+  "lat": 39.92102,
+  "lon": -79.66638,
+  "prec": "exact",
+  "matched": "Fayette County, Pennsylvania",
+  "osm": "relation/417153",
+  "display": "Fayette County, Pennsylvania, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "fayetteville, north carolina": {
+  "raw": "Fayetteville, NC",
+  "q": "Fayetteville, North Carolina",
+  "status": "ok",
+  "lat": 35.05258,
+  "lon": -78.87829,
+  "prec": "exact",
+  "matched": "Fayetteville, North Carolina",
+  "osm": "relation/179846",
+  "display": "Fayetteville, Cumberland County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "five forks baptist church cemetery, simpsonville, south carolina": {
+  "raw": "Five Forks Baptist Church Cemetery, Simpsonville, SC",
+  "q": "Five Forks Baptist Church Cemetery, Simpsonville, South Carolina",
+  "status": "ok",
+  "lat": 34.7373,
+  "lon": -82.25537,
+  "prec": "broader",
+  "matched": "Simpsonville, South Carolina",
+  "osm": "relation/193986",
+  "display": "Simpsonville, Greenville County, South Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "floyd district, scott, virginia": {
+  "raw": "Floyd District, Scott, Virginia",
+  "q": "Floyd District, Scott, Virginia",
+  "status": "ok",
+  "lat": 36.71175,
+  "lon": -82.58931,
+  "prec": "broader",
+  "matched": "Scott, Virginia",
+  "osm": "relation/2532636",
+  "display": "Scott County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "forest lawn cemetery, norfolk, virginia": {
   "raw": "Forest Lawn Cemetery, Norfolk, Va",
   "q": "Forest Lawn Cemetery, Norfolk, Virginia",
@@ -1824,6 +2974,19 @@
   "display": "Forest Lawn Cemetery, Norfolk, Virginia, United States",
   "kind": "cemetery",
   "at": "2026-12-14"
+ },
+ "forest lawn cemetery, richmond, virginia": {
+  "raw": "Forest Lawn Cemetery, Richmond, VA",
+  "q": "Forest Lawn Cemetery, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.59339,
+  "lon": -77.43635,
+  "prec": "exact",
+  "matched": "Forest Lawn Cemetery (near Richmond, Virginia)",
+  "osm": "way/44659688",
+  "display": "Forest Lawn Cemetery, Brook Hill, Henrico County, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "fort bragg, north carolina": {
   "raw": "Fort Bragg, North Carolina",
@@ -1863,6 +3026,19 @@
   "display": "Fort Delaware, New Castle County, Delaware, United States",
   "kind": "protected_area",
   "at": "2026-11-24"
+ },
+ "fort delaware, new york": {
+  "raw": "Fort Delaware, New York",
+  "q": "Fort Delaware, New York",
+  "status": "ok",
+  "lat": 41.61418,
+  "lon": -75.05682,
+  "prec": "exact",
+  "matched": "Fort Delaware, New York",
+  "osm": "way/808858960",
+  "display": "Fort Delaware Museum of Colonial History, Narrowsburg, Town of Tusten, Sullivan County, New York, United States",
+  "kind": "park",
+  "at": "2026-12-28"
  },
  "fort drewry, virginia": {
   "raw": "Fort Drewry, Virginia",
@@ -1916,6 +3092,32 @@
   "kind": "historic",
   "at": "2026-10-18"
  },
+ "fort monroe, new york": {
+  "raw": "Fort Monroe, New York",
+  "q": "Fort Monroe, New York",
+  "status": "ok",
+  "lat": 43.12154,
+  "lon": -77.61697,
+  "prec": "exact",
+  "matched": "Fort Monroe, New York",
+  "osm": "way/249276449",
+  "display": "Fort Hill Terrace, Upper Mount Hope, City of Rochester, Monroe County, New York, 14620, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
+ "fort pulaski, new york": {
+  "raw": "Fort Pulaski, New York",
+  "q": "Fort Pulaski, New York",
+  "status": "ok",
+  "lat": 40.71273,
+  "lon": -74.00602,
+  "prec": "region",
+  "matched": "New York",
+  "osm": "relation/175905",
+  "display": "New York, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "fort sherman, panama": {
   "raw": "Fort Sherman, Panama",
   "q": "Fort Sherman, Panama",
@@ -1942,6 +3144,45 @@
   "kind": "hamlet",
   "at": "2026-10-18"
  },
+ "fort turner, virginia": {
+  "raw": "Fort Turner, Virginia",
+  "q": "Fort Turner, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
+ "france": {
+  "raw": "France",
+  "q": "France",
+  "status": "ok",
+  "lat": 46.60335,
+  "lon": 1.88833,
+  "prec": "exact",
+  "matched": "France",
+  "osm": "relation/2202162",
+  "display": "France",
+  "kind": "country",
+  "at": "2026-12-28"
+ },
+ "francis st, newport news, virginia": {
+  "raw": "Francis St., Newport News, Virginia",
+  "q": "Francis St, Newport News, Virginia",
+  "status": "ok",
+  "lat": 37.10421,
+  "lon": -76.54865,
+  "prec": "exact",
+  "matched": "Francis St, Newport News, Virginia",
+  "osm": "way/1174705844",
+  "display": "Saint Francis Woods, Newport News, Virginia, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
  "franklin, southampton county, virginia": {
   "raw": "Franklin, Southampton Co., VA",
   "q": "Franklin, Virginia",
@@ -1967,6 +3208,19 @@
   "display": "Franklin, Virginia, 23851, United States",
   "kind": "town",
   "at": "2026-10-18"
+ },
+ "frederick county, maryland": {
+  "raw": "Frederick County, Maryland",
+  "q": "Frederick County, Maryland",
+  "status": "ok",
+  "lat": 39.46085,
+  "lon": -77.41181,
+  "prec": "exact",
+  "matched": "Frederick County, Maryland",
+  "osm": "relation/936973",
+  "display": "Frederick County, Maryland, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "fredericksburg, virginia": {
   "raw": "Fredericksburg, Virginia",
@@ -2020,6 +3274,71 @@
   "kind": "suburb",
   "at": "2026-10-30"
  },
+ "fringford, oxfordshire, england": {
+  "raw": "Fringford, Oxfordshire, England",
+  "q": "Fringford, Oxfordshire, England",
+  "status": "ok",
+  "lat": 51.95448,
+  "lon": -1.12281,
+  "prec": "exact",
+  "matched": "Fringford, Oxfordshire, England",
+  "osm": "relation/4177415",
+  "display": "Fringford, Oxfordshire, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "frio county, tx": {
+  "raw": "Frio Co., TX",
+  "q": "Frio County, TX",
+  "status": "ok",
+  "lat": 28.83528,
+  "lon": -99.12266,
+  "prec": "exact",
+  "matched": "Frio County, TX",
+  "osm": "relation/1657498",
+  "display": "Frio County, Texas, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "front royal, virginia": {
+  "raw": "Front Royal, VA",
+  "q": "Front Royal, Virginia",
+  "status": "ok",
+  "lat": 38.91791,
+  "lon": -78.19181,
+  "prec": "exact",
+  "matched": "Front Royal, Virginia",
+  "osm": "relation/207046",
+  "display": "Front Royal, Warren County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "galax, virginia": {
+  "raw": "Galax, Virginia",
+  "q": "Galax, Virginia",
+  "status": "ok",
+  "lat": 36.66124,
+  "lon": -80.92397,
+  "prec": "exact",
+  "matched": "Galax, Virginia",
+  "osm": "relation/3864683",
+  "display": "Galax, Virginia, 24333, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "gary, mcdowell, west virginia": {
+  "raw": "Gary, McDowell, West Virginia",
+  "q": "Gary, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.36373,
+  "lon": -81.55011,
+  "prec": "exact",
+  "matched": "Gary, McDowell, West Virginia",
+  "osm": "relation/240098",
+  "display": "Gary, McDowell County, West Virginia, 24895, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "gate of heaven cemetery, new york": {
   "raw": "Gate of Heaven Cemetery, New York",
   "q": "Gate of Heaven Cemetery, New York",
@@ -2032,6 +3351,19 @@
   "display": "Gate of Heaven Cemetery, Hawthorne, Town of Mount Pleasant, Westchester County, New York, United States",
   "kind": "cemetery",
   "at": "2026-10-24"
+ },
+ "gates county, gates, north carolina": {
+  "raw": "Gates county, Gates, North Carolina",
+  "q": "Gates county, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.4036,
+  "lon": -76.75304,
+  "prec": "exact",
+  "matched": "Gates county, Gates, North Carolina",
+  "osm": "way/1289864424",
+  "display": "Gates County Court House, 115, Court Street, Gatesville, Gates County, North Carolina, 27938, United States",
+  "kind": "emergency",
+  "at": "2026-12-28"
  },
  "gates county, north carolina": {
   "raw": "Gates Co., NC",
@@ -2046,6 +3378,32 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "gates county, sunbury, north carolina": {
+  "raw": "Gates Co., Sunbury, North Carolina",
+  "q": "Gates County, Sunbury, North Carolina",
+  "status": "ok",
+  "lat": 36.44171,
+  "lon": -76.60721,
+  "prec": "exact",
+  "matched": "Gates County, Sunbury, North Carolina",
+  "osm": "way/785647749",
+  "display": "Gates County Auto Machine Shop, 1058, US 158, Sunbury, Gates County, North Carolina, 27979, United States",
+  "kind": "shop",
+  "at": "2026-12-28"
+ },
+ "gates, gates, north carolina": {
+  "raw": "Gates, Gates, N.C",
+  "q": "Gates, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.50349,
+  "lon": -76.76912,
+  "prec": "exact",
+  "matched": "Gates, Gates, North Carolina",
+  "osm": "node/157617993",
+  "display": "Gates, Gates County, North Carolina, 27969, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "gatesville cemetery, gatesville, gates county, north carolina": {
   "raw": "Gatesville Cemetery, Gatesville, Gates Co., NC",
   "q": "Gatesville Cemetery, Gatesville, Gates County, North Carolina",
@@ -2058,6 +3416,32 @@
   "display": "Gatesville Cemetery, Gatesville, Gates County, North Carolina, United States",
   "kind": "cemetery",
   "at": "2026-12-14"
+ },
+ "gatesville township gatesville town, gates, north carolina": {
+  "raw": "Gatesville Township Gatesville town, Gates, North Carolina",
+  "q": "Gatesville Township Gatesville town, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "gatesville township, gates county, north carolina": {
+  "raw": "Gatesville Township, Gates County, North Carolina",
+  "q": "Gatesville Township, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "gatesville, gates county, north carolina": {
   "raw": "Gatesville, Gates County, North Carolina",
@@ -2072,6 +3456,19 @@
   "kind": "village",
   "at": "2026-12-14"
  },
+ "gatesville, gates, north carolina": {
+  "raw": "Gatesville, Gates, North Carolina",
+  "q": "Gatesville, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.40349,
+  "lon": -76.75301,
+  "prec": "exact",
+  "matched": "Gatesville, Gates, North Carolina",
+  "osm": "node/158549298",
+  "display": "Gatesville, Gates County, North Carolina, 27938, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "georgetown university hospital, washington, dc": {
   "raw": "Georgetown University Hospital, Washington, D.C",
   "q": "Georgetown University Hospital, Washington, D.C",
@@ -2084,6 +3481,97 @@
   "display": "MedStar Georgetown University Hospital, 3800, Reservoir Road Northwest, Georgetown, Ward 2, Washington, District of Columbia, 20007, United States",
   "kind": "amenity",
   "at": "2026-10-24"
+ },
+ "german, fayette, pennsylvania": {
+  "raw": "German, Fayette, Pennsylvania",
+  "q": "German, Fayette, Pennsylvania",
+  "status": "ok",
+  "lat": 39.88255,
+  "lon": -79.85526,
+  "prec": "exact",
+  "matched": "German, Fayette, Pennsylvania",
+  "osm": "relation/8689600",
+  "display": "German Township, Fayette County, Pennsylvania, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "gettings street, suffolk, virginia": {
+  "raw": "Gettings Street, Suffolk, Virginia",
+  "q": "Gettings Street, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.72813,
+  "lon": -76.58347,
+  "prec": "broader",
+  "matched": "Suffolk, Virginia",
+  "osm": "relation/206528",
+  "display": "Suffolk, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "gibson county, tennessee": {
+  "raw": "Gibson Co., TN",
+  "q": "Gibson County, Tennessee",
+  "status": "ok",
+  "lat": 35.97457,
+  "lon": -88.93273,
+  "prec": "exact",
+  "matched": "Gibson County, Tennessee",
+  "osm": "relation/1847622",
+  "display": "Gibson County, West Tennessee, Tennessee, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "glide": {
+  "raw": "Glide",
+  "q": "Glide",
+  "status": "ok",
+  "lat": 43.29906,
+  "lon": -123.09549,
+  "prec": "exact",
+  "matched": "Glide",
+  "osm": "node/150960128",
+  "display": "Glide, Douglas County, Oregon, 97443, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "gliden, chowan county, north carolina": {
+  "raw": "Gliden, Chowan County, North Carolina",
+  "q": "Gliden, Chowan County, North Carolina",
+  "status": "ok",
+  "lat": 36.32065,
+  "lon": -76.61399,
+  "prec": "exact",
+  "matched": "Gliden, Chowan County, North Carolina",
+  "osm": "node/158601280",
+  "display": "Gliden, Chowan County, North Carolina, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "gliden, upper township, chowan county, north carolina": {
+  "raw": "Gliden, Upper Township, Chowan County, North Carolina",
+  "q": "Gliden, Upper Township, Chowan County, North Carolina",
+  "status": "ok",
+  "lat": 36.32065,
+  "lon": -76.61399,
+  "prec": "exact",
+  "matched": "Gliden (near Chowan County, North Carolina)",
+  "osm": "node/158601280",
+  "display": "Gliden, Chowan County, North Carolina, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "gloucester county, virginia": {
+  "raw": "Gloucester County, Virginia",
+  "q": "Gloucester County, Virginia",
+  "status": "ok",
+  "lat": 37.44523,
+  "lon": -76.55945,
+  "prec": "exact",
+  "matched": "Gloucester County, Virginia",
+  "osm": "relation/2534178",
+  "display": "Gloucester County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "gloucester, virginia": {
   "raw": "Gloucester, VA",
@@ -2098,6 +3586,58 @@
   "kind": "town",
   "at": "2026-10-18"
  },
+ "grafton magisterial district, york, virginia": {
+  "raw": "Grafton Magisterial District, York, Virginia",
+  "q": "Grafton Magisterial District, York, Virginia",
+  "status": "ok",
+  "lat": 37.22304,
+  "lon": -76.51569,
+  "prec": "broader",
+  "matched": "York, Virginia",
+  "osm": "relation/3864706",
+  "display": "York County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "grafton, york, virginia": {
+  "raw": "Grafton, York, Virginia",
+  "q": "Grafton, York, Virginia",
+  "status": "ok",
+  "lat": 37.16558,
+  "lon": -76.46702,
+  "prec": "exact",
+  "matched": "Grafton, York, Virginia",
+  "osm": "node/158379738",
+  "display": "Grafton, York County, Virginia, 23692, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "graham, tazewell county, virginia": {
+  "raw": "Graham, Tazewell County, Virginia",
+  "q": "Graham, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.24734,
+  "lon": -81.30343,
+  "prec": "exact",
+  "matched": "Graham, Tazewell County, Virginia",
+  "osm": "node/153860824",
+  "display": "West Graham, Bluefield, Tazewell County, Virginia, 24605, United States",
+  "kind": "neighbourhood",
+  "at": "2026-12-28"
+ },
+ "graham, tazewell, virginia": {
+  "raw": "Graham, Tazewell, Virginia",
+  "q": "Graham, Tazewell, Virginia",
+  "status": "ok",
+  "lat": 37.24734,
+  "lon": -81.30343,
+  "prec": "exact",
+  "matched": "Graham, Tazewell, Virginia",
+  "osm": "node/153860824",
+  "display": "West Graham, Bluefield, Tazewell County, Virginia, 24605, United States",
+  "kind": "neighbourhood",
+  "at": "2026-12-28"
+ },
  "green bay, prince edward county, virginia": {
   "raw": "Green Bay, Prince Edward Co., VA",
   "q": "Green Bay, Prince Edward County, Virginia",
@@ -2110,6 +3650,32 @@
   "display": "Green Bay, Prince Edward County, Virginia, 23942, United States",
   "kind": "hamlet",
   "at": "2026-11-30"
+ },
+ "green plains, greensville county, virginia": {
+  "raw": "Green Plains, Greensville Co., VA",
+  "q": "Green Plains, Greensville County, Virginia",
+  "status": "ok",
+  "lat": 36.69627,
+  "lon": -77.45004,
+  "prec": "exact",
+  "matched": "Green Plains, Greensville County, Virginia",
+  "osm": "way/20272111",
+  "display": "Green Plains Road, Southampton County, Virginia, 23847, United States",
+  "kind": "unclassified",
+  "at": "2026-12-28"
+ },
+ "green-wood cemetery, brooklyn, new york": {
+  "raw": "Green-Wood Cemetery, Brooklyn, New York",
+  "q": "Green-Wood Cemetery, Brooklyn, New York",
+  "status": "ok",
+  "lat": 40.6522,
+  "lon": -73.99108,
+  "prec": "exact",
+  "matched": "Green-Wood Cemetery, Brooklyn, New York",
+  "osm": "relation/10213172",
+  "display": "Green-Wood Cemetery, Brooklyn, Kings County, New York, 11232, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "greenlawn cemetery, caroline county": {
   "raw": "Greenlawn Cemetery, Caroline County",
@@ -2189,6 +3755,32 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "greensville memorial cemetery, greensville county, virginia": {
+  "raw": "Greensville Memorial Cemetery, Greensville Co., VA",
+  "q": "Greensville Memorial Cemetery, Greensville County, Virginia",
+  "status": "ok",
+  "lat": 36.66998,
+  "lon": -77.55028,
+  "prec": "exact",
+  "matched": "Greensville Memorial Cemetery, Greensville County, Virginia",
+  "osm": "way/48850382",
+  "display": "Greensville Memorial Cemetery, Greensville County, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
+ "greenville county, south carolina": {
+  "raw": "Greenville Co., SC",
+  "q": "Greenville County, South Carolina",
+  "status": "ok",
+  "lat": 34.855,
+  "lon": -82.33565,
+  "prec": "exact",
+  "matched": "Greenville County, South Carolina",
+  "osm": "relation/1357004",
+  "display": "Greenville County, South Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "greenville memorial hospital, virginia": {
   "raw": "Greenville Memorial Hospital, Virginia",
   "q": "Greenville Memorial Hospital, Virginia",
@@ -2228,6 +3820,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "grizzard cemetery, capron, southampton county, virginia": {
+  "raw": "Grizzard Cemetery, Capron, Southampton Co., VA",
+  "q": "Grizzard Cemetery, Capron, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.71098,
+  "lon": -77.19997,
+  "prec": "broader",
+  "matched": "Capron, Southampton County, Virginia",
+  "osm": "relation/206922",
+  "display": "Capron, Southampton County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "grontone, berceto, parma, italy": {
   "raw": "Grontone, Berceto, Parma, Italy",
   "q": "Grontone, Berceto, Parma, Italy",
@@ -2253,6 +3858,19 @@
   "display": "Grundy County, Missouri, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "gunnings cemetery, sullivan county, tennessee": {
+  "raw": "Gunnings Cemetery, Sullivan County, Tennessee",
+  "q": "Gunnings Cemetery, Sullivan County, Tennessee",
+  "status": "ok",
+  "lat": 36.53177,
+  "lon": -82.38173,
+  "prec": "exact",
+  "matched": "Gunnings Cemetery, Sullivan County, Tennessee",
+  "osm": "way/1454462720",
+  "display": "Gunnings Cemetery, Gunnings, Kingsport, Sullivan County, East Tennessee, Tennessee, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "gusaliggio, valmozzola, parma, italy": {
   "raw": "Gusaliggio, Valmozzola, Parma, Italy",
@@ -2292,6 +3910,32 @@
   "display": "Halifax, Calderdale, West Yorkshire, England, HX1 1TH, United Kingdom",
   "kind": "town",
   "at": "2026-10-30"
+ },
+ "hall cemetery, rivers mill, southampton county, virginia": {
+  "raw": "Hall Cemetery, Rivers Mill, Southampton Co., VA",
+  "q": "Hall Cemetery, Rivers Mill, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.75126,
+  "lon": -77.31108,
+  "prec": "broader",
+  "matched": "Rivers Mill, Southampton County, Virginia",
+  "osm": "node/158345682",
+  "display": "Rivers Mill, Southampton County, Virginia, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "hampton general hospital, hampton, virginia": {
+  "raw": "Hampton General Hospital, Hampton, Virginia",
+  "q": "Hampton General Hospital, Hampton, Virginia",
+  "status": "ok",
+  "lat": 37.02644,
+  "lon": -76.34428,
+  "prec": "broader",
+  "matched": "Hampton, Virginia",
+  "osm": "relation/3864703",
+  "display": "Hampton, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "hampton national cemetery, virginia": {
   "raw": "Hampton National Cemetery, Virginia",
@@ -2358,6 +4002,32 @@
   "kind": "county",
   "at": "2026-12-18"
  },
+ "hanover, virginia": {
+  "raw": "Hanover, Virginia",
+  "q": "Hanover, Virginia",
+  "status": "ok",
+  "lat": 37.76653,
+  "lon": -77.37026,
+  "prec": "exact",
+  "matched": "Hanover, Virginia",
+  "osm": "node/158552648",
+  "display": "Hanover, Hanover County, Virginia, 23069, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "harris creek, amherst county, virginia": {
+  "raw": "Harris Creek, Amherst County, Virginia",
+  "q": "Harris Creek, Amherst County, Virginia",
+  "status": "ok",
+  "lat": 37.5001,
+  "lon": -79.14782,
+  "prec": "exact",
+  "matched": "Harris Creek, Amherst County, Virginia",
+  "osm": "relation/19361998",
+  "display": "Harris Creek, Madison Heights, Amherst County, Virginia, United States",
+  "kind": "river",
+  "at": "2026-12-28"
+ },
  "harrisonburg, virginia": {
   "raw": "Harrisonburg, VA",
   "q": "Harrisonburg, Virginia",
@@ -2370,6 +4040,58 @@
   "display": "Harrisonburg, Virginia, United States",
   "kind": "city",
   "at": "2026-12-21"
+ },
+ "hasleton district, gates county, north carolina": {
+  "raw": "Hasleton district, Gates County, North Carolina",
+  "q": "Hasleton district, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "haslett township, gates, north carolina": {
+  "raw": "Haslett Township, Gates, North Carolina",
+  "q": "Haslett Township, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "haslett, gates, north carolina": {
+  "raw": "Haslett, Gates, North Carolina",
+  "q": "Haslett, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "hatherop, gloucestershire, england": {
+  "raw": "Hatherop, Gloucestershire, England",
+  "q": "Hatherop, Gloucestershire, England",
+  "status": "ok",
+  "lat": 51.74514,
+  "lon": -1.77437,
+  "prec": "exact",
+  "matched": "Hatherop, Gloucestershire, England",
+  "osm": "relation/6075933",
+  "display": "Hatherop, Cotswold District, Gloucestershire, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
  },
  "henderson county, north carolina": {
   "raw": "Henderson Co., NC",
@@ -2605,6 +4327,19 @@
   "kind": "hamlet",
   "at": "2026-11-16"
  },
+ "hertford": {
+  "raw": "Hertford",
+  "q": "Hertford",
+  "status": "ok",
+  "lat": 51.79574,
+  "lon": -0.07852,
+  "prec": "exact",
+  "matched": "Hertford",
+  "osm": "relation/3578862",
+  "display": "Hertford, Hertingfordbury, East Hertfordshire, Hertfordshire, England, United Kingdom",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "hertford county, north carolina": {
   "raw": "Hertford Co., NC",
   "q": "Hertford County, North Carolina",
@@ -2617,6 +4352,19 @@
   "display": "Hertford County, North Carolina, United States",
   "kind": "county",
   "at": "2026-12-07"
+ },
+ "hertford, virginia": {
+  "raw": "Hertford, Virginia",
+  "q": "Hertford, Virginia",
+  "status": "ok",
+  "lat": 36.79887,
+  "lon": -76.33578,
+  "prec": "exact",
+  "matched": "Hertford, Virginia",
+  "osm": "way/20595697",
+  "display": "Hertford Street, South Fairview Heights, Cradock, Portsmouth, Virginia, 23702, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
  },
  "hibbard, madison, idaho": {
   "raw": "Hibbard, Madison, Idaho",
@@ -2643,6 +4391,19 @@
   "display": "Greensville County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "high hills cemetery, sussex county, virginia": {
+  "raw": "High Hills Cemetery, Sussex Co., VA",
+  "q": "High Hills Cemetery, Sussex County, Virginia",
+  "status": "ok",
+  "lat": 36.81765,
+  "lon": -77.46026,
+  "prec": "exact",
+  "matched": "High Hills Cemetery, Sussex County, Virginia",
+  "osm": "node/356592334",
+  "display": "High Hills Cemetery, South Halifax Road, Jarratt, Sussex County, Virginia, 23867, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
  },
  "high point, north carolina": {
   "raw": "High Point, NC",
@@ -2682,6 +4443,19 @@
   "display": "Hilton Village, Newport News, Virginia, 23605, United States",
   "kind": "suburb",
   "at": "2026-10-18"
+ },
+ "hilton, warwick county, virginia": {
+  "raw": "Hilton, Warwick County, Virginia",
+  "q": "Hilton, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 37.54208,
+  "lon": -77.43758,
+  "prec": "fuzzy",
+  "matched": "Hilton, Virginia",
+  "osm": "way/236488155",
+  "display": "Hilton Richmond Downtown, 501, East Grace Street, City Center, Richmond, Virginia, 23219, United States",
+  "kind": "tourism",
+  "at": "2026-12-28"
  },
  "his fathers house at pieve valmozzola, valmozzola, parma, italy": {
   "raw": "his father's house at Pieve Valmozzola, Valmozzola, Parma, Italy",
@@ -2852,6 +4626,71 @@
   "kind": "hamlet",
   "at": "2026-11-22"
  },
+ "hobbsville, gates county, north carolina": {
+  "raw": "Hobbsville, Gates County, North Carolina",
+  "q": "Hobbsville, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.3471,
+  "lon": -76.60467,
+  "prec": "exact",
+  "matched": "Hobbsville, Gates County, North Carolina",
+  "osm": "node/158613271",
+  "display": "Hobbsville, Gates County, North Carolina, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "holly grove township, gates, north carolina": {
+  "raw": "Holly Grove Township, Gates, North Carolina",
+  "q": "Holly Grove Township, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "holly grove, gates county, north carolina": {
+  "raw": "Holly Grove, Gates County, North Carolina",
+  "q": "Holly Grove, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.50534,
+  "lon": -76.56891,
+  "prec": "exact",
+  "matched": "Holly Grove, Gates County, North Carolina",
+  "osm": "node/157549721",
+  "display": "Holly Grove, Gates County, North Carolina, 27926, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "holly grove, gates, north carolina": {
+  "raw": "Holly Grove, Gates, North Carolina",
+  "q": "Holly Grove, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.50534,
+  "lon": -76.56891,
+  "prec": "exact",
+  "matched": "Holly Grove, Gates, North Carolina",
+  "osm": "node/157549721",
+  "display": "Holly Grove, Gates County, North Carolina, 27926, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "hollywood cemetery, newsoms": {
+  "raw": "Hollywood Cemetery, Newsoms",
+  "q": "Hollywood Cemetery, Newsoms",
+  "status": "ok",
+  "lat": 36.61821,
+  "lon": -77.12274,
+  "prec": "exact",
+  "matched": "Hollywood Cemetery (near Newsoms)",
+  "osm": "node/356562394",
+  "display": "Hollywood Cemetery, Old Chapel Road, Southampton County, Virginia, 23874, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
+ },
  "home near corinth, southampton county, virginia": {
   "raw": "home near Corinth, Southampton Co., VA",
   "q": "home near Corinth, Southampton County, Virginia",
@@ -3008,6 +4847,32 @@
   "kind": "hamlet",
   "at": "2026-10-30"
  },
+ "homeville, sussex county, virginia": {
+  "raw": "Homeville, Sussex Co., VA",
+  "q": "Homeville, Sussex County, Virginia",
+  "status": "ok",
+  "lat": 36.94876,
+  "lon": -77.17136,
+  "prec": "exact",
+  "matched": "Homeville, Sussex County, Virginia",
+  "osm": "node/158589277",
+  "display": "Homeville, Sussex County, Virginia, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "homewood, jefferson, alabama": {
+  "raw": "Homewood, Jefferson, Alabama",
+  "q": "Homewood, Jefferson, Alabama",
+  "status": "ok",
+  "lat": 33.47371,
+  "lon": -86.80845,
+  "prec": "exact",
+  "matched": "Homewood, Jefferson, Alabama",
+  "osm": "relation/110170",
+  "display": "Homewood, Jefferson County, Alabama, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "hopewell, virginia": {
   "raw": "Hopewell, VA",
   "q": "Hopewell, Virginia",
@@ -3020,6 +4885,19 @@
   "display": "Hopewell, Virginia, 23860, United States",
   "kind": "city",
   "at": "2026-12-13"
+ },
+ "horse pasture magisterial district, henry, virginia": {
+  "raw": "Horse Pasture Magisterial District, Henry, Virginia",
+  "q": "Horse Pasture Magisterial District, Henry, Virginia",
+  "status": "ok",
+  "lat": 36.67258,
+  "lon": -79.92429,
+  "prec": "broader",
+  "matched": "Henry, Virginia",
+  "osm": "relation/2532628",
+  "display": "Henry County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "hospital, franklin, virginia": {
   "raw": "hospital, Franklin, VA",
@@ -3138,6 +5016,84 @@
   "kind": "village",
   "at": "2026-11-26"
  },
+ "hunter mill district, gates county, north carolina": {
+  "raw": "Hunter Mill District, Gates County, North Carolina",
+  "q": "Hunter Mill District, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "hunter mill district, gates, north carolina": {
+  "raw": "Hunter Mill District, Gates, North Carolina",
+  "q": "Hunter Mill District, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "hunter mill township, gates county, north carolina": {
+  "raw": "Hunter Mill Township, Gates County, North Carolina",
+  "q": "Hunter Mill Township, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "hunter mill, gates county, north carolina": {
+  "raw": "Hunter Mill, Gates Co., North Carolina",
+  "q": "Hunter Mill, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "hunters mill township, gates, north carolina": {
+  "raw": "Hunters Mill Township, Gates, North Carolina",
+  "q": "Hunters Mill Township, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "hunters mill, gates, north carolina": {
+  "raw": "Hunters Mill, Gates, North Carolina",
+  "q": "Hunters Mill, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "huntington, mass": {
   "raw": "Huntington, Mass",
   "q": "Huntington, Mass",
@@ -3242,6 +5198,19 @@
   "kind": "country",
   "at": "2026-10-18"
  },
+ "ivor cemetery, ivor, southampton county, virginia": {
+  "raw": "Ivor Cemetery, Ivor, Southampton Co., VA",
+  "q": "Ivor Cemetery, Ivor, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.90007,
+  "lon": -76.91025,
+  "prec": "exact",
+  "matched": "Ivor Cemetery, Ivor, Southampton County, Virginia",
+  "osm": "way/1118753337",
+  "display": "Ivor Cemetery, Ivor Road, Ivor, Southampton County, Virginia, 23866, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
+ },
  "ivor, southampton county, virginia": {
   "raw": "Ivor, Southampton Co., VA",
   "q": "Ivor, Southampton County, Virginia",
@@ -3268,6 +5237,19 @@
   "kind": "village",
   "at": "2026-11-26"
  },
+ "ivyton, magoffin, kentucky": {
+  "raw": "Ivyton, Magoffin, Kentucky",
+  "q": "Ivyton, Magoffin, Kentucky",
+  "status": "ok",
+  "lat": 37.70898,
+  "lon": -82.9785,
+  "prec": "exact",
+  "matched": "Ivyton, Magoffin, Kentucky",
+  "osm": "node/153980613",
+  "display": "Ivyton, Magoffin County, Kentucky, 41464, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "jackson, north carolina": {
   "raw": "Jackson, NC",
   "q": "Jackson, North Carolina",
@@ -3293,6 +5275,19 @@
   "display": "Jackson, Northampton County, North Carolina, United States",
   "kind": "village",
   "at": "2026-12-13"
+ },
+ "jacksonville, onslow, north carolina": {
+  "raw": "Jacksonville, Onslow, North Carolina",
+  "q": "Jacksonville, Onslow, North Carolina",
+  "status": "ok",
+  "lat": 34.751,
+  "lon": -77.43098,
+  "prec": "exact",
+  "matched": "Jacksonville, Onslow, North Carolina",
+  "osm": "relation/180211",
+  "display": "Jacksonville, Onslow County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "james city county, virginia": {
   "raw": "James City Co., VA",
@@ -3333,9 +5328,48 @@
   "kind": "village",
   "at": "2026-11-30"
  },
- "jeffersonville district, tazewell county, virginia": {
-  "raw": "Jeffersonville District, Tazewell Co., VA",
-  "q": "Jeffersonville District, Tazewell County, Virginia",
+ "jefferson county, alabama": {
+  "raw": "Jefferson County, Alabama",
+  "q": "Jefferson County, Alabama",
+  "status": "ok",
+  "lat": 33.52282,
+  "lon": -86.91645,
+  "prec": "exact",
+  "matched": "Jefferson County, Alabama",
+  "osm": "relation/1848781",
+  "display": "Jefferson County, Alabama, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "jefferson ward, richmond, richmond city, richmond city, virginia": {
+  "raw": "Jefferson Ward, Richmond, Richmond City, Richmond City, Virginia",
+  "q": "Jefferson Ward, Richmond, Richmond City, Richmond City, Virginia",
+  "status": "ok",
+  "lat": 37.54569,
+  "lon": -77.44135,
+  "prec": "exact",
+  "matched": "Jefferson Ward, Richmond, Richmond City, Richmond City, Virginia",
+  "osm": "way/321367815",
+  "display": "Jefferson Loan Office, 10, East Broad Street, Jackson Ward, Richmond, Virginia, 23219, United States",
+  "kind": "shop",
+  "at": "2026-12-28"
+ },
+ "jeffersonville district, tazewell, virginia": {
+  "raw": "Jeffersonville District, Tazewell, Virginia",
+  "q": "Jeffersonville District, Tazewell, Virginia",
+  "status": "ok",
+  "lat": 37.11625,
+  "lon": -81.51946,
+  "prec": "broader",
+  "matched": "Tazewell, Virginia",
+  "osm": "relation/206934",
+  "display": "Tazewell, Tazewell County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "jeffersonville township, tazewell county, virginia": {
+  "raw": "Jeffersonville Township, Tazewell County, Virginia",
+  "q": "Jeffersonville Township, Tazewell County, Virginia",
   "status": "ok",
   "lat": 37.1236,
   "lon": -81.56841,
@@ -3344,7 +5378,20 @@
   "osm": "relation/2532638",
   "display": "Tazewell County, Virginia, United States",
   "kind": "county",
-  "at": "2026-10-18"
+  "at": "2026-12-28"
+ },
+ "jeffersonville, tazewell, virginia": {
+  "raw": "Jeffersonville, Tazewell, Virginia",
+  "q": "Jeffersonville, Tazewell, Virginia",
+  "status": "ok",
+  "lat": 37.11458,
+  "lon": -81.52958,
+  "prec": "exact",
+  "matched": "Jeffersonville, Tazewell, Virginia",
+  "osm": "way/20560917",
+  "display": "Jeffersonville Street, North Tazewell, Tazewell, Tazewell County, Virginia, 24651, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
  },
  "jerusalem district, southampton county, virginia": {
   "raw": "Jerusalem District, Southampton Co., VA",
@@ -3372,6 +5419,32 @@
   "kind": "hamlet",
   "at": "2026-10-18"
  },
+ "joyners, southampton county, virginia": {
+  "raw": "Joyners, Southampton Co., VA",
+  "q": "Joyners, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.73436,
+  "lon": -76.93,
+  "prec": "exact",
+  "matched": "Joyners, Southampton County, Virginia",
+  "osm": "way/20510730",
+  "display": "Joyners Bridge Road, Southampton County, Virginia, 23851, United States",
+  "kind": "tertiary",
+  "at": "2026-12-28"
+ },
+ "kecoughtan, elizabeth city county, virginia": {
+  "raw": "Kecoughtan, Elizabeth City Co., VA",
+  "q": "Kecoughtan, Elizabeth City County, Virginia",
+  "status": "ok",
+  "lat": 37.01431,
+  "lon": -76.34633,
+  "prec": "fuzzy",
+  "matched": "Kecoughtan, Virginia",
+  "osm": "node/157593836",
+  "display": "Kecoughtan, Hampton, Virginia, 23668, United States",
+  "kind": "neighbourhood",
+  "at": "2026-12-28"
+ },
  "kenilworth, warwickshire, england": {
   "raw": "Kenilworth, Warwickshire, England",
   "q": "Kenilworth, Warwickshire, England",
@@ -3384,6 +5457,19 @@
   "display": "Kenilworth, Warwick, Warwickshire, England, United Kingdom",
   "kind": "town",
   "at": "2026-12-23"
+ },
+ "kentucky": {
+  "raw": "Kentucky",
+  "q": "Kentucky",
+  "status": "ok",
+  "lat": 37.5726,
+  "lon": -85.15514,
+  "prec": "exact",
+  "matched": "Kentucky",
+  "osm": "relation/161655",
+  "display": "Kentucky, United States",
+  "kind": "state",
+  "at": "2026-12-28"
  },
  "killingworth, connecticut": {
   "raw": "Killingworth, Connecticut",
@@ -3411,6 +5497,32 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "la madeleine, near tinchebray, normandy, france": {
+  "raw": "La Madeleine, near Tinchebray, Normandy, France",
+  "q": "La Madeleine, near Tinchebray, Normandy, France",
+  "status": "ok",
+  "lat": 48.09811,
+  "lon": -1.68896,
+  "prec": "exact",
+  "matched": "La Madeleine (near Normandy, France)",
+  "osm": "node/4561034368",
+  "display": "La Madeleine, Sud-Gare, Quartiers Sud-Ouest, Rennes, Ille-et-Vilaine, Brittany, Metropolitan France, 35000, France",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "la madeleine, orne, normandy, france": {
+  "raw": "La Madeleine, Orne, Normandy, France",
+  "q": "La Madeleine, Orne, Normandy, France",
+  "status": "ok",
+  "lat": 48.35446,
+  "lon": 0.68531,
+  "prec": "exact",
+  "matched": "La Madeleine, Orne, Normandy, France",
+  "osm": "node/2118187817",
+  "display": "La Madeleine, Nocé, Perche en Nocé, Mortagne-au-Perche, Orne, Normandy, Metropolitan France, 61340, France",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "la pieve, valmozzola, parma, italy": {
   "raw": "la Pieve, Valmozzola, Parma, Italy",
   "q": "la Pieve, Valmozzola, Parma, Italy",
@@ -3437,6 +5549,19 @@
   "kind": "cemetery",
   "at": "2026-10-18"
  },
+ "lakeside nursing home, suffolk, virginia": {
+  "raw": "Lakeside Nursing Home, Suffolk, Virginia",
+  "q": "Lakeside Nursing Home, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.72813,
+  "lon": -76.58347,
+  "prec": "broader",
+  "matched": "Suffolk, Virginia",
+  "osm": "relation/206528",
+  "display": "Suffolk, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "lakeview hospital, suffolk, virginia": {
   "raw": "Lakeview Hospital, Suffolk, VA",
   "q": "Lakeview Hospital, Suffolk, Virginia",
@@ -3449,6 +5574,19 @@
   "display": "Suffolk, Virginia, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "lakewood, cuyahoga county, oh": {
+  "raw": "Lakewood, Cuyahoga Co., OH",
+  "q": "Lakewood, Cuyahoga County, OH",
+  "status": "ok",
+  "lat": 41.48199,
+  "lon": -81.79819,
+  "prec": "exact",
+  "matched": "Lakewood, Cuyahoga County, OH",
+  "osm": "relation/182123",
+  "display": "Lakewood, Cuyahoga County, Ohio, 44107, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "lambeth, london, england": {
   "raw": "Lambeth, London, England",
@@ -3502,6 +5640,32 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "liberty, tazewell county, virginia": {
+  "raw": "Liberty, Tazewell County, Virginia",
+  "q": "Liberty, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.05678,
+  "lon": -81.654,
+  "prec": "exact",
+  "matched": "Liberty, Tazewell County, Virginia",
+  "osm": "node/154377260",
+  "display": "Liberty, Tazewell County, Virginia, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "limestone, duplin, north carolina": {
+  "raw": "Limestone, Duplin, North Carolina",
+  "q": "Limestone, Duplin, North Carolina",
+  "status": "ok",
+  "lat": 34.94351,
+  "lon": -77.77303,
+  "prec": "exact",
+  "matched": "Limestone, Duplin, North Carolina",
+  "osm": "way/39149526",
+  "display": "Limestone Creek, Duplin County, North Carolina, United States",
+  "kind": "stream",
+  "at": "2026-12-28"
+ },
  "little preston, preston capes, northamptonshire, england": {
   "raw": "Little Preston, Preston Capes, Northamptonshire, England",
   "q": "Little Preston, Preston Capes, Northamptonshire, England",
@@ -3514,6 +5678,19 @@
   "display": "Little Preston, Preston Capes, West Northamptonshire, England, NN11 3TF, United Kingdom",
   "kind": "hamlet",
   "at": "2026-12-26"
+ },
+ "little rock, ar": {
+  "raw": "Little Rock, AR",
+  "q": "Little Rock, AR",
+  "status": "ok",
+  "lat": 34.74651,
+  "lon": -92.28963,
+  "prec": "exact",
+  "matched": "Little Rock, AR",
+  "osm": "relation/111147",
+  "display": "Little Rock, Big Rock Township, Pulaski County, Arkansas, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "littleton, north carolina": {
   "raw": "Littleton, NC",
@@ -3528,6 +5705,58 @@
   "kind": "village",
   "at": "2026-10-30"
  },
+ "lloyds po, essex county, virginia": {
+  "raw": "Lloyds P.O., Essex County, Virginia",
+  "q": "Lloyds P.O, Essex County, Virginia",
+  "status": "ok",
+  "lat": 37.91406,
+  "lon": -76.93264,
+  "prec": "broader",
+  "matched": "Essex County, Virginia",
+  "osm": "relation/2534176",
+  "display": "Essex County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "locust grove, essex county, virginia": {
+  "raw": "Locust Grove, Essex County, Virginia",
+  "q": "Locust Grove, Essex County, Virginia",
+  "status": "ok",
+  "lat": 37.72348,
+  "lon": -77.00775,
+  "prec": "exact",
+  "matched": "Locust Grove (near Essex County, Virginia)",
+  "osm": "node/157613184",
+  "display": "Locust Grove, King and Queen County, Virginia, 23177, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "long eddy, new york": {
+  "raw": "Long Eddy, NY",
+  "q": "Long Eddy, New York",
+  "status": "ok",
+  "lat": 41.85087,
+  "lon": -75.13347,
+  "prec": "exact",
+  "matched": "Long Eddy, New York",
+  "osm": "node/157603949",
+  "display": "Long Eddy, Town of Fremont, Sullivan County, New York, 12760, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "loudoun, virginia": {
+  "raw": "Loudoun, Virginia",
+  "q": "Loudoun, Virginia",
+  "status": "ok",
+  "lat": 39.09846,
+  "lon": -77.6705,
+  "prec": "exact",
+  "matched": "Loudoun, Virginia",
+  "osm": "relation/944948",
+  "display": "Loudoun County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "louise obici hospital, suffolk, virginia": {
   "raw": "Louise Obici Hospital, Suffolk, VA",
   "q": "Louise Obici Hospital, Suffolk, Virginia",
@@ -3540,6 +5769,19 @@
   "display": "Suffolk, Virginia, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "lumberton, north carolina": {
+  "raw": "Lumberton, NC",
+  "q": "Lumberton, North Carolina",
+  "status": "ok",
+  "lat": 34.61833,
+  "lon": -79.00821,
+  "prec": "exact",
+  "matched": "Lumberton, North Carolina",
+  "osm": "relation/179883",
+  "display": "Lumberton, Robeson County, North Carolina, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "lunenburg county, virginia": {
   "raw": "Lunenburg Co., VA",
@@ -3619,6 +5861,58 @@
   "kind": "city",
   "at": "2026-12-21"
  },
+ "manhattan, new york": {
+  "raw": "Manhattan, New York",
+  "q": "Manhattan, New York",
+  "status": "ok",
+  "lat": 40.75796,
+  "lon": -73.98553,
+  "prec": "exact",
+  "matched": "Manhattan, New York",
+  "osm": "relation/8398124",
+  "display": "Manhattan, New York County, New York, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "manhattan, new york city, new york": {
+  "raw": "Manhattan, New York City, New York",
+  "q": "Manhattan, New York City, New York",
+  "status": "ok",
+  "lat": 40.75796,
+  "lon": -73.98553,
+  "prec": "exact",
+  "matched": "Manhattan, New York City, New York",
+  "osm": "relation/8398124",
+  "display": "Manhattan, New York County, New York, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "manhattan, new york, new york": {
+  "raw": "Manhattan, New York, NY",
+  "q": "Manhattan, New York, New York",
+  "status": "ok",
+  "lat": 40.75796,
+  "lon": -73.98553,
+  "prec": "exact",
+  "matched": "Manhattan, New York, New York",
+  "osm": "relation/8398124",
+  "display": "Manhattan, New York County, New York, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "maple hill cemetery, bluefield, tazewell county, virginia": {
+  "raw": "Maple Hill Cemetery, Bluefield, Tazewell County, Virginia",
+  "q": "Maple Hill Cemetery, Bluefield, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.25261,
+  "lon": -81.27134,
+  "prec": "broader",
+  "matched": "Bluefield, Tazewell County, Virginia",
+  "osm": "relation/206936",
+  "display": "Bluefield, Tazewell County, Virginia, 24605, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "marshfield, massachusetts": {
   "raw": "Marshfield, Massachusetts",
   "q": "Marshfield, Massachusetts",
@@ -3631,6 +5925,45 @@
   "display": "Marshfield, Plymouth County, Massachusetts, 02050, United States",
   "kind": "town",
   "at": "2026-12-23"
+ },
+ "martinsville, henry, virginia": {
+  "raw": "Martinsville, Henry, Virginia",
+  "q": "Martinsville, Henry, Virginia",
+  "status": "ok",
+  "lat": 36.63536,
+  "lon": -79.8464,
+  "prec": "exact",
+  "matched": "Martinsville, Henry, Virginia",
+  "osm": "relation/6497929",
+  "display": "Martinsville Speedway, Spring Meadow Road, Henry County, Virginia, 24148, United States",
+  "kind": "tourism",
+  "at": "2026-12-28"
+ },
+ "martinsville, martinsville, virginia": {
+  "raw": "Martinsville, Martinsville, Virginia",
+  "q": "Martinsville, Martinsville, Virginia",
+  "status": "ok",
+  "lat": 36.68654,
+  "lon": -79.86344,
+  "prec": "exact",
+  "matched": "Martinsville, Martinsville, Virginia",
+  "osm": "way/772523943",
+  "display": "Virginia Museum of Natural History, 21, Starling Avenue, Martinsville, Virginia, 24112, United States",
+  "kind": "tourism",
+  "at": "2026-12-28"
+ },
+ "martinsville, virginia": {
+  "raw": "Martinsville, Virginia",
+  "q": "Martinsville, Virginia",
+  "status": "ok",
+  "lat": 36.69153,
+  "lon": -79.87254,
+  "prec": "exact",
+  "matched": "Martinsville, Virginia",
+  "osm": "relation/7495916",
+  "display": "Martinsville, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "mary immaculate hospital, newport news, virginia": {
   "raw": "Mary Immaculate Hospital, Newport News, Virginia",
@@ -3658,6 +5991,19 @@
   "kind": "state",
   "at": "2026-10-18"
  },
+ "mason valley township, lyon, nevada": {
+  "raw": "Mason Valley Township, Lyon, Nevada",
+  "q": "Mason Valley Township, Lyon, Nevada",
+  "status": "ok",
+  "lat": 38.98879,
+  "lon": -119.1822,
+  "prec": "broader",
+  "matched": "Lyon, Nevada",
+  "osm": "relation/166455",
+  "display": "Lyon County, Nevada, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "massachusetts bay": {
   "raw": "Massachusetts Bay",
   "q": "Massachusetts Bay",
@@ -3671,6 +6017,45 @@
   "kind": "bay",
   "at": "2026-12-26"
  },
+ "mathews county, virginia": {
+  "raw": "Mathews Co., VA",
+  "q": "Mathews County, Virginia",
+  "status": "ok",
+  "lat": 37.44814,
+  "lon": -76.3317,
+  "prec": "exact",
+  "matched": "Mathews County, Virginia",
+  "osm": "relation/2534190",
+  "display": "Mathews County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "mcdowell county, west virginia": {
+  "raw": "McDowell County, West Virginia",
+  "q": "McDowell County, West Virginia",
+  "status": "ok",
+  "lat": 37.36608,
+  "lon": -81.64782,
+  "prec": "exact",
+  "matched": "McDowell County, West Virginia",
+  "osm": "relation/2535269",
+  "display": "McDowell County, West Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "mcdowell, west virginia": {
+  "raw": "McDowell, West Virginia",
+  "q": "McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.40289,
+  "lon": -81.38038,
+  "prec": "exact",
+  "matched": "McDowell, West Virginia",
+  "osm": "node/154341823",
+  "display": "McDowell, McDowell County, West Virginia, 24868, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "mcmurray, peters twp, washington, pennsylvania": {
   "raw": "McMurray, Peters Twp, Washington, Pennsylvania",
   "q": "McMurray, Peters Twp, Washington, Pennsylvania",
@@ -3683,6 +6068,19 @@
   "display": "McMurray, Peters Township, Washington County, Pennsylvania, 15367, United States",
   "kind": "village",
   "at": "2026-10-30"
+ },
+ "meade cemetery, madison heights, amherst county, virginia": {
+  "raw": "Meade Cemetery, Madison Heights, Amherst County, Virginia",
+  "q": "Meade Cemetery, Madison Heights, Amherst County, Virginia",
+  "status": "ok",
+  "lat": 37.43171,
+  "lon": -79.12374,
+  "prec": "broader",
+  "matched": "Madison Heights, Amherst County, Virginia",
+  "osm": "node/157626261",
+  "display": "Madison Heights, Amherst County, Virginia, 24505, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "mechanicsburg, pennsylvania": {
   "raw": "Mechanicsburg, PA",
@@ -3736,6 +6134,45 @@
   "kind": "amenity",
   "at": "2026-10-30"
  },
+ "meyersdale, pennsylvania": {
+  "raw": "Meyersdale, PA",
+  "q": "Meyersdale, Pennsylvania",
+  "status": "ok",
+  "lat": 39.81369,
+  "lon": -79.02475,
+  "prec": "exact",
+  "matched": "Meyersdale, Pennsylvania",
+  "osm": "relation/189087",
+  "display": "Meyersdale, Somerset County, Pennsylvania, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "miami beach, dade county, florida": {
+  "raw": "Miami Beach, Dade Co., Florida",
+  "q": "Miami Beach, Dade County, Florida",
+  "status": "ok",
+  "lat": 25.79292,
+  "lon": -80.1353,
+  "prec": "exact",
+  "matched": "Miami Beach, Dade County, Florida",
+  "osm": "relation/118856",
+  "display": "Miami Beach, Miami-Dade County, Florida, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "michigan": {
+  "raw": "Michigan",
+  "q": "Michigan",
+  "status": "ok",
+  "lat": 43.6212,
+  "lon": -84.68243,
+  "prec": "exact",
+  "matched": "Michigan",
+  "osm": "relation/165789",
+  "display": "Michigan, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
  "middle street, franklin, virginia": {
   "raw": "Middle Street, Franklin, VA",
   "q": "Middle Street, Franklin, Virginia",
@@ -3762,6 +6199,19 @@
   "kind": "town",
   "at": "2026-12-04"
  },
+ "midlothian, virginia": {
+  "raw": "Midlothian, VA",
+  "q": "Midlothian, Virginia",
+  "status": "ok",
+  "lat": 37.50627,
+  "lon": -77.64927,
+  "prec": "exact",
+  "matched": "Midlothian, Virginia",
+  "osm": "node/158272276",
+  "display": "Midlothian, Chesterfield County, Virginia, 23113, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "milford, connecticut": {
   "raw": "Milford, Conn",
   "q": "Milford, Connecticut",
@@ -3787,6 +6237,19 @@
   "display": "Village of Millerton, Town of North East, Dutchess County, New York, United States",
   "kind": "town",
   "at": "2026-12-18"
+ },
+ "mintonsville township, gates, north carolina": {
+  "raw": "Mintonsville Township, Gates, North Carolina",
+  "q": "Mintonsville Township, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "mon valley hospital, pennsylvania": {
   "raw": "Mon Valley Hospital, Pennsylvania",
@@ -3827,6 +6290,32 @@
   "kind": "county",
   "at": "2026-12-21"
  },
+ "montgomery county, tennessee": {
+  "raw": "Montgomery Co., TN",
+  "q": "Montgomery County, Tennessee",
+  "status": "ok",
+  "lat": 36.48038,
+  "lon": -87.37862,
+  "prec": "exact",
+  "matched": "Montgomery County, Tennessee",
+  "osm": "relation/1847637",
+  "display": "Montgomery County, Middle Tennessee, Tennessee, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "moorefield, indiana": {
+  "raw": "Moorefield, Indiana",
+  "q": "Moorefield, Indiana",
+  "status": "ok",
+  "lat": 38.80562,
+  "lon": -85.17023,
+  "prec": "exact",
+  "matched": "Moorefield, Indiana",
+  "osm": "node/153597274",
+  "display": "Moorefield, Switzerland County, Indiana, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "mosterne, dorset, england": {
   "raw": "Mosterne, Dorset, England",
   "q": "Mosterne, Dorset, England",
@@ -3852,6 +6341,32 @@
   "display": "Mount Hope Cemetery, Logan Heights, San Diego, San Diego County, California, United States",
   "kind": "cemetery",
   "at": "2026-12-14"
+ },
+ "mountain home, washington county, tennessee": {
+  "raw": "Mountain Home, Washington County, Tennessee",
+  "q": "Mountain Home, Washington County, Tennessee",
+  "status": "ok",
+  "lat": 36.3119,
+  "lon": -82.3763,
+  "prec": "exact",
+  "matched": "Mountain Home, Washington County, Tennessee",
+  "osm": "way/497460078",
+  "display": "Mountain Home National Cemetery, 215, Johnson City, Washington County, East Tennessee, Tennessee, 37684, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
+ "mt horeb church cemetery": {
+  "raw": "Mt. Horeb Church Cemetery",
+  "q": "Mt. Horeb Church Cemetery",
+  "status": "ok",
+  "lat": 30.61104,
+  "lon": -83.32373,
+  "prec": "exact",
+  "matched": "Mt. Horeb Church Cemetery",
+  "osm": "way/753965692",
+  "display": "Mount Horeb Church Cemetery, Leland, Madison County, Florida, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "mt riga, new york": {
   "raw": "Mt. Riga, N.Y",
@@ -3905,6 +6420,32 @@
   "kind": "town",
   "at": "2026-12-21"
  },
+ "natural bridge district, rockbridge, virginia": {
+  "raw": "Natural Bridge District, Rockbridge, Virginia",
+  "q": "Natural Bridge District, Rockbridge, Virginia",
+  "status": "ok",
+  "lat": 37.83318,
+  "lon": -79.46226,
+  "prec": "broader",
+  "matched": "Rockbridge, Virginia",
+  "osm": "relation/2532634",
+  "display": "Rockbridge County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "natural bridge, rockbridge, virginia": {
+  "raw": "Natural Bridge, Rockbridge, Virginia",
+  "q": "Natural Bridge, Rockbridge, Virginia",
+  "status": "ok",
+  "lat": 37.63019,
+  "lon": -79.54319,
+  "prec": "exact",
+  "matched": "Natural Bridge, Rockbridge, Virginia",
+  "osm": "node/158527008",
+  "display": "Natural Bridge, Rockbridge County, Virginia, 24578, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "nemours, mercer county, west virginia": {
   "raw": "Nemours, Mercer Co., WV",
   "q": "Nemours, Mercer County, West Virginia",
@@ -3917,6 +6458,19 @@
   "display": "Nemours, Mercer County, West Virginia, 24738, United States",
   "kind": "hamlet",
   "at": "2026-10-18"
+ },
+ "new cathedral cemetery, baltimore, maryland": {
+  "raw": "New Cathedral Cemetery, Baltimore, Maryland",
+  "q": "New Cathedral Cemetery, Baltimore, Maryland",
+  "status": "ok",
+  "lat": 39.29088,
+  "lon": -76.61076,
+  "prec": "broader",
+  "matched": "Baltimore, Maryland",
+  "osm": "relation/133345",
+  "display": "Baltimore, Maryland, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "new haven, connecticut": {
   "raw": "New Haven, CT",
@@ -3931,6 +6485,45 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "new hope township, perquimans county, north carolina": {
+  "raw": "New Hope Township, Perquimans County, North Carolina",
+  "q": "New Hope Township, Perquimans County, North Carolina",
+  "status": "ok",
+  "lat": 36.17399,
+  "lon": -76.42548,
+  "prec": "broader",
+  "matched": "Perquimans County, North Carolina",
+  "osm": "relation/1242001",
+  "display": "Perquimans County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "new hope township, perquimans, north carolina": {
+  "raw": "New Hope Township, Perquimans, North Carolina",
+  "q": "New Hope Township, Perquimans, North Carolina",
+  "status": "ok",
+  "lat": 36.17399,
+  "lon": -76.42548,
+  "prec": "broader",
+  "matched": "Perquimans, North Carolina",
+  "osm": "relation/1242001",
+  "display": "Perquimans County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "new hope, perquimans, north carolina": {
+  "raw": "New Hope, Perquimans, North Carolina",
+  "q": "New Hope, Perquimans, North Carolina",
+  "status": "ok",
+  "lat": 36.15433,
+  "lon": -76.31438,
+  "prec": "exact",
+  "matched": "New Hope, Perquimans, North Carolina",
+  "osm": "node/158630658",
+  "display": "New Hope, Perquimans County, North Carolina, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "new jersey": {
   "raw": "New Jersey",
   "q": "New Jersey",
@@ -3943,6 +6536,19 @@
   "display": "New Jersey, United States",
   "kind": "state",
   "at": "2026-10-18"
+ },
+ "new kent county, part of, new kent, virginia": {
+  "raw": "New Kent county, part of, New Kent, Virginia",
+  "q": "New Kent county, part of, New Kent, Virginia",
+  "status": "ok",
+  "lat": 37.49747,
+  "lon": -76.99905,
+  "prec": "exact",
+  "matched": "New Kent county (near New Kent, Virginia)",
+  "osm": "relation/2534194",
+  "display": "New Kent County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "new kent county, virginia": {
   "raw": "New Kent Co., VA",
@@ -3957,6 +6563,19 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "new kent, virginia, usa": {
+  "raw": "New Kent, Virginia, USA",
+  "q": "New Kent, Virginia, USA",
+  "status": "ok",
+  "lat": 37.51786,
+  "lon": -76.97836,
+  "prec": "exact",
+  "matched": "New Kent, Virginia, USA",
+  "osm": "node/158517937",
+  "display": "New Kent, New Kent County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "new london, connecticut": {
   "raw": "New London, Connecticut",
   "q": "New London, Connecticut",
@@ -3969,6 +6588,19 @@
   "display": "New London, Southeastern Connecticut Planning Region, Connecticut, 06320, United States",
   "kind": "city",
   "at": "2026-12-22"
+ },
+ "new orleans, la": {
+  "raw": "New Orleans, LA",
+  "q": "New Orleans, LA",
+  "status": "ok",
+  "lat": 29.95747,
+  "lon": -90.06295,
+  "prec": "exact",
+  "matched": "New Orleans, LA",
+  "osm": "relation/131885",
+  "display": "New Orleans, Orleans Parish, Louisiana, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "new york city, new york": {
   "raw": "New York City, NY",
@@ -3996,6 +6628,97 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "newport district, warwick county, virginia": {
+  "raw": "Newport District, Warwick County, Virginia",
+  "q": "Newport District, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 38.90791,
+  "lon": -77.04772,
+  "prec": "exact",
+  "matched": "Newport District (near Virginia)",
+  "osm": "way/6057637",
+  "display": "Newport Place Northwest, Dupont Circle, Ward 2, Washington, District of Columbia, 20526, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
+ "newport district, warwick, virginia": {
+  "raw": "Newport District, Warwick, Virginia",
+  "q": "Newport District, Warwick, Virginia",
+  "status": "ok",
+  "lat": 37.5339,
+  "lon": -77.4364,
+  "prec": "exact",
+  "matched": "Newport District (near Warwick, Virginia)",
+  "osm": "node/2722730584",
+  "display": "Christopher Newport Cross, Canal Walk, Central Office District, Richmond, Virginia, Richmond, Virginia, 23298, United States",
+  "kind": "historic",
+  "at": "2026-12-28"
+ },
+ "newport magisterial district, isle of wight, virginia": {
+  "raw": "Newport Magisterial District, Isle of Wight, Virginia",
+  "q": "Newport Magisterial District, Isle of Wight, Virginia",
+  "status": "ok",
+  "lat": 36.90765,
+  "lon": -76.70773,
+  "prec": "broader",
+  "matched": "Isle of Wight, Virginia",
+  "osm": "node/158313642",
+  "display": "Isle of Wight, Isle of Wight County, Virginia, 23397, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "newport magisterial district, warwick county, virginia": {
+  "raw": "Newport Magisterial District, Warwick County, Virginia",
+  "q": "Newport Magisterial District, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
+ "newport magisterial district, warwick, virginia": {
+  "raw": "Newport Magisterial District, Warwick, Virginia",
+  "q": "Newport Magisterial District, Warwick, Virginia",
+  "status": "ok",
+  "lat": 37.45904,
+  "lon": -77.42276,
+  "prec": "broader",
+  "matched": "Warwick, Virginia",
+  "osm": "node/158295503",
+  "display": "Warwick, Richmond, Virginia, 23234, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "newport news ward 2, newport news, virginia": {
+  "raw": "Newport News Ward 2, Newport News, Virginia",
+  "q": "Newport News Ward 2, Newport News, Virginia",
+  "status": "ok",
+  "lat": 36.97444,
+  "lon": -76.42802,
+  "prec": "exact",
+  "matched": "Newport News Ward 2, Newport News, Virginia",
+  "osm": "way/351542576",
+  "display": "Newport News Marine Terminals, Newport News, Virginia, United States",
+  "kind": "industrial",
+  "at": "2026-12-28"
+ },
+ "newport news, newport news, virginia": {
+  "raw": "Newport News, Newport News, Virginia",
+  "q": "Newport News, Newport News, Virginia",
+  "status": "ok",
+  "lat": 37.022,
+  "lon": -76.45123,
+  "prec": "exact",
+  "matched": "Newport News, Newport News, Virginia",
+  "osm": "node/221158656",
+  "display": "Newport News, Warwick Boulevard, Huntington Heights, Newport News, Virginia, 23605, United States",
+  "kind": "railway",
+  "at": "2026-12-28"
+ },
  "newport news, virginia": {
   "raw": "Newport News, VA",
   "q": "Newport News, Virginia",
@@ -4008,6 +6731,32 @@
   "display": "Newport News, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "newport, warwick, virginia": {
+  "raw": "Newport, Warwick, Virginia",
+  "q": "Newport, Warwick, Virginia",
+  "status": "ok",
+  "lat": 37.08725,
+  "lon": -76.48383,
+  "prec": "exact",
+  "matched": "Newport, Warwick, Virginia",
+  "osm": "way/305363132",
+  "display": "Key West Inn - Newport News, 11845, Jefferson Avenue, Port Warwick, Oyster Point, Newport News, Virginia, 23606, United States",
+  "kind": "tourism",
+  "at": "2026-12-28"
+ },
+ "newsoms district, southampton county, virginia": {
+  "raw": "Newsoms District, Southampton Co., VA",
+  "q": "Newsoms District, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.63126,
+  "lon": -77.12385,
+  "prec": "exact",
+  "matched": "Newsoms District, Southampton County, Virginia",
+  "osm": "node/356564017",
+  "display": "Newsoms District School, Thomaston Road, Newsoms, Southampton County, Virginia, 23874, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
  },
  "newsoms village, southampton county, virginia": {
   "raw": "Newsoms Village, Southampton Co., VA",
@@ -4061,6 +6810,19 @@
   "kind": "city",
   "at": "2026-10-18"
  },
+ "north benfleet, essex, england": {
+  "raw": "North Benfleet, Essex, England",
+  "q": "North Benfleet, Essex, England",
+  "status": "ok",
+  "lat": 51.58115,
+  "lon": 0.54357,
+  "prec": "exact",
+  "matched": "North Benfleet, Essex, England",
+  "osm": "node/29174376",
+  "display": "North Benfleet, Basildon, Essex, England, SS12 9JL, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "north carolina": {
   "raw": "North Carolina",
   "q": "North Carolina",
@@ -4099,6 +6861,32 @@
   "display": "Town of North East, Dutchess County, New York, 12546, United States",
   "kind": "municipality",
   "at": "2026-12-17"
+ },
+ "north emporia, greensville county, virginia": {
+  "raw": "North Emporia, Greensville Co., VA",
+  "q": "North Emporia, Greensville County, Virginia",
+  "status": "ok",
+  "lat": 36.69376,
+  "lon": -77.53581,
+  "prec": "exact",
+  "matched": "North Emporia (near Greensville County, Virginia)",
+  "osm": "node/158632721",
+  "display": "North Emporia, Emporia, Virginia, 23847, United States",
+  "kind": "quarter",
+  "at": "2026-12-28"
+ },
+ "north union, fayette, pennsylvania": {
+  "raw": "North Union, Fayette, Pennsylvania",
+  "q": "North Union, Fayette, Pennsylvania",
+  "status": "ok",
+  "lat": 39.90523,
+  "lon": -79.67493,
+  "prec": "exact",
+  "matched": "North Union, Fayette, Pennsylvania",
+  "osm": "relation/8694190",
+  "display": "North Union Township, Fayette County, Pennsylvania, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "northampton co": {
   "raw": "Northampton Co",
@@ -4256,6 +7044,32 @@
   "kind": "county",
   "at": "2026-12-07"
  },
+ "oak city, martin county, north carolina": {
+  "raw": "Oak City, Martin County, North Carolina",
+  "q": "Oak City, Martin County, North Carolina",
+  "status": "ok",
+  "lat": 35.9626,
+  "lon": -77.30524,
+  "prec": "exact",
+  "matched": "Oak City, Martin County, North Carolina",
+  "osm": "relation/180300",
+  "display": "Oak City, Martin County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "oak grove cemetery, portsmouth, virginia": {
+  "raw": "Oak Grove Cemetery, Portsmouth, VA",
+  "q": "Oak Grove Cemetery, Portsmouth, Virginia",
+  "status": "ok",
+  "lat": 36.83924,
+  "lon": -76.31666,
+  "prec": "exact",
+  "matched": "Oak Grove Cemetery, Portsmouth, Virginia",
+  "osm": "way/38028725",
+  "display": "Oak Grove Cemetery, Park View Historic District, Portsmouth, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "oak grove united methodist church cemetery, aylor": {
   "raw": "Oak Grove UMC Cem., Aylor",
   "q": "Oak Grove United Methodist Church, Madison County, Virginia",
@@ -4308,6 +7122,19 @@
   "kind": "hamlet",
   "at": "2026-10-18"
  },
+ "oakwood cemetery, richmond, virginia": {
+  "raw": "Oakwood Cemetery, Richmond, Virginia",
+  "q": "Oakwood Cemetery, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.53736,
+  "lon": -77.39756,
+  "prec": "exact",
+  "matched": "Oakwood Cemetery, Richmond, Virginia",
+  "osm": "relation/17173266",
+  "display": "Oakwood Cemetery, Richmond, Henrico County, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "obici hospital, suffolk, virginia": {
   "raw": "Obici Hospital, Suffolk, VA",
   "q": "Obici Hospital, Suffolk, Virginia",
@@ -4334,6 +7161,19 @@
   "kind": "city",
   "at": "2026-11-26"
  },
+ "olive branch cemetery, portsmouth, virginia": {
+  "raw": "Olive Branch Cemetery, Portsmouth, VA",
+  "q": "Olive Branch Cemetery, Portsmouth, Virginia",
+  "status": "ok",
+  "lat": 36.82781,
+  "lon": -76.37025,
+  "prec": "exact",
+  "matched": "Olive Branch Cemetery, Portsmouth, Virginia",
+  "osm": "way/47473895",
+  "display": "Olive Branch Cemetery, Portsmouth, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "orange county, california": {
   "raw": "Orange County, California",
   "q": "Orange County, California",
@@ -4347,18 +7187,18 @@
   "kind": "county",
   "at": "2026-10-30"
  },
- "orange county, north carolina": {
-  "raw": "Orange County, North Carolina",
-  "q": "Orange County, North Carolina",
+ "orléans, france": {
+  "raw": "Orléans, France",
+  "q": "Orléans, France",
   "status": "ok",
-  "lat": 36.06051,
-  "lon": -79.11727,
+  "lat": 47.90309,
+  "lon": 1.90851,
   "prec": "exact",
-  "matched": "Orange County, North Carolina",
-  "osm": "relation/2528730",
-  "display": "Orange County, North Carolina, United States",
-  "kind": "county",
-  "at": "2026-10-30"
+  "matched": "Orléans, France",
+  "osm": "relation/147559",
+  "display": "Orléans, Loiret, Centre-Val de Loire, Metropolitan France, 45000, France",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "orne, normandy, france": {
   "raw": "Orne, Normandy, France",
@@ -4398,19 +7238,6 @@
   "display": "Manhattan, New York County, New York, United States",
   "kind": "suburb",
   "at": "2026-10-18"
- },
- "page county, virginia": {
-  "raw": "Page Co., VA",
-  "q": "Page County, Virginia",
-  "status": "ok",
-  "lat": 38.60024,
-  "lon": -78.50165,
-  "prec": "exact",
-  "matched": "Page County, Virginia",
-  "osm": "relation/2534197",
-  "display": "Page County, Virginia, United States",
-  "kind": "county",
-  "at": "2026-12-21"
  },
  "palm coast, florida": {
   "raw": "Palm Coast, FL",
@@ -4464,6 +7291,19 @@
   "kind": "hamlet",
   "at": "2026-10-30"
  },
+ "parklawn memorial park, hampton, virginia": {
+  "raw": "Parklawn Memorial Park, Hampton, Virginia",
+  "q": "Parklawn Memorial Park, Hampton, Virginia",
+  "status": "ok",
+  "lat": 37.02644,
+  "lon": -76.34428,
+  "prec": "broader",
+  "matched": "Hampton, Virginia",
+  "osm": "relation/3864703",
+  "display": "Hampton, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "parma, italy": {
   "raw": "Parma, Italy",
   "q": "Parma, Italy",
@@ -4489,6 +7329,32 @@
   "display": "Pasquotank County, North Carolina, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "pebmarsh, essex, england": {
+  "raw": "Pebmarsh, Essex, England",
+  "q": "Pebmarsh, Essex, England",
+  "status": "ok",
+  "lat": 51.97139,
+  "lon": 0.69306,
+  "prec": "exact",
+  "matched": "Pebmarsh, Essex, England",
+  "osm": "relation/3301432",
+  "display": "Pebmarsh, Braintree, Essex, England, United Kingdom",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "pedlar, amherst, virginia": {
+  "raw": "Pedlar, Amherst, Virginia",
+  "q": "Pedlar, Amherst, Virginia",
+  "status": "ok",
+  "lat": 37.50986,
+  "lon": -79.2692,
+  "prec": "exact",
+  "matched": "Pedlar, Amherst, Virginia",
+  "osm": "node/157587498",
+  "display": "Pedlar, Amherst County, Virginia, 24536, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
  },
  "pedro, essex county, virginia": {
   "raw": "Pedro, Essex Co., Virginia",
@@ -4607,6 +7473,19 @@
   "kind": "state",
   "at": "2026-10-30"
  },
+ "perquimans county, north carolina": {
+  "raw": "Perquimans County, North Carolina",
+  "q": "Perquimans County, North Carolina",
+  "status": "ok",
+  "lat": 36.17399,
+  "lon": -76.42548,
+  "prec": "exact",
+  "matched": "Perquimans County, North Carolina",
+  "osm": "relation/1242001",
+  "display": "Perquimans County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "pessola, comune of varsi, parma, italy": {
   "raw": "Pessola, comune of Varsi, Parma, Italy",
   "q": "Pessola, comune of Varsi, Parma, Italy",
@@ -4638,6 +7517,19 @@
   "q": "Petersburg, Virginia if the 1862 memorial is his",
   "status": "not-found",
   "at": "2026-11-24"
+ },
+ "philadelphia, pennsylvania": {
+  "raw": "Philadelphia, Pennsylvania",
+  "q": "Philadelphia, Pennsylvania",
+  "status": "ok",
+  "lat": 39.95272,
+  "lon": -75.16353,
+  "prec": "exact",
+  "matched": "Philadelphia, Pennsylvania",
+  "osm": "relation/188022",
+  "display": "Philadelphia, Philadelphia County, Pennsylvania, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "philippi, barbour county, west virginia": {
   "raw": "Philippi, Barbour Co., WV",
@@ -4730,6 +7622,32 @@
   "kind": "hamlet",
   "at": "2026-11-13"
  },
+ "pilot mountain, surry county, north carolina": {
+  "raw": "Pilot Mountain, Surry Co., NC",
+  "q": "Pilot Mountain, Surry County, North Carolina",
+  "status": "ok",
+  "lat": 36.38513,
+  "lon": -80.46712,
+  "prec": "exact",
+  "matched": "Pilot Mountain, Surry County, North Carolina",
+  "osm": "relation/180140",
+  "display": "Pilot Mountain, Surry County, North Carolina, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "pine ave, hilton, warwick county, virginia": {
+  "raw": "Pine Ave., Hilton, Warwick County, Virginia",
+  "q": "Pine Ave, Hilton, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 36.99283,
+  "lon": -76.39524,
+  "prec": "fuzzy",
+  "matched": "Pine Ave, Virginia",
+  "osm": "way/691846300",
+  "display": "Pine Avenue, Salters Creek, Newport News, Virginia, 23607, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
  "pittsburgh, allegheny county, pa": {
   "raw": "Pittsburgh, Allegheny Co., Pa",
   "q": "Pittsburgh, Allegheny County, Pa",
@@ -4821,6 +7739,32 @@
   "kind": "state",
   "at": "2026-12-21"
  },
+ "pocahontas, tazewell county, virginia": {
+  "raw": "Pocahontas, Tazewell County, Virginia",
+  "q": "Pocahontas, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.3038,
+  "lon": -81.33946,
+  "prec": "exact",
+  "matched": "Pocahontas, Tazewell County, Virginia",
+  "osm": "relation/206935",
+  "display": "Pocahontas, Tazewell County, Virginia, 24635, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "pocahontas, virginia": {
+  "raw": "Pocahontas, Virginia",
+  "q": "Pocahontas, Virginia",
+  "status": "ok",
+  "lat": 37.3038,
+  "lon": -81.33946,
+  "prec": "exact",
+  "matched": "Pocahontas, Virginia",
+  "osm": "relation/206935",
+  "display": "Pocahontas, Tazewell County, Virginia, 24635, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "pope, southampton county, virginia": {
   "raw": "Pope, Southampton Co., VA",
   "q": "Pope, Southampton County, Virginia",
@@ -4833,6 +7777,45 @@
   "display": "Pope, Southampton County, Virginia, 23829, United States",
   "kind": "hamlet",
   "at": "2026-12-04"
+ },
+ "poplar spring cemetery, franklin": {
+  "raw": "Poplar Spring Cemetery, Franklin",
+  "q": "Poplar Spring Cemetery, Franklin",
+  "status": "ok",
+  "lat": 33.20027,
+  "lon": -95.22318,
+  "prec": "broader",
+  "matched": "Franklin",
+  "osm": "relation/1839286",
+  "display": "Franklin County, Texas, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "poplar spring cemetery, franklin, virginia": {
+  "raw": "Poplar Spring Cemetery, Franklin, VA",
+  "q": "Poplar Spring Cemetery, Franklin, Virginia",
+  "status": "ok",
+  "lat": 36.67765,
+  "lon": -76.92246,
+  "prec": "broader",
+  "matched": "Franklin, Virginia",
+  "osm": "relation/3864687",
+  "display": "Franklin, Virginia, 23851, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
+ "port royal po, caroline county, virginia": {
+  "raw": "Port Royal P.O., Caroline County, Virginia",
+  "q": "Port Royal P.O, Caroline County, Virginia",
+  "status": "ok",
+  "lat": 38.03203,
+  "lon": -77.36236,
+  "prec": "broader",
+  "matched": "Caroline County, Virginia",
+  "osm": "relation/2534169",
+  "display": "Caroline County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "portsmouth, virginia": {
   "raw": "Portsmouth, VA",
@@ -4859,6 +7842,19 @@
   "display": "Postwick, Broadland, Norfolk, England, NR13 5HJ, United Kingdom",
   "kind": "village",
   "at": "2026-10-30"
+ },
+ "powellton district, brunswick county, virginia": {
+  "raw": "Powellton District, Brunswick Co., VA",
+  "q": "Powellton District, Brunswick County, Virginia",
+  "status": "ok",
+  "lat": 36.7789,
+  "lon": -77.86709,
+  "prec": "broader",
+  "matched": "Brunswick County, Virginia",
+  "osm": "relation/2534167",
+  "display": "Brunswick County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "powellton, brunswick county, virginia": {
   "raw": "Powellton, Brunswick Co., VA",
@@ -4912,6 +7908,110 @@
   "kind": "city",
   "at": "2026-12-26"
  },
+ "prince edward county, virginia": {
+  "raw": "Prince Edward County, Virginia",
+  "q": "Prince Edward County, Virginia",
+  "status": "ok",
+  "lat": 37.22933,
+  "lon": -78.46286,
+  "prec": "exact",
+  "matched": "Prince Edward County, Virginia",
+  "osm": "relation/2534199",
+  "display": "Prince Edward County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "prince georges county, maryland": {
+  "raw": "Prince George's County, Maryland",
+  "q": "Prince George's County, Maryland",
+  "status": "ok",
+  "lat": 38.80393,
+  "lon": -76.85187,
+  "prec": "exact",
+  "matched": "Prince George's County, Maryland",
+  "osm": "relation/936412",
+  "display": "Prince George's County, Maryland, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "prospect hill cemetery, front royal, virginia": {
+  "raw": "Prospect Hill Cemetery, Front Royal, VA",
+  "q": "Prospect Hill Cemetery, Front Royal, Virginia",
+  "status": "ok",
+  "lat": 38.91343,
+  "lon": -78.19683,
+  "prec": "exact",
+  "matched": "Prospect Hill Cemetery, Front Royal, Virginia",
+  "osm": "way/37978691",
+  "display": "Prospect Hill Cemetery, Front Royal, Warren County, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
+ "pulaski county, virginia": {
+  "raw": "Pulaski County, Virginia",
+  "q": "Pulaski County, Virginia",
+  "status": "ok",
+  "lat": 37.05806,
+  "lon": -80.72973,
+  "prec": "exact",
+  "matched": "Pulaski County, Virginia",
+  "osm": "relation/2532632",
+  "display": "Pulaski County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "quantico national cemetery, prince william county, virginia": {
+  "raw": "Quantico National Cemetery, Prince William Co., VA",
+  "q": "Quantico National Cemetery, Prince William County, Virginia",
+  "status": "ok",
+  "lat": 38.54623,
+  "lon": -77.36183,
+  "prec": "exact",
+  "matched": "Quantico National Cemetery, Prince William County, Virginia",
+  "osm": "way/261333338",
+  "display": "National Memorial Cemetery at Quantico, 18424, Triangle, Prince William County, Virginia, 22172, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
+ "quantico national cemetery, prince william county, virginia, 25 site 1330": {
+  "raw": "Quantico National Cemetery, Prince William Co., VA, 25 Site 1330",
+  "q": "Quantico National Cemetery, Prince William County, Virginia, 25 Site 1330",
+  "status": "ok",
+  "lat": 10.31813,
+  "lon": 123.87329,
+  "prec": "broader",
+  "matched": "Virginia, 25 Site 1330",
+  "osm": "way/417996329",
+  "display": "Virginia Hills, Banawa, Guadalupe, Cebu City, Central Visayas, 6000, Philippines",
+  "kind": "neighbourhood",
+  "at": "2026-12-28"
+ },
+ "quebec, canada": {
+  "raw": "Quebec, Canada",
+  "q": "Quebec, Canada",
+  "status": "ok",
+  "lat": 46.81374,
+  "lon": -71.20841,
+  "prec": "exact",
+  "matched": "Quebec, Canada",
+  "osm": "relation/2319206",
+  "display": "Quebec, Urban agglomeration of Québec, Capitale-Nationale, Quebec, Canada",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "queen annes parish, prince georges county, maryland": {
+  "raw": "Queen Anne's Parish, Prince George's County, Maryland",
+  "q": "Queen Anne's Parish, Prince George's County, Maryland",
+  "status": "ok",
+  "lat": 38.80393,
+  "lon": -76.85187,
+  "prec": "broader",
+  "matched": "Prince George's County, Maryland",
+  "osm": "relation/936412",
+  "display": "Prince George's County, Maryland, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "quinebaug river, preston, connecticut": {
   "raw": "Quinebaug River, Preston, Connecticut",
   "q": "Quinebaug River, Preston, Connecticut",
@@ -4924,6 +8024,19 @@
   "display": "Quinebaug River Boat Launch, Canterbury, Northeastern Connecticut Planning Region, Connecticut, United States",
   "kind": "nature_reserve",
   "at": "2026-12-26"
+ },
+ "r j corbetts residence, gates county, north carolina": {
+  "raw": "R. J. Corbett's residence, Gates County, North Carolina",
+  "q": "R. J. Corbett's residence, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "raiford memorial hospital, franklin, virginia": {
   "raw": "Raiford Memorial Hospital, Franklin, VA",
@@ -4964,6 +8077,110 @@
   "kind": "county",
   "at": "2026-12-26"
  },
+ "raleigh, north carolina": {
+  "raw": "Raleigh, North Carolina",
+  "q": "Raleigh, North Carolina",
+  "status": "ok",
+  "lat": 35.7804,
+  "lon": -78.6391,
+  "prec": "exact",
+  "matched": "Raleigh, North Carolina",
+  "osm": "relation/179052",
+  "display": "Raleigh, Wake County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "raleigh, wake county, north carolina": {
+  "raw": "Raleigh, Wake County, North Carolina",
+  "q": "Raleigh, Wake County, North Carolina",
+  "status": "ok",
+  "lat": 35.7804,
+  "lon": -78.6391,
+  "prec": "exact",
+  "matched": "Raleigh, Wake County, North Carolina",
+  "osm": "relation/179052",
+  "display": "Raleigh, Wake County, North Carolina, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "readville baptist church cemetery, sussex county, virginia": {
+  "raw": "Readville Baptist Church Cemetery, Sussex Co., VA",
+  "q": "Readville Baptist Church Cemetery, Sussex County, Virginia",
+  "status": "ok",
+  "lat": 36.90969,
+  "lon": -77.27411,
+  "prec": "broader",
+  "matched": "Sussex County, Virginia",
+  "osm": "relation/2534207",
+  "display": "Sussex County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "reedy church, caroline county, virginia": {
+  "raw": "Reedy Church, Caroline County, Virginia",
+  "q": "Reedy Church, Caroline County, Virginia",
+  "status": "ok",
+  "lat": 37.917,
+  "lon": -77.38815,
+  "prec": "exact",
+  "matched": "Reedy Church, Caroline County, Virginia",
+  "osm": "way/781057708",
+  "display": "Reedy Church, 15076, Dry Bridge Road, Doggetts Fork, Caroline County, Virginia, 22546, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
+ },
+ "reedy church, caroline, virginia": {
+  "raw": "Reedy Church, Caroline, Virginia",
+  "q": "Reedy Church, Caroline, Virginia",
+  "status": "ok",
+  "lat": 37.917,
+  "lon": -77.38815,
+  "prec": "exact",
+  "matched": "Reedy Church, Caroline, Virginia",
+  "osm": "way/781057708",
+  "display": "Reedy Church, 15076, Dry Bridge Road, Doggetts Fork, Caroline County, Virginia, 22546, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
+ },
+ "rennie memorial presbyterian church cemetery, amelia court house, virginia": {
+  "raw": "Rennie Memorial Presbyterian Church Cemetery, Amelia Court House, VA",
+  "q": "Rennie Memorial Presbyterian Church Cemetery, Amelia Court House, Virginia",
+  "status": "ok",
+  "lat": 37.34201,
+  "lon": -77.98099,
+  "prec": "broader",
+  "matched": "Amelia Court House, Virginia",
+  "osm": "node/158647254",
+  "display": "Amelia, Amelia County, Virginia, 23002, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "rfd #1, hilton village, warwick county, virginia": {
+  "raw": "R.F.D. #1, Hilton Village, Warwick County, Virginia",
+  "q": "R.F.D. #1, Hilton Village, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "fuzzy",
+  "matched": "R.F.D. #1, Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
+ "rfd 4 box 114, martinsville, virginia": {
+  "raw": "RFD 4 Box 114, Martinsville, Virginia",
+  "q": "RFD 4 Box 114, Martinsville, Virginia",
+  "status": "ok",
+  "lat": 36.69153,
+  "lon": -79.87254,
+  "prec": "broader",
+  "matched": "Martinsville, Virginia",
+  "osm": "relation/7495916",
+  "display": "Martinsville, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "richmond county, virginia": {
   "raw": "Richmond County, Virginia",
   "q": "Richmond County, Virginia",
@@ -4976,6 +8193,32 @@
   "display": "Richmond County, Virginia, United States",
   "kind": "county",
   "at": "2026-10-18"
+ },
+ "richmond jefferson ward, richmond, virginia": {
+  "raw": "Richmond Jefferson Ward, Richmond, Virginia",
+  "q": "Richmond Jefferson Ward, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.53851,
+  "lon": -77.43428,
+  "prec": "broader",
+  "matched": "Richmond, Virginia",
+  "osm": "relation/3864712",
+  "display": "Richmond, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "richmond, richmond, virginia": {
+  "raw": "Richmond, Richmond, Virginia",
+  "q": "Richmond, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.59228,
+  "lon": -77.41934,
+  "prec": "exact",
+  "matched": "Richmond, Richmond, Virginia",
+  "osm": "way/46040754",
+  "display": "Richmond International Raceway, 600, East Laburnum Avenue, Richmond, Henrico County, Virginia, 23222, United States",
+  "kind": "leisure",
+  "at": "2026-12-28"
  },
  "richmond, virginia": {
   "raw": "Richmond, Virginia",
@@ -5002,6 +8245,32 @@
   "display": "Ringstead, North Northamptonshire, England, United Kingdom",
   "kind": "suburb",
   "at": "2026-12-22"
+ },
+ "riverside cemetery, courtland": {
+  "raw": "Riverside Cemetery, Courtland",
+  "q": "Riverside Cemetery, Courtland",
+  "status": "ok",
+  "lat": 39.78323,
+  "lon": -97.89493,
+  "prec": "broader",
+  "matched": "Courtland",
+  "osm": "relation/130227",
+  "display": "Courtland, Republic County, Kansas, 66939, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "riverside memorial park, norfolk, virginia": {
+  "raw": "Riverside Memorial Park, Norfolk, VA",
+  "q": "Riverside Memorial Park, Norfolk, Virginia",
+  "status": "ok",
+  "lat": 36.83402,
+  "lon": -76.26711,
+  "prec": "exact",
+  "matched": "Riverside Memorial Park, Norfolk, Virginia",
+  "osm": "way/47598564",
+  "display": "Riverside Memorial Park, Berkley, Norfolk, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "roanoke rapids hospital, halifax county, north carolina": {
   "raw": "Roanoke Rapids Hospital, Halifax Co., NC",
@@ -5068,6 +8337,58 @@
   "kind": "village",
   "at": "2026-12-07"
  },
+ "robert corbitts home, gates county, north carolina": {
+  "raw": "Robert Corbitt's home, Gates County, North Carolina",
+  "q": "Robert Corbitt's home, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "rock county, wisconsin": {
+  "raw": "Rock County, Wisconsin",
+  "q": "Rock County, Wisconsin",
+  "status": "ok",
+  "lat": 42.66544,
+  "lon": -89.08177,
+  "prec": "exact",
+  "matched": "Rock County, Wisconsin",
+  "osm": "relation/1799455",
+  "display": "Rock County, Wisconsin, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "rockbridge county, virginia": {
+  "raw": "Rockbridge County, Virginia",
+  "q": "Rockbridge County, Virginia",
+  "status": "ok",
+  "lat": 37.83318,
+  "lon": -79.46226,
+  "prec": "exact",
+  "matched": "Rockbridge County, Virginia",
+  "osm": "relation/2532634",
+  "display": "Rockbridge County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "rockbridge, virginia": {
+  "raw": "Rockbridge, Virginia",
+  "q": "Rockbridge, Virginia",
+  "status": "ok",
+  "lat": 37.83318,
+  "lon": -79.46226,
+  "prec": "exact",
+  "matched": "Rockbridge, Virginia",
+  "osm": "relation/2532634",
+  "display": "Rockbridge County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "rockville, montgomery county, maryland": {
   "raw": "Rockville, Montgomery County, Maryland",
   "q": "Rockville, Montgomery County, Maryland",
@@ -5093,6 +8414,32 @@
   "display": "Rostraver Township, Westmoreland County, Pennsylvania, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "rountree cemetery, gates county, north carolina": {
+  "raw": "Rountree cemetery, Gates County, North Carolina",
+  "q": "Rountree cemetery, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "rountree family cemetery, gates county, north carolina": {
+  "raw": "Rountree Family Cemetery, Gates County, North Carolina",
+  "q": "Rountree Family Cemetery, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44125,
+  "lon": -76.69441,
+  "prec": "broader",
+  "matched": "Gates County, North Carolina",
+  "osm": "relation/1242003",
+  "display": "Gates County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "roxbury, massachusetts": {
   "raw": "Roxbury, Massachusetts",
@@ -5120,11 +8467,141 @@
   "kind": "village",
   "at": "2026-10-30"
  },
+ "runwell, essex, england": {
+  "raw": "Runwell, Essex, England",
+  "q": "Runwell, Essex, England",
+  "status": "ok",
+  "lat": 51.63181,
+  "lon": 0.53095,
+  "prec": "exact",
+  "matched": "Runwell, Essex, England",
+  "osm": "relation/3177585",
+  "display": "Runwell, Chelmsford, Essex, England, United Kingdom",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "rural, york, virginia": {
+  "raw": "Rural, York, Virginia",
+  "q": "Rural, York, Virginia",
+  "status": "ok",
+  "lat": 37.22304,
+  "lon": -76.51569,
+  "prec": "broader",
+  "matched": "York, Virginia",
+  "osm": "relation/3864706",
+  "display": "York County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "russell, virginia": {
+  "raw": "Russell, Virginia",
+  "q": "Russell, Virginia",
+  "status": "ok",
+  "lat": 36.92518,
+  "lon": -82.11478,
+  "prec": "exact",
+  "matched": "Russell, Virginia",
+  "osm": "relation/2532635",
+  "display": "Russell County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "rutherford county, north carolina": {
+  "raw": "Rutherford Co., NC",
+  "q": "Rutherford County, North Carolina",
+  "status": "ok",
+  "lat": 35.39946,
+  "lon": -81.90232,
+  "prec": "exact",
+  "matched": "Rutherford County, North Carolina",
+  "osm": "relation/2528741",
+  "display": "Rutherford County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "rutherford county, tennessee": {
+  "raw": "Rutherford Co., TN",
+  "q": "Rutherford County, Tennessee",
+  "status": "ok",
+  "lat": 35.85634,
+  "lon": -86.42052,
+  "prec": "exact",
+  "matched": "Rutherford County, Tennessee",
+  "osm": "relation/1848199",
+  "display": "Rutherford County, Middle Tennessee, Tennessee, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "sailed from milford haven": {
   "raw": "sailed from Milford Haven",
   "q": "sailed from Milford Haven",
   "status": "not-found",
   "at": "2026-12-21"
+ },
+ "saint andrews parish, brunswick county, virginia": {
+  "raw": "St. Andrew's Parish, Brunswick Co., VA",
+  "q": "Saint Andrew's Parish, Brunswick County, Virginia",
+  "status": "ok",
+  "lat": 36.7789,
+  "lon": -77.86709,
+  "prec": "broader",
+  "matched": "Brunswick County, Virginia",
+  "osm": "relation/2534167",
+  "display": "Brunswick County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "saint annes parish, essex county, virginia": {
+  "raw": "St. Anne's Parish, Essex County, Virginia",
+  "q": "Saint Anne's Parish, Essex County, Virginia",
+  "status": "ok",
+  "lat": 37.91406,
+  "lon": -76.93264,
+  "prec": "broader",
+  "matched": "Essex County, Virginia",
+  "osm": "relation/2534176",
+  "display": "Essex County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "saint lukes cemetery, smithfield, isle of wight county, virginia": {
+  "raw": "Saint Lukes Cemetery, Smithfield, Isle of Wight County, Virginia",
+  "q": "Saint Lukes Cemetery, Smithfield, Isle of Wight County, Virginia",
+  "status": "ok",
+  "lat": 36.94087,
+  "lon": -76.5865,
+  "prec": "exact",
+  "matched": "Saint Lukes Cemetery (near Smithfield, Isle of Wight County, Virginia)",
+  "osm": "way/333370001",
+  "display": "Saint Lukes Cemetery, Benns Church Boulevard, Benns Church, Isle of Wight County, Virginia, 23314, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
+ },
+ "saint lukes hospital, richmond, virginia": {
+  "raw": "St. Luke's Hospital, Richmond, Virginia",
+  "q": "Saint Luke's Hospital, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.53851,
+  "lon": -77.43428,
+  "prec": "broader",
+  "matched": "Richmond, Virginia",
+  "osm": "relation/3864712",
+  "display": "Richmond, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "saint lukes parish, southampton county, virginia": {
+  "raw": "St. Luke's Parish, Southampton Co., VA",
+  "q": "Saint Luke's Parish, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.69594,
+  "lon": -77.1586,
+  "prec": "broader",
+  "matched": "Southampton County, Virginia",
+  "osm": "relation/2534205",
+  "display": "Southampton County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "saint marks parish, orange county, virginia": {
   "raw": "St. Mark's Parish, Orange Co., Virginia",
@@ -5190,6 +8667,19 @@
   "display": "Salisbury, Rowan County, North Carolina, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "same place": {
+  "raw": "Same Place",
+  "q": "Same Place",
+  "status": "ok",
+  "lat": 19.10306,
+  "lon": 72.84775,
+  "prec": "exact",
+  "matched": "Same Place",
+  "osm": "node/1575368240",
+  "display": "Same Place, Hanuman Mandir Road, Andheri East, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400057, India",
+  "kind": "amenity",
+  "at": "2026-12-28"
  },
  "san diego county, california": {
   "raw": "San Diego County, California",
@@ -5295,6 +8785,19 @@
   "kind": "town",
   "at": "2026-12-21"
  },
+ "sandy river magisterial district, mcdowell, west virginia": {
+  "raw": "Sandy River Magisterial District, McDowell, West Virginia",
+  "q": "Sandy River Magisterial District, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.40289,
+  "lon": -81.38038,
+  "prec": "broader",
+  "matched": "McDowell, West Virginia",
+  "osm": "node/154341823",
+  "display": "McDowell, McDowell County, West Virginia, 24868, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
  "santa cruz, cal": {
   "raw": "Santa Cruz, Cal",
   "q": "Santa Cruz, Cal",
@@ -5334,11 +8837,50 @@
   "kind": "state",
   "at": "2026-12-22"
  },
+ "scott county, virginia": {
+  "raw": "Scott County, Virginia",
+  "q": "Scott County, Virginia",
+  "status": "ok",
+  "lat": 36.71175,
+  "lon": -82.58931,
+  "prec": "exact",
+  "matched": "Scott County, Virginia",
+  "osm": "relation/2532636",
+  "display": "Scott County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "sea, on the voyage to new england": {
   "raw": "sea, on the voyage to New England",
   "q": "sea, on the voyage to New England",
   "status": "not-found",
   "at": "2026-12-26"
+ },
+ "seaboard, northampton county, north carolina": {
+  "raw": "Seaboard, Northampton Co., NC",
+  "q": "Seaboard, Northampton County, North Carolina",
+  "status": "ok",
+  "lat": 36.49015,
+  "lon": -77.44136,
+  "prec": "exact",
+  "matched": "Seaboard, Northampton County, North Carolina",
+  "osm": "relation/179920",
+  "display": "Seaboard, Northampton County, North Carolina, 27876, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "seaford, york county, virginia": {
+  "raw": "Seaford, York County, Virginia",
+  "q": "Seaford, York County, Virginia",
+  "status": "ok",
+  "lat": 37.1982,
+  "lon": -76.433,
+  "prec": "exact",
+  "matched": "Seaford, York County, Virginia",
+  "osm": "node/158492458",
+  "display": "Seaford, York County, Virginia, 23696, United States",
+  "kind": "village",
+  "at": "2026-12-28"
  },
  "sebrell, southampton county, virginia": {
   "raw": "Sebrell, Southampton Co., VA",
@@ -5379,6 +8921,19 @@
   "kind": "village",
   "at": "2026-12-18"
  },
+ "semer, suffolk, england": {
+  "raw": "Semer, Suffolk, England",
+  "q": "Semer, Suffolk, England",
+  "status": "ok",
+  "lat": 52.08159,
+  "lon": 0.91862,
+  "prec": "exact",
+  "matched": "Semer, Suffolk, England",
+  "osm": "relation/4639052",
+  "display": "Semer, Babergh, Suffolk, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "sentara rmh medical center, virginia": {
   "raw": "Sentara RMH Medical Center, Virginia",
   "q": "Sentara RMH Medical Center, Virginia",
@@ -5418,6 +8973,19 @@
   "kind": "village",
   "at": "2026-12-18"
  },
+ "shelby, alabama": {
+  "raw": "Shelby, Alabama",
+  "q": "Shelby, Alabama",
+  "status": "ok",
+  "lat": 33.1104,
+  "lon": -86.58415,
+  "prec": "exact",
+  "matched": "Shelby, Alabama",
+  "osm": "node/153583148",
+  "display": "Shelby, Shelby County, Alabama, 35143, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "shelby, cleveland county, north carolina": {
   "raw": "Shelby, Cleveland Co., NC",
   "q": "Shelby, Cleveland County, North Carolina",
@@ -5443,6 +9011,19 @@
   "display": "Shenandoah, Page County, Virginia, United States",
   "kind": "town",
   "at": "2026-12-21"
+ },
+ "smithfield, virginia": {
+  "raw": "Smithfield, Virginia",
+  "q": "Smithfield, Virginia",
+  "status": "ok",
+  "lat": 36.98233,
+  "lon": -76.63102,
+  "prec": "exact",
+  "matched": "Smithfield, Virginia",
+  "osm": "relation/207014",
+  "display": "Smithfield, Isle of Wight County, Virginia, 23430, United States",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "smyth county, virginia": {
   "raw": "Smyth Co., VA",
@@ -5470,6 +9051,19 @@
   "kind": "town",
   "at": "2026-10-30"
  },
+ "south hill, virginia": {
+  "raw": "South Hill, VA",
+  "q": "South Hill, Virginia",
+  "status": "ok",
+  "lat": 36.72654,
+  "lon": -78.12913,
+  "prec": "exact",
+  "matched": "South Hill, Virginia",
+  "osm": "relation/206619",
+  "display": "South Hill, Mecklenburg County, Virginia, 23970, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "south hills, pennsylvania": {
   "raw": "South Hills, Pennsylvania",
   "q": "South Hills, Pennsylvania",
@@ -5482,6 +9076,32 @@
   "display": "Mt. Lebanon (South Hills), Allegheny County, Pennsylvania, United States",
   "kind": "town",
   "at": "2026-10-30"
+ },
+ "south mills, camden county, north carolina": {
+  "raw": "South Mills, Camden County, North Carolina",
+  "q": "South Mills, Camden County, North Carolina",
+  "status": "ok",
+  "lat": 36.44571,
+  "lon": -76.32744,
+  "prec": "exact",
+  "matched": "South Mills, Camden County, North Carolina",
+  "osm": "node/158354948",
+  "display": "South Mills, Camden County, North Carolina, 27976, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "south norfolk, virginia": {
+  "raw": "South Norfolk, VA",
+  "q": "South Norfolk, Virginia",
+  "status": "ok",
+  "lat": 36.82,
+  "lon": -76.27183,
+  "prec": "exact",
+  "matched": "South Norfolk, Virginia",
+  "osm": "node/3686166507",
+  "display": "South Norfolk, Chesapeake, Virginia, 23523, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
  },
  "southampton county, virginia": {
   "raw": "Southampton Co., VA",
@@ -5521,6 +9141,19 @@
   "display": "Southampton Memorial Hospital, 100, Fairview Drive, Franklin, Virginia, 23851, United States",
   "kind": "amenity",
   "at": "2026-12-13"
+ },
+ "southern district, bedford county, virginia": {
+  "raw": "Southern District, Bedford County, Virginia",
+  "q": "Southern District, Bedford County, Virginia",
+  "status": "ok",
+  "lat": 37.10914,
+  "lon": -79.29234,
+  "prec": "exact",
+  "matched": "Southern District (near Bedford County, Virginia)",
+  "osm": "way/1216250632",
+  "display": "Southern Ry. Depot, 414, Washington Street, Downtown Area, Main Street District, Altavista, Campbell County, Virginia, 24517, United States",
+  "kind": "building",
+  "at": "2026-12-28"
  },
  "southwark parish, surry county, virginia": {
   "raw": "Southwark Parish, Surry Co., VA",
@@ -5580,6 +9213,19 @@
   "kind": "county",
   "at": "2026-10-30"
  },
+ "spring hill cemetery, lynchburg, virginia": {
+  "raw": "Spring Hill Cemetery, Lynchburg, Virginia",
+  "q": "Spring Hill Cemetery, Lynchburg, Virginia",
+  "status": "ok",
+  "lat": 37.39547,
+  "lon": -79.16387,
+  "prec": "exact",
+  "matched": "Spring Hill Cemetery, Lynchburg, Virginia",
+  "osm": "way/51035247",
+  "display": "Spring Hill Cemetery, Lynchburg, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
+ },
  "stem, granville county, north carolina": {
   "raw": "Stem, Granville County, North Carolina",
   "q": "Stem, Granville County, North Carolina",
@@ -5619,6 +9265,32 @@
   "kind": "village",
   "at": "2026-12-21"
  },
+ "stony creek, virginia": {
+  "raw": "Stony Creek, VA",
+  "q": "Stony Creek, Virginia",
+  "status": "ok",
+  "lat": 36.94793,
+  "lon": -77.40081,
+  "prec": "exact",
+  "matched": "Stony Creek, Virginia",
+  "osm": "relation/207028",
+  "display": "Stony Creek, Sussex County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "suffolk ward 1, suffolk, virginia": {
+  "raw": "Suffolk Ward 1, Suffolk, Virginia",
+  "q": "Suffolk Ward 1, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.74015,
+  "lon": -76.56551,
+  "prec": "exact",
+  "matched": "Suffolk Ward 1, Suffolk, Virginia",
+  "osm": "node/158585485",
+  "display": "Suffolk Trailer Park, Suffolk, Virginia, 23434, United States",
+  "kind": "neighbourhood",
+  "at": "2026-12-28"
+ },
  "suffolk, nansemond county, virginia": {
   "raw": "Suffolk, Nansemond Co., VA",
   "q": "Suffolk, Nansemond County, Virginia",
@@ -5631,6 +9303,19 @@
   "display": "Suffolk, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "suffolk, suffolk, virginia": {
+  "raw": "Suffolk, Suffolk, Virginia",
+  "q": "Suffolk, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.68236,
+  "lon": -76.60242,
+  "prec": "exact",
+  "matched": "Suffolk, Suffolk, Virginia",
+  "osm": "way/419597988",
+  "display": "Suffolk Executive Airport, Old Somerton Road, Suffolk, Virginia, 23434, United States",
+  "kind": "aeroway",
+  "at": "2026-12-28"
  },
  "suffolk, virginia": {
   "raw": "Suffolk, VA",
@@ -5670,6 +9355,32 @@
   "display": "Sunbury, Gates County, North Carolina, 27979, United States",
   "kind": "village",
   "at": "2026-10-18"
+ },
+ "sunbury, gates, north carolina": {
+  "raw": "Sunbury, Gates, N.C",
+  "q": "Sunbury, Gates, North Carolina",
+  "status": "ok",
+  "lat": 36.44129,
+  "lon": -76.61054,
+  "prec": "exact",
+  "matched": "Sunbury, Gates, North Carolina",
+  "osm": "node/158318633",
+  "display": "Sunbury, Gates County, North Carolina, 27979, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "sunbury, hunters mill township, gates county, north carolina": {
+  "raw": "Sunbury, Hunters Mill Township, Gates County, North Carolina",
+  "q": "Sunbury, Hunters Mill Township, Gates County, North Carolina",
+  "status": "ok",
+  "lat": 36.44594,
+  "lon": -76.61073,
+  "prec": "exact",
+  "matched": "Sunbury (near Gates County, North Carolina)",
+  "osm": "relation/14929943",
+  "display": "Sunbury, Gates County, North Carolina, United States",
+  "kind": "statistical",
+  "at": "2026-12-28"
  },
  "surrey, england": {
   "raw": "Surrey, England",
@@ -5723,6 +9434,32 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "tabernacle memorial cemetery, barhamsville, new kent county, virginia": {
+  "raw": "Tabernacle Memorial Cemetery, Barhamsville, New Kent County, Virginia",
+  "q": "Tabernacle Memorial Cemetery, Barhamsville, New Kent County, Virginia",
+  "status": "ok",
+  "lat": 37.45459,
+  "lon": -76.84024,
+  "prec": "broader",
+  "matched": "Barhamsville, New Kent County, Virginia",
+  "osm": "node/158526838",
+  "display": "Barhamsville, New Kent County, Virginia, 23011, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "tampa, florida": {
+  "raw": "Tampa, FL",
+  "q": "Tampa, Florida",
+  "status": "ok",
+  "lat": 27.94951,
+  "lon": -82.45771,
+  "prec": "exact",
+  "matched": "Tampa, Florida",
+  "osm": "relation/1216849",
+  "display": "Tampa, Hillsborough County, Florida, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
  "tappahannock, essex county, virginia": {
   "raw": "Tappahannock, Essex County, Virginia",
   "q": "Tappahannock, Essex County, Virginia",
@@ -5775,6 +9512,19 @@
   "kind": "town",
   "at": "2026-10-18"
  },
+ "temperance district, amherst, virginia": {
+  "raw": "Temperance District, Amherst, Virginia",
+  "q": "Temperance District, Amherst, Virginia",
+  "status": "ok",
+  "lat": 37.58514,
+  "lon": -79.05141,
+  "prec": "broader",
+  "matched": "Amherst, Virginia",
+  "osm": "relation/206956",
+  "display": "Amherst, Amherst County, Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "tennessee": {
   "raw": "Tennessee",
   "q": "Tennessee",
@@ -5787,6 +9537,32 @@
   "display": "Tennessee, United States",
   "kind": "state",
   "at": "2026-10-18"
+ },
+ "the bronx, new york city, new york": {
+  "raw": "The Bronx, New York City, New York",
+  "q": "The Bronx, New York City, New York",
+  "status": "ok",
+  "lat": 40.84665,
+  "lon": -73.87859,
+  "prec": "exact",
+  "matched": "The Bronx, New York City, New York",
+  "osm": "relation/9691916",
+  "display": "The Bronx, Bronx County, New York, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
+ },
+ "the evergreens cemetery, brooklyn, new york": {
+  "raw": "The Evergreens Cemetery, Brooklyn, NY",
+  "q": "The Evergreens Cemetery, Brooklyn, New York",
+  "status": "ok",
+  "lat": 40.68654,
+  "lon": -73.89891,
+  "prec": "exact",
+  "matched": "The Evergreens Cemetery, Brooklyn, New York",
+  "osm": "relation/950815",
+  "display": "Cemetery of the Evergreens, Queens, Queens County, New York, United States",
+  "kind": "cemetery",
+  "at": "2026-12-28"
  },
  "the family home, san siro, valmozzola, parma, italy": {
   "raw": "the family home, San Siro, Valmozzola, Parma, Italy",
@@ -5853,6 +9629,32 @@
   "kind": "suburb",
   "at": "2026-10-30"
  },
+ "three creeks, southampton county, virginia": {
+  "raw": "Three Creeks, Southampton Co., VA",
+  "q": "Three Creeks, Southampton County, Virginia",
+  "status": "ok",
+  "lat": 36.77243,
+  "lon": -77.26672,
+  "prec": "exact",
+  "matched": "Three Creeks, Southampton County, Virginia",
+  "osm": "way/108632675",
+  "display": "Three Creeks Road, Southampton County, Virginia, 23837, United States",
+  "kind": "secondary",
+  "at": "2026-12-28"
+ },
+ "tinchebray, normandy, france": {
+  "raw": "Tinchebray, Normandy, France",
+  "q": "Tinchebray, Normandy, France",
+  "status": "ok",
+  "lat": 48.76363,
+  "lon": -0.7329,
+  "prec": "exact",
+  "matched": "Tinchebray, Normandy, France",
+  "osm": "relation/1265648",
+  "display": "Tinchebray, Tinchebray-Bocage, Argentan, Orne, Normandy, Metropolitan France, 61800, France",
+  "kind": "city_district",
+  "at": "2026-12-28"
+ },
  "tinchebray, orne, normandy, france": {
   "raw": "Tinchebray, Orne, Normandy, France",
   "q": "Tinchebray, Orne, Normandy, France",
@@ -5866,6 +9668,45 @@
   "kind": "village",
   "at": "2026-10-18"
  },
+ "townsend, northampton county, virginia": {
+  "raw": "Townsend, Northampton Co., VA",
+  "q": "Townsend, Northampton County, Virginia",
+  "status": "ok",
+  "lat": 37.18498,
+  "lon": -75.95847,
+  "prec": "exact",
+  "matched": "Townsend, Northampton County, Virginia",
+  "osm": "node/158636055",
+  "display": "Townsend, Northampton County, Virginia, 23443, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "township 3, chowan, north carolina": {
+  "raw": "Township 3, Chowan, North Carolina",
+  "q": "Township 3, Chowan, North Carolina",
+  "status": "ok",
+  "lat": 36.07689,
+  "lon": -76.62964,
+  "prec": "broader",
+  "matched": "Chowan, North Carolina",
+  "osm": "relation/1242006",
+  "display": "Chowan County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "triangle nursing home, orange county, north carolina": {
+  "raw": "Triangle Nursing Home, Orange County, North Carolina",
+  "q": "Triangle Nursing Home, Orange County, North Carolina",
+  "status": "ok",
+  "lat": 36.06051,
+  "lon": -79.11727,
+  "prec": "broader",
+  "matched": "Orange County, North Carolina",
+  "osm": "relation/2528730",
+  "display": "Orange County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
  "trotville, gates county, north carolina": {
   "raw": "Trotville, Gates County, North Carolina",
   "q": "Trotville, Gates County, North Carolina",
@@ -5878,6 +9719,19 @@
   "display": "Trotville, Gates County, North Carolina, United States",
   "kind": "hamlet",
   "at": "2026-11-24"
+ },
+ "trotville, north carolina": {
+  "raw": "Trotville, North Carolina",
+  "q": "Trotville, North Carolina",
+  "status": "ok",
+  "lat": 36.36912,
+  "lon": -76.59742,
+  "prec": "exact",
+  "matched": "Trotville, North Carolina",
+  "osm": "node/158589654",
+  "display": "Trotville, Gates County, North Carolina, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
  },
  "twin falls, idaho": {
   "raw": "Twin Falls, ID",
@@ -5905,6 +9759,19 @@
   "kind": "village",
   "at": "2026-12-27"
  },
+ "twyford, buckinghamshire, england": {
+  "raw": "Twyford, Buckinghamshire, England",
+  "q": "Twyford, Buckinghamshire, England",
+  "status": "ok",
+  "lat": 51.93156,
+  "lon": -1.03584,
+  "prec": "exact",
+  "matched": "Twyford, Buckinghamshire, England",
+  "osm": "relation/3816747",
+  "display": "Twyford, Buckinghamshire, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
  "union, hertford county, north carolina": {
   "raw": "Union, Hertford Co., NC",
   "q": "Union, Hertford County, North Carolina",
@@ -5930,6 +9797,32 @@
   "display": "Unionville, Farmington, Capitol Planning Region, Connecticut, 06085, United States",
   "kind": "suburb",
   "at": "2026-12-17"
+ },
+ "upper township, chowan, north carolina": {
+  "raw": "Upper Township, Chowan, North Carolina",
+  "q": "Upper Township, Chowan, North Carolina",
+  "status": "ok",
+  "lat": 36.07689,
+  "lon": -76.62964,
+  "prec": "broader",
+  "matched": "Chowan, North Carolina",
+  "osm": "relation/1242006",
+  "display": "Chowan County, North Carolina, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "upper, chowan, north carolina": {
+  "raw": "Upper, Chowan, North Carolina",
+  "q": "Upper, Chowan, North Carolina",
+  "status": "ok",
+  "lat": 36.4135,
+  "lon": -76.75638,
+  "prec": "exact",
+  "matched": "Upper (near Chowan, North Carolina)",
+  "osm": "way/1296041040",
+  "display": "Upper Room Assembly, 807, Main Street, Gatesville, Gates County, North Carolina, 27938, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
  },
  "valentine, brunswick county, virginia": {
   "raw": "Valentine, Brunswick Co., VA",
@@ -6009,6 +9902,32 @@
   "kind": "hamlet",
   "at": "2026-10-24"
  },
+ "vick family cemetery, virginia": {
+  "raw": "Vick family cemetery, Virginia",
+  "q": "Vick family cemetery, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
+ "vincents grove methodist church cemetery, virginia": {
+  "raw": "Vincent's Grove Methodist Church Cemetery, Virginia",
+  "q": "Vincent's Grove Methodist Church Cemetery, Virginia",
+  "status": "ok",
+  "lat": 37.12322,
+  "lon": -78.49277,
+  "prec": "region",
+  "matched": "Virginia",
+  "osm": "relation/224042",
+  "display": "Virginia, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
  "virginia": {
   "raw": "Virginia",
   "q": "Virginia",
@@ -6034,6 +9953,32 @@
   "display": "Virginia Beach, Virginia, United States",
   "kind": "city",
   "at": "2026-10-18"
+ },
+ "virginia hospital, suffolk, virginia": {
+  "raw": "Virginia Hospital, Suffolk, Virginia",
+  "q": "Virginia Hospital, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.72813,
+  "lon": -76.58347,
+  "prec": "broader",
+  "matched": "Suffolk, Virginia",
+  "osm": "relation/206528",
+  "display": "Suffolk, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "vitré, brittany, france": {
+  "raw": "Vitré, Brittany, France",
+  "q": "Vitré, Brittany, France",
+  "status": "ok",
+  "lat": 48.12445,
+  "lon": -1.21433,
+  "prec": "exact",
+  "matched": "Vitré, Brittany, France",
+  "osm": "relation/106682",
+  "display": "Vitré, Fougères-Vitré, Ille-et-Vilaine, Brittany, Metropolitan France, 35500, France",
+  "kind": "town",
+  "at": "2026-12-28"
  },
  "voluntown, connecticut": {
   "raw": "Voluntown, Connecticut",
@@ -6074,6 +10019,123 @@
   "kind": "suburb",
   "at": "2026-10-30"
  },
+ "ward 1, suffolk, suffolk city, suffolk city, virginia": {
+  "raw": "Ward 1, Suffolk, Suffolk City, Suffolk City, Virginia",
+  "q": "Ward 1, Suffolk, Suffolk City, Suffolk City, Virginia",
+  "status": "ok",
+  "lat": 36.73007,
+  "lon": -76.58897,
+  "prec": "broader",
+  "matched": "Suffolk City, Virginia",
+  "osm": "way/384053179",
+  "display": "Suffolk City Hall Building, 442, West Washington Street, Suffolk, Virginia, 23434, United States",
+  "kind": "building",
+  "at": "2026-12-28"
+ },
+ "ward 2, welch, browns creek magisterial district, mcdowell, west virginia": {
+  "raw": "Ward 2, Welch, Browns Creek Magisterial District, McDowell, West Virginia",
+  "q": "Ward 2, Welch, Browns Creek Magisterial District, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.40289,
+  "lon": -81.38038,
+  "prec": "broader",
+  "matched": "McDowell, West Virginia",
+  "osm": "node/154341823",
+  "display": "McDowell, McDowell County, West Virginia, 24868, United States",
+  "kind": "hamlet",
+  "at": "2026-12-28"
+ },
+ "ward 3, newport news, newport news city, newport news city, virginia": {
+  "raw": "Ward 3, Newport News, Newport News City, Newport News City, Virginia",
+  "q": "Ward 3, Newport News, Newport News City, Newport News City, Virginia",
+  "status": "ok",
+  "lat": 37.02434,
+  "lon": -76.38944,
+  "prec": "exact",
+  "matched": "Ward 3 (near Newport News, Newport News City, Newport News City, Virginia)",
+  "osm": "way/388489664",
+  "display": "3, Ward Drive, Powhatan Park, Wythe, Hampton, Virginia, 23669, United States",
+  "kind": "building",
+  "at": "2026-12-28"
+ },
+ "ware creek district, new kent county, virginia": {
+  "raw": "Ware Creek District, New Kent County, Virginia",
+  "q": "Ware Creek District, New Kent County, Virginia",
+  "status": "ok",
+  "lat": 37.49747,
+  "lon": -76.99905,
+  "prec": "broader",
+  "matched": "New Kent County, Virginia",
+  "osm": "relation/2534194",
+  "display": "New Kent County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "ware creek, new kent, virginia": {
+  "raw": "Ware Creek, New Kent, Virginia",
+  "q": "Ware Creek, New Kent, Virginia",
+  "status": "ok",
+  "lat": 37.44861,
+  "lon": -76.76124,
+  "prec": "exact",
+  "matched": "Ware Creek, New Kent, Virginia",
+  "osm": "way/930647779",
+  "display": "Ware Creek, James City County, Virginia, United States",
+  "kind": "river",
+  "at": "2026-12-28"
+ },
+ "warren county, virginia": {
+  "raw": "Warren Co., VA",
+  "q": "Warren County, Virginia",
+  "status": "ok",
+  "lat": 38.89686,
+  "lon": -78.19742,
+  "prec": "exact",
+  "matched": "Warren County, Virginia",
+  "osm": "relation/1633332",
+  "display": "Warren County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-28"
+ },
+ "warwick rd, hilton village, virginia": {
+  "raw": "Warwick Rd., Hilton Village, Virginia",
+  "q": "Warwick Rd, Hilton Village, Virginia",
+  "status": "ok",
+  "lat": 37.03752,
+  "lon": -76.4739,
+  "prec": "exact",
+  "matched": "Warwick Rd, Hilton Village, Virginia",
+  "osm": "way/348075771",
+  "display": "Warwick on the James, Hilton Village, Newport News, Virginia, United States",
+  "kind": "residential",
+  "at": "2026-12-28"
+ },
+ "warwick rd, hilton village, warwick county, virginia": {
+  "raw": "Warwick Rd., Hilton Village, Warwick County, Virginia",
+  "q": "Warwick Rd, Hilton Village, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 37.47769,
+  "lon": -77.47151,
+  "prec": "fuzzy",
+  "matched": "Warwick Rd, Virginia",
+  "osm": "way/300832066",
+  "display": "Warwick Road, The Mews, Southside, Richmond, Virginia, 23224, United States",
+  "kind": "secondary",
+  "at": "2026-12-28"
+ },
+ "warwick road, hilton village, warwick county, virginia": {
+  "raw": "Warwick Road, Hilton Village, Warwick County, Virginia",
+  "q": "Warwick Road, Hilton Village, Warwick County, Virginia",
+  "status": "ok",
+  "lat": 37.47903,
+  "lon": -77.47288,
+  "prec": "fuzzy",
+  "matched": "Warwick Road, Virginia",
+  "osm": "way/46843113",
+  "display": "Warwick Road, Chesterfield Court, Southside, Richmond, Virginia, 23224, United States",
+  "kind": "secondary",
+  "at": "2026-12-28"
+ },
  "warwick swamp baptist church cemetery, hobbsville, chowan county, north carolina": {
   "raw": "Warwick Swamp Baptist Church Cemetery, Hobbsville, Chowan County, NC",
   "q": "Warwick Swamp Baptist Church Cemetery, Hobbsville, Chowan County, North Carolina",
@@ -6099,6 +10161,58 @@
   "display": "Washington, District of Columbia, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "washington, district of columbia": {
+  "raw": "Washington, District of Columbia",
+  "q": "Washington, District of Columbia",
+  "status": "ok",
+  "lat": 38.8951,
+  "lon": -77.03638,
+  "prec": "exact",
+  "matched": "Washington, District of Columbia",
+  "osm": "relation/5396194",
+  "display": "Washington, District of Columbia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "washington, norfolk, virginia": {
+  "raw": "Washington, Norfolk, Virginia",
+  "q": "Washington, Norfolk, Virginia",
+  "status": "ok",
+  "lat": 36.84937,
+  "lon": -76.28995,
+  "prec": "broader",
+  "matched": "Norfolk, Virginia",
+  "osm": "relation/206672",
+  "display": "Norfolk, Virginia, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "washington, washington county, district of columbia": {
+  "raw": "Washington, Washington County, District of Columbia",
+  "q": "Washington, Washington County, District of Columbia",
+  "status": "ok",
+  "lat": 38.80382,
+  "lon": -77.02335,
+  "prec": "exact",
+  "matched": "Washington, Washington County, District of Columbia",
+  "osm": "node/13434567998",
+  "display": "Southeast No. 9 Boundary Stone of the District of Columbia, Anacostia Freeway, Ward 8, Washington, Prince George's County, District of Columbia, 20375, United States",
+  "kind": "historic",
+  "at": "2026-12-28"
+ },
+ "waverly cemetery, waverly, sussex county, virginia": {
+  "raw": "Waverly Cemetery, Waverly, Sussex Co., VA",
+  "q": "Waverly Cemetery, Waverly, Sussex County, Virginia",
+  "status": "ok",
+  "lat": 37.04348,
+  "lon": -77.09524,
+  "prec": "exact",
+  "matched": "Waverly Cemetery, Waverly, Sussex County, Virginia",
+  "osm": "node/356592397",
+  "display": "Waverly Cemetery, Spring Branch Road, Waverly, Sussex County, Virginia, 23890, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
  },
  "waverly, sussex county, virginia": {
   "raw": "Waverly, Sussex Co., VA",
@@ -6139,6 +10253,19 @@
   "kind": "town",
   "at": "2026-10-30"
  },
+ "welch, mcdowell, west virginia": {
+  "raw": "Welch, McDowell, West Virginia",
+  "q": "Welch, McDowell, West Virginia",
+  "status": "ok",
+  "lat": 37.43289,
+  "lon": -81.58444,
+  "prec": "exact",
+  "matched": "Welch, McDowell, West Virginia",
+  "osm": "relation/240088",
+  "display": "Welch, McDowell County, West Virginia, United States",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "west frankfort, franklin county, illinois": {
   "raw": "West Frankfort, Franklin Co., IL",
   "q": "West Frankfort, Franklin County, Illinois",
@@ -6177,6 +10304,32 @@
   "display": "West Virginia, United States",
   "kind": "state",
   "at": "2026-10-18"
+ },
+ "western branch baptist church cemetery, holy neck, suffolk, virginia": {
+  "raw": "Western Branch Baptist Church Cemetery, Holy Neck, Suffolk, VA",
+  "q": "Western Branch Baptist Church Cemetery, Holy Neck, Suffolk, Virginia",
+  "status": "ok",
+  "lat": 36.59205,
+  "lon": -76.82078,
+  "prec": "broader",
+  "matched": "Holy Neck, Suffolk, Virginia",
+  "osm": "way/41547289",
+  "display": "Holy Neck Pond, Cleopus, Suffolk, Virginia, United States",
+  "kind": "water",
+  "at": "2026-12-28"
+ },
+ "western branch hundred, prince georges county, maryland": {
+  "raw": "Western Branch Hundred, Prince George's County, Maryland",
+  "q": "Western Branch Hundred, Prince George's County, Maryland",
+  "status": "ok",
+  "lat": 38.80393,
+  "lon": -76.85187,
+  "prec": "broader",
+  "matched": "Prince George's County, Maryland",
+  "osm": "relation/936412",
+  "display": "Prince George's County, Maryland, United States",
+  "kind": "county",
+  "at": "2026-12-28"
  },
  "westhall, suffolk, england": {
   "raw": "Westhall, Suffolk, England",
@@ -6243,6 +10396,19 @@
   "kind": "town",
   "at": "2026-12-22"
  },
+ "wickford, essex, england": {
+  "raw": "Wickford, Essex, England",
+  "q": "Wickford, Essex, England",
+  "status": "ok",
+  "lat": 51.61139,
+  "lon": 0.52444,
+  "prec": "exact",
+  "matched": "Wickford, Essex, England",
+  "osm": "node/26500288",
+  "display": "Wickford, Basildon, Essex, England, SS11 8GB, United Kingdom",
+  "kind": "town",
+  "at": "2026-12-28"
+ },
  "williamsburg, virginia": {
   "raw": "Williamsburg, VA",
   "q": "Williamsburg, Virginia",
@@ -6255,6 +10421,32 @@
   "display": "Williamsburg, Virginia, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "wilmington, delaware": {
+  "raw": "Wilmington, Delaware",
+  "q": "Wilmington, Delaware",
+  "status": "ok",
+  "lat": 39.73833,
+  "lon": -75.55275,
+  "prec": "exact",
+  "matched": "Wilmington, Delaware",
+  "osm": "relation/369472",
+  "display": "Wilmington, New Castle County, Delaware, United States",
+  "kind": "city",
+  "at": "2026-12-28"
+ },
+ "wilmington, new castle county, delaware": {
+  "raw": "Wilmington, New Castle Co., Delaware",
+  "q": "Wilmington, New Castle County, Delaware",
+  "status": "ok",
+  "lat": 39.73833,
+  "lon": -75.55275,
+  "prec": "exact",
+  "matched": "Wilmington, New Castle County, Delaware",
+  "osm": "relation/369472",
+  "display": "Wilmington, New Castle County, Delaware, United States",
+  "kind": "city",
+  "at": "2026-12-28"
  },
  "wilmington, north carolina": {
   "raw": "Wilmington, North Carolina",
@@ -6308,6 +10500,19 @@
   "kind": "town",
   "at": "2026-12-26"
  },
+ "winnisimmet, massachusetts": {
+  "raw": "Winnisimmet, Massachusetts",
+  "q": "Winnisimmet, Massachusetts",
+  "status": "ok",
+  "lat": 42.38936,
+  "lon": -71.03979,
+  "prec": "exact",
+  "matched": "Winnisimmet, Massachusetts",
+  "osm": "way/29883373",
+  "display": "Winnisimmet Park, Chelsea, Suffolk County, Massachusetts, United States",
+  "kind": "park",
+  "at": "2026-12-28"
+ },
  "winston-salem, forsyth county, north carolina": {
   "raw": "Winston-Salem, Forsyth Co., NC",
   "q": "Winston-Salem, Forsyth County, North Carolina",
@@ -6321,6 +10526,32 @@
   "kind": "city",
   "at": "2026-12-26"
  },
+ "winton, hertford county, north carolina": {
+  "raw": "Winton, Hertford County, North Carolina",
+  "q": "Winton, Hertford County, North Carolina",
+  "status": "ok",
+  "lat": 36.39571,
+  "lon": -76.9319,
+  "prec": "exact",
+  "matched": "Winton, Hertford County, North Carolina",
+  "osm": "relation/179700",
+  "display": "Winton, Hertford County, North Carolina, 27986, United States",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "wisconsin": {
+  "raw": "Wisconsin",
+  "q": "Wisconsin",
+  "status": "ok",
+  "lat": 44.4309,
+  "lon": -89.68846,
+  "prec": "exact",
+  "matched": "Wisconsin",
+  "osm": "relation/165466",
+  "display": "Wisconsin, United States",
+  "kind": "state",
+  "at": "2026-12-28"
+ },
  "wittens fort, virginia": {
   "raw": "Wittens Fort, VA",
   "q": "Wittens Fort, Virginia",
@@ -6333,6 +10564,58 @@
   "display": "Wittens Fort, Tazewell County, Virginia, 25621, United States",
   "kind": "locality",
   "at": "2026-10-18"
+ },
+ "woolpit, suffolk, england": {
+  "raw": "Woolpit, Suffolk, England",
+  "q": "Woolpit, Suffolk, England",
+  "status": "ok",
+  "lat": 52.22477,
+  "lon": 0.88809,
+  "prec": "exact",
+  "matched": "Woolpit, Suffolk, England",
+  "osm": "relation/4873672",
+  "display": "Woolpit, Mid Suffolk, Suffolk, England, United Kingdom",
+  "kind": "village",
+  "at": "2026-12-28"
+ },
+ "wythe district, elizabeth city, virginia": {
+  "raw": "Wythe District, Elizabeth City, Virginia",
+  "q": "Wythe District, Elizabeth City, Virginia",
+  "status": "ok",
+  "lat": 36.8605,
+  "lon": -76.30698,
+  "prec": "broader",
+  "matched": "Elizabeth City, Virginia",
+  "osm": "way/398991892",
+  "display": "Elizabeth River Trail - Atlantic City Spur, Norfolk, Virginia, 23507, United States",
+  "kind": "road",
+  "at": "2026-12-28"
+ },
+ "wythe magisterial district, elizabeth city, virginia": {
+  "raw": "Wythe Magisterial District, Elizabeth City, Virginia",
+  "q": "Wythe Magisterial District, Elizabeth City, Virginia",
+  "status": "ok",
+  "lat": 36.8605,
+  "lon": -76.30698,
+  "prec": "broader",
+  "matched": "Elizabeth City, Virginia",
+  "osm": "way/398991892",
+  "display": "Elizabeth River Trail - Atlantic City Spur, Norfolk, Virginia, 23507, United States",
+  "kind": "road",
+  "at": "2026-12-28"
+ },
+ "wythe, elizabeth city, virginia": {
+  "raw": "Wythe, Elizabeth City, Virginia",
+  "q": "Wythe, Elizabeth City, Virginia",
+  "status": "ok",
+  "lat": 37.00324,
+  "lon": -76.37779,
+  "prec": "exact",
+  "matched": "Wythe (near Elizabeth City, Virginia)",
+  "osm": "node/158619928",
+  "display": "Wythe, Hampton, Virginia, 23661, United States",
+  "kind": "suburb",
+  "at": "2026-12-28"
  },
  "yale, sussex county, virginia": {
   "raw": "Yale, Sussex Co., VA",
@@ -6359,5 +10642,18 @@
   "display": "Yorktown, York County, Virginia, 23690, United States",
   "kind": "town",
   "at": "2026-10-18"
+ },
+ "zion methodist church, seaford, york county, virginia": {
+  "raw": "Zion Methodist Church, Seaford, York County, Virginia",
+  "q": "Zion Methodist Church, Seaford, York County, Virginia",
+  "status": "ok",
+  "lat": 37.19514,
+  "lon": -76.43368,
+  "prec": "exact",
+  "matched": "Zion Methodist Church, Seaford, York County, Virginia",
+  "osm": "way/370055793",
+  "display": "Zion United Methodist Church, 2109, Seaford Road, Seaford Shores, Seaford, York County, Virginia, 23696, United States",
+  "kind": "amenity",
+  "at": "2026-12-28"
  }
 }

@@ -536,8 +536,128 @@
    "label": "Indian Woods section, Southampton Co., VA",
    "note": "the Indian Woods section of Southampton County; exact spot not known",
    "source": "OpenStreetMap Nominatim, Indian Woods Trail, Southampton County (the geocoder matched the road, so this is approximate)"
-  }
+  },
+  "electric ave, wythe magisterial district, elizabeth city county, virginia": {
+  "lat": 37.00324,
+  "lon": -76.37779,
+  "approx": 1,
+  "label": "Wythe, Hampton (then Elizabeth City County), Virginia",
+  "note": "Wythe Magisterial District was in Elizabeth City County, now Hampton. The geocoder had matched Electric Avenue in Fairfax County.",
+  "source": "Wythe neighborhood, Hampton, Virginia"
  },
+  "926 f st, copeland park, elizabeth city county, virginia": {
+  "lat": 36.9775,
+  "lon": -76.42977,
+  "approx": 1,
+  "label": "Copeland Park, Newport News, Virginia",
+  "note": "Copeland Park is a Newport News neighborhood. The geocoder had matched F Street in Martinsville.",
+  "source": "Copeland Park, Newport News, Virginia"
+ },
+  "warwick rd, hilton village, warwick county, virginia": {
+  "lat": 37.0335,
+  "lon": -76.459,
+  "approx": 1,
+  "label": "Hilton Village, Newport News, Virginia",
+  "note": "Warwick Road in Hilton Village, then Warwick County, now Newport News. The geocoder had matched Warwick Road in Richmond.",
+  "source": "Hilton Village Historic District (NRHP), Newport News, Virginia"
+ },
+  "warwick road, hilton village, warwick county, virginia": {
+  "lat": 37.0335,
+  "lon": -76.459,
+  "approx": 1,
+  "label": "Hilton Village, Newport News, Virginia",
+  "note": "Warwick Road in Hilton Village, then Warwick County, now Newport News. The geocoder had matched Warwick Road in Richmond.",
+  "source": "Hilton Village Historic District (NRHP), Newport News, Virginia"
+ },
+  "hilton, warwick county, virginia": {
+  "lat": 37.0335,
+  "lon": -76.459,
+  "approx": 1,
+  "label": "Hilton, Newport News (then Warwick County), Virginia",
+  "note": "Hilton is the Hilton Village area of Newport News, then Warwick County. The geocoder had matched a hotel in Richmond.",
+  "source": "Hilton Village Historic District (NRHP), Newport News, Virginia"
+ },
+  "newport district, warwick county, virginia": {
+  "lat": 37.0761,
+  "lon": -76.522,
+  "approx": 1,
+  "label": "Newport District, Warwick County (now Newport News), Virginia",
+  "note": "Newport District was a magisterial district of Warwick County, now part of Newport News. The geocoder had matched a street in Washington, D.C.",
+  "source": "Warwick County (now Newport News), Virginia"
+ },
+  "newport district, warwick, virginia": {
+  "lat": 37.0761,
+  "lon": -76.522,
+  "approx": 1,
+  "label": "Newport District, Warwick County (now Newport News), Virginia",
+  "note": "Newport District was a magisterial district of Warwick County, now part of Newport News. The geocoder had matched a site in Richmond.",
+  "source": "Warwick County (now Newport News), Virginia"
+ },
+  "newport magisterial district, warwick county, virginia": {
+  "lat": 37.0761,
+  "lon": -76.522,
+  "approx": 1,
+  "label": "Newport Magisterial District, Warwick County (now Newport News), Virginia",
+  "note": "Newport Magisterial District was in Warwick County, now part of Newport News. The geocoder had fallen back to the center of Virginia.",
+  "source": "Warwick County (now Newport News), Virginia"
+ },
+  "newport magisterial district, warwick, virginia": {
+  "lat": 37.0761,
+  "lon": -76.522,
+  "approx": 1,
+  "label": "Newport Magisterial District, Warwick County (now Newport News), Virginia",
+  "note": "Newport Magisterial District was in Warwick County, now part of Newport News. The geocoder had matched Warwick in Richmond.",
+  "source": "Warwick County (now Newport News), Virginia"
+ },
+  "rfd #1, hilton village, warwick county, virginia": {
+  "lat": 37.0335,
+  "lon": -76.459,
+  "approx": 1,
+  "label": "Hilton Village, Newport News (then Warwick County), Virginia",
+  "note": "Rural route out of Hilton Village, then Warwick County, now Newport News. The geocoder had fallen back to the center of Virginia.",
+  "source": "Hilton Village Historic District (NRHP), Newport News, Virginia"
+ },
+  "elizabeth buxton hospital": {
+  "lat": 36.9775,
+  "lon": -76.42977,
+  "approx": 1,
+  "label": "Elizabeth Buxton Hospital, Chesapeake Avenue, Newport News, Virginia",
+  "note": "Elizabeth Buxton Hospital stood on Chesapeake Avenue in Newport News; it later became Mary Immaculate Hospital. The geocoder had not found it.",
+  "source": "Daily Press, 8 May 1992, hospital founders article"
+ },
+  "pine ave, hilton, warwick county, virginia": {
+  "lat": 37.0335,
+  "lon": -76.459,
+  "approx": 1,
+  "label": "Hilton, Newport News (then Warwick County), Virginia",
+  "note": "Pine Avenue at Hilton, then Warwick County, now Newport News. The geocoder had matched a Pine Avenue in the Salters Creek area of Newport News.",
+  "source": "Hilton Village Historic District (NRHP), Newport News, Virginia"
+ },
+  "ward 3, newport news, newport news city, newport news city, virginia": {
+  "lat": 36.9775,
+  "lon": -76.42977,
+  "approx": 1,
+  "label": "Newport News, Virginia",
+  "note": "Ward 3 of the City of Newport News. The geocoder had matched Ward Drive in Hampton.",
+  "source": "Newport News, Virginia"
+ },
+  "wythe district, elizabeth city, virginia": {
+  "lat": 37.00324,
+  "lon": -76.37779,
+  "approx": 1,
+  "label": "Wythe, Hampton (then Elizabeth City County), Virginia",
+  "note": "Wythe District was in Elizabeth City County, now Hampton. The geocoder had matched a trail in Norfolk.",
+  "source": "Wythe neighborhood, Hampton, Virginia"
+ },
+  "wythe magisterial district, elizabeth city, virginia": {
+  "lat": 37.00324,
+  "lon": -76.37779,
+  "approx": 1,
+  "label": "Wythe, Hampton (then Elizabeth City County), Virginia",
+  "note": "Wythe Magisterial District was in Elizabeth City County, now Hampton. The geocoder had matched a trail in Norfolk.",
+  "source": "Wythe neighborhood, Hampton, Virginia"
+ }
+},
  "queries": {
   "fort drewry, virginia": "Drewry's Bluff, Virginia",
   "newsoms village, southampton county, virginia": "Newsoms, Southampton County, Virginia",

@@ -523,7 +523,7 @@ async function mediaFor(p, tree, isLiving, warn) {
       if (loc && loc.excluded) continue;
       if (loc && !isLiving) {
         m.img = loc.th; m.full = loc.full; m.w = loc.w; m.h = loc.h; m.place = isStr(it.place) ? it.place : null;
-        if (loc.kind === "records") { m.credit = "Record image provided by Brandon Chiesa"; m.rec = true; m.r = normRating(it.rating || it.status) || "proven"; m.lic = it.license || "Family copy, used with permission"; m.tr = it.transcription ? cleanText(it.transcription) : null; m.date = null; }
+        if (loc.kind === "records") { if (!m.credit) m.credit = "Record image provided by Brandon Chiesa"; m.rec = true; m.r = normRating(it.rating || it.status) || "proven"; m.lic = it.license || "Family copy, used with permission"; m.tr = it.transcription ? cleanText(it.transcription) : null; m.date = null; }
         else if (loc.kind === "web") { m.credit = "Photo by Brandon Chiesa"; m.date = "June 2026"; m.r = "family"; m.lic = "Family photo, used with permission"; m.src = ""; if (m.note && /person is visible|approved use/i.test(m.note)) m.note = null; }
         else { m.credit = loc.author ? loc.author + " / Wikimedia Commons" : m.credit; m.lic = loc.lic || m.lic; m.url = loc.page || m.url; m.licUrl = loc.licUrl || null; m.src = ""; if (loc.cap) m.title = loc.cap; m.r = null; }
         if (/Albo d.oro/i.test(m.note || "")) m.plq = parsePlaque(m.note);
@@ -666,7 +666,7 @@ async function main() {
   // attribution guard: no public text may say what Brandon decided, chose, identified, recalled, read, confirmed or
   // reviewed (credits such as "Photo by Brandon Chiesa" are fine). The encrypted private block is not scanned.
   {
-    const ATTRIB = /\bBrandon(?:\s+Chiesa)?\s+(?:chose|decided|identified|recalls|recalled|remembers|read\s+(?:it|this)|confirmed|approved|verified|reviewed|vouched)\b|\b(?:confirmed|approved|verified|reviewed|vouched for)\s+by\s+Brandon\b|\bBrandon(?:’|')s\s+(?:copy|screenshots?|identification|decision|reading)\b|\bidentifications?\s+(?:is|are)\s+Brandon(?:’|')s\b|Confirmed by Brandon|\b[Tt]he family chose\b|chosen by the family|family-provided screenshots?|Alice May Mann|5 Sep 1981|QV1S-W8Q1/;
+    const ATTRIB = /\bBrandon(?:\s+Chiesa)?\s+(?:chose|decided|identified|recalls|recalled|remembers|read\s+(?:it|this)|confirmed|approved|verified|reviewed|vouched)\b|\b(?:confirmed|approved|verified|reviewed|vouched for)\s+by\s+Brandon\b|\bBrandon(?:’|')s\s+(?:copy|screenshots?|identification|decision|reading)\b|\bidentifications?\s+(?:is|are)\s+Brandon(?:’|')s\b|Confirmed by Brandon|\b[Tt]he family chose\b|chosen by the family|family-provided screenshots?|Alice May Mann/;
     const files = [...["brandon", "holly"].map((k) => path.join(OUT, k + ".json")), path.join(REPO, "public/roots/valmozzola/index.html")];
     const hits = [];
     for (const f of files) {

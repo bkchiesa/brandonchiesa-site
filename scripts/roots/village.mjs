@@ -125,8 +125,8 @@ export function parsePlaque(note) {
 export async function writeVillagePage({ repo, people, rawPeople, lib, plaque }) {
   const P = Object.fromEntries(people.map((p) => [p.id, p]));
   // captions for Brandon's photos: the researchers' titles from the tree's media entries
-  const titles = new Map(), trans = new Map();
-  for (const p of rawPeople) for (const m of p.media || []) if (m && m.file) { const b = path.basename(m.file); if (m.title && !titles.has(b)) titles.set(b, m.title); if (m.transcription && !trans.has(b)) trans.set(b, m.transcription); }
+  const titles = new Map(), trans = new Map(), credits = new Map();
+  for (const p of rawPeople) for (const m of p.media || []) if (m && m.file) { const b = path.basename(m.file); if (m.title && !titles.has(b)) titles.set(b, m.title); if (m.transcription && !trans.has(b)) trans.set(b, m.transcription); if (typeof m.credit === "string" && m.credit.trim() && !credits.has(b)) credits.set(b, m.credit.trim()); }
   const imgs = lib.all();
   const mine = (pl) => imgs.filter((x) => x.kind === "web" && x.place === pl).sort((a, b) => a.name.localeCompare(b.name));
   const commons = imgs.filter((x) => x.kind === "commons").sort((a, b) => ["san-siro", "branzone", "san-martino", "valmozzola"].indexOf(a.place) - ["san-siro", "branzone", "san-martino", "valmozzola"].indexOf(b.place) || a.name.localeCompare(b.name));
@@ -152,14 +152,14 @@ export async function writeVillagePage({ repo, people, rawPeople, lib, plaque })
   const recs = imgs.filter((x) => x.kind === "records");
   const recCredit = "Record image provided by Brandon Chiesa";
   const rfig = (x, cls, alt) => { const cap = titles.get(x.name) || x.name; const tr = trans.get(x.name);
-    return `<figure class="vb-item ${cls}"><button type="button" class="vg-open" data-full="/roots/${esc(x.full)}" data-w="${x.w}" data-h="${x.h}" aria-label="Open: ${esc(cap)}"><img src="/roots/${esc(x.th)}" width="${x.tw}" height="${x.thh}" loading="lazy" alt="${esc(alt || cap)}"></button><figcaption><b>${esc(cap)}</b>${x.kind === "web" ? tag("family") : tag("proven")}<small class="vg-credit">${x.kind === "web" ? brandonCredit + "; identified as the birthplace from the birth act’s house number" : recCredit}</small>${tr ? `<p class="vb-tr">${esc(tr)}</p>` : ""}</figcaption></figure>`; };
+    return `<figure class="vb-item ${cls}"><button type="button" class="vg-open" data-full="/roots/${esc(x.full)}" data-w="${x.w}" data-h="${x.h}" aria-label="Open: ${esc(cap)}"><img src="/roots/${esc(x.th)}" width="${x.tw}" height="${x.thh}" loading="lazy" alt="${esc(alt || cap)}"></button><figcaption><b>${esc(cap)}</b>${x.kind === "web" ? tag("family") : tag("proven")}<small class="vg-credit">${x.kind === "web" ? brandonCredit + "; identified as the birthplace from the birth act’s house number" : esc(credits.get(x.name) || recCredit)}</small>${tr ? `<p class="vb-tr">${esc(tr)}</p>` : ""}</figcaption></figure>`; };
   const bornPair = (pl, pid, label, houseNo, actLabel) => {
     const h = imgs.find((x) => x.kind === "web" && x.place === pl && /birthplace/.test(x.name)), a = recs.find((x) => x.place === pl && /^nati-/.test(x.name));
     if (!h && !a) return "";
     return `<div class="vb-pair"><h3>${who(P, pid, label)} · ${esc(houseNo)}</h3><div class="vb-row" data-lbg="born">${h ? rfig(h, "house") : ""}${a ? rfig(a, "act", "Birth act " + actLabel) : ""}</div></div>`; };
   const bornHTML = [bornPair("san-siro", "joseph-chiesa-1886", "Giuseppe (Joseph) Chiesa", "San Siro no. 10, born 2 March 1886", "Nati 1886 no. 12"),
     bornPair("san-martino", "marianna-ferretti-1885", "Marianna Ferretti", "San Martino no. 6, born 5 May 1885", "Nati 1885 no. 34")].join("");
-  const marr = recs.filter((x) => /marriage/.test(x.name)).sort((a, b) => (/front/.test(a.name) ? 0 : 1) - (/front/.test(b.name) ? 0 : 1));
+  const marr = recs.filter((x) => x.place === "new-york" && /marriage/.test(x.name)).sort((a, b) => (/front/.test(a.name) ? 0 : 1) - (/front/.test(b.name) ? 0 : 1));
   const marrHTML = marr.length ? `<div class="vb-marr"><h3>The marriage record, Manhattan 1915</h3><p>${who(P, "joseph-chiesa-1886", "Giuseppe Chiesa")} and ${who(P, "marianna-ferretti-1885", "Marianna Ferretti")}, both from Valmozzola, married in New York on <b>21 October 1915</b> at the church of Our Lady of Pompei, Manhattan ${tag("proven")}. ${src("NYC Certificate and Record of Marriage no. 24034")}</p><div class="vb-row" data-lbg="marr">${marr.map((x) => rfig(x, "act", titles.get(x.name))).join("")}</div></div>` : "";
 
   const pl = plaque;
