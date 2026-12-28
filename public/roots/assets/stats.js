@@ -288,6 +288,238 @@
     return n + suf + " century";
   }
 
+  const OCC_CATEGORIES = [
+    { id: "farming", label: "Farming & Agriculture", re: /\b(farmer|farming|farm labou?rer|agricoltore|agricoltrice|coltivatore|planter|overseer|agricultur)/i },
+    { id: "trades", label: "Skilled Trades", re: /\b(carpenter|blacksmith|miller|mugnaio|wheelwright|builder|contractor|mason|cooper|weaver|tailor|forgem[ae]n|hammermen)/i },
+    { id: "business", label: "Business & Commerce", re: /\b(merchant|clerk|grocer|grocery|salesman|store|accountant|shop)/i },
+    { id: "maritime", label: "Maritime & Shipyard", re: /\b(shipyard|shipfitter|sailor|mariner|seaman|naval)/i },
+    { id: "culinary", label: "Hospitality & Culinary", re: /\b(chef|cook)\b/i },
+    { id: "public", label: "Education, Clergy & Public Service", re: /\b(teacher|minister|pastor|preacher|postmaster|lawyer|judge|senator|justice|supervisor|civil service)/i },
+    { id: "technical", label: "Engineering & Technical", re: /\b(engineer|mechanic|electrician|veterinar|technical)/i },
+    { id: "military", label: "Military", re: /\b(soldier|army|artillery|enlisted|coast artillery)/i },
+    { id: "labor", label: "Labor & Transport", re: /\b(labou?rer|highway|driver|foreman)/i },
+    { id: "health", label: "Health & Care", re: /\b(nurse|hospital|physician|doctor)\b/i },
+  ];
+  const OCC_WORD = /\b(farmer|farming|farm labou?rer|agricoltore|agricoltrice|coltivatore|planter|overseer|carpenter|blacksmith|miller|mugnaio|wheelwright|builder|contractor|mason|cooper|merchant|clerk|grocer|salesman|accountant|chef|cook|teacher|minister|pastor|preacher|postmaster|lawyer|judge|nurse|engineer|mechanic|shipfitter|shipyard|soldier|labou?rer|foreman|veterinar\w*|occupation)\b/i;
+
+  function isPublicDeceased(person) {
+    return !!(person && !person.liv);
+  }
+
+  function recordTexts(person) {
+    const out = [];
+    for (const o of person.occ || []) out.push({ kind: "occ", text: o.t || "", year: o.y || null, place: o.p || null, source: o.s || null, rating: o.r || null });
+    for (const e of person.ev || []) out.push({ kind: e.k === "Occupation" ? "occ-event" : "event", text: e.t || "", year: e.y || null, place: null, source: null, rating: e.r || null });
+    for (const f of person.facts || []) out.push({ kind: "fact", text: f.t || "", year: null, place: null, source: f.s || null, rating: f.r || null });
+    for (const n of person.notes || []) out.push({ kind: "note", text: typeof n === "string" ? n : String(n || ""), year: null, place: null, source: null, rating: null });
+    return out.filter((row) => row.text);
+  }
+
+  function yearFromText(text, hint) {
+    if (hint) {
+      const m = String(hint).match(YEAR_RE);
+      if (m && +m[1] <= 2019) return +m[1];
+    }
+    const cleaned = String(text || "").replace(/\b\d{1,2}\s+[A-Za-z]{3,9}\s+20[2-9]\d\b/g, " ").replace(/\b20[2-9]\d\b/g, " ");
+    const parsed = parseGenealogyDate(cleaned);
+    return parsed.year && parsed.year <= 2019 ? parsed.year : null;
+  }
+
+  function eraOf(year) {
+    if (!year) return "Year not stated";
+    if (year < 1800) return "Before 1800";
+    if (year < 1900) return "1800–1899";
+    if (year < 1950) return "1900–1949";
+    return "1950 and later";
+  }
+
+  function occupationCategory(text) {
+    for (const cat of OCC_CATEGORIES) if (cat.re.test(text)) return cat;
+    return { id: "other", label: "Other documented work" };
+  }
+
+  function normalizeOccupation(text) {
+    const t = String(text || "").replace(/\s+/g, " ").trim();
+    if (/\b(agricoltore|agricoltrice|coltivatore)\b/i.test(t) || /^farmer\b/i.test(t) || /\bfarmer\b/i.test(t) && !/farm labou?rer/i.test(t)) return "Farmer";
+    if (/farm labou?rer/i.test(t)) return "Farm laborer";
+    if (/\bchef\b/i.test(t)) return "Chef";
+    if (/\bcook\b/i.test(t)) return "Cook";
+    if (/\bmiller|mugnaio\b/i.test(t)) return "Miller";
+    if (/\bwheelwright\b/i.test(t)) return "Wheelwright";
+    if (/\b(building contractor|builder)\b/i.test(t)) return "Builder";
+    if (/\bblacksmith|forgem[ae]n|hammermen\b/i.test(t)) return "Blacksmith";
+    if (/\bmechanic/i.test(t)) return "Mechanic";
+    if (/\bmerchant\b/i.test(t)) return "Merchant";
+    if (/\bpostmaster\b/i.test(t)) return "Postmaster";
+    if (/\bteacher\b/i.test(t)) return "Teacher";
+    if (/\bnurse\b/i.test(t)) return "Nurse";
+    if (/\baccountant\b/i.test(t)) return "Accountant";
+    if (/\blawyer\b/i.test(t)) return "Lawyer";
+    if (/\boverseer\b/i.test(t)) return "Overseer";
+    if (/\bblacksmith\b/i.test(t)) return "Blacksmith";
+    const quoted = t.match(/occupation\s+['"]([^'"]+)['"]/i);
+    if (quoted) return quoted[1].replace(/\s+/g, " ").trim();
+    const lead = t.split(/[;(]/)[0].replace(/\s+·.*$/, "").trim();
+    if (/^at enlistment\b/i.test(lead)) return "Documented occupation";
+    return lead.length > 48 ? lead.slice(0, 46) + "…" : lead || "Documented occupation";
+  }
+
+  function occupationAboutSomeoneElse(text) {
+    const t = String(text || "");
+    if (/\b(father|mother|parents?|witness(?:es)?)\b.{0,50}\b(farmer|agricoltore|coltivatore|labou?rer|merchant)\b/i.test(t)
+      && !/\b(civilian occupation|by occupation|retired farmer|owns his farm|occupation)\b/i.test(t)
+      && !/^\s*(farmer|cook|chef|miller)/i.test(t)) return true;
+    if (/\bson of\b.{0,40}\bfarmer\b/i.test(t) && !/\b(he|she|himself|herself)\b.{0,20}\bfarmer\b/i.test(t)) return true;
+    return false;
+  }
+
+  function selfOccupationText(row) {
+    const t = row.text;
+    if (row.kind === "occ" || row.kind === "occ-event") return true;
+    if (occupationAboutSomeoneElse(t)) return false;
+    if (/\bcivilian occupation\b/i.test(t) || /\bby occupation\b/i.test(t) || /\bretired farmer\b/i.test(t)) return true;
+    if (/\bowns (his|her|their) farm\b/i.test(t) || /\bowning (his|her) farm\b/i.test(t)) return true;
+    if (/\b\d{1,3},?\s+(farmer|labou?rer|merchant|carpenter|blacksmith)\b/i.test(t)) return true;
+    if (/\baged?\s+\d{1,3},?\s+(farmer|agricoltore|coltivatore|agricoltrice)\b/i.test(t)) return true;
+    if (/\b\d{1,3},\s*(agricoltore|coltivatore|agricoltrice)\b/i.test(t)) return true;
+    if (/^\s*(farmer|cook|chef|miller|merchant|teacher|nurse)\b/i.test(t)) return true;
+    if (/\b(cook|chef) at\b/i.test(t)) return true;
+    return false;
+  }
+
+  function extractOccupations(person) {
+    if (!isPublicDeceased(person)) return [];
+    const found = [];
+    const seen = new Set();
+    for (const row of recordTexts(person)) {
+      if (!selfOccupationText(row)) continue;
+      const raw = row.text.replace(/\s+·\s+[^·]+$/, "");
+      const chunks = (row.kind === "occ" || row.kind === "occ-event")
+        ? raw.split(/\s*;\s*/).map((s) => s.trim()).filter((s) => OCC_WORD.test(s) || /^(farmer|chef|cook|miller|lawyer|nurse|teacher|merchant|clerk|accountant|postmaster|soldier|overseer|wheelwright)/i.test(s))
+        : [raw];
+      for (const chunk of chunks) {
+        if (!OCC_WORD.test(chunk) && row.kind !== "occ" && row.kind !== "occ-event") continue;
+        if (!OCC_WORD.test(chunk)) continue;
+        if (occupationAboutSomeoneElse(chunk) && row.kind !== "occ") continue;
+        const label = normalizeOccupation(chunk);
+        const key = label.toLowerCase();
+        if (seen.has(key + "|" + (row.year || ""))) continue;
+        seen.add(key + "|" + (row.year || ""));
+        const cat = occupationCategory(chunk + " " + label);
+        found.push({
+          id: person.id,
+          name: person.n,
+          label,
+          category: cat.id,
+          categoryLabel: cat.label,
+          year: yearFromText(chunk, row.year),
+          place: row.place,
+          source: row.source,
+          rating: row.rating,
+          fact: chunk.length > 220 ? chunk.slice(0, 218) + "…" : chunk,
+        });
+      }
+    }
+    return found;
+  }
+
+  function propertyKind(text) {
+    const t = String(text || "");
+    if (/\bmortgage/i.test(t)) return "mortgage";
+    if (/\breal estate\s*\$|\bpersonal (estate|property)\s*\$|\bfarmer,\s*\$[\d,]+|\bworth \$[\d,]+ in land\b/i.test(t)) return "censusEstate";
+    if (/\b(owns|owning|owned)\b.{0,20}\b(farm|home|house)\b|\brenter\b|\bhome value\b|\bmonthly rent\b/i.test(t)) return "home";
+    if (/\bno patent\b/i.test(t)) return null;
+    if (/\b\d[\d,]*\s*-?\s*acres?\b|\bpatent\b.{0,40}\bacres?\b|\bquit rent\b|\bdeeded\b.{0,40}\bacres?\b/i.test(t)) return "land";
+    if (/\bwill (written|dated)\b|\bprobated\b|\bestate inventory\b|\bleaves land\b|\bsharing land\b/i.test(t)) return "willEstate";
+    if (/\bowner of\b|\boperated a .{0,40}business\b|\bgrocery merchant\b|\bmanaged a .{0,40}store\b|\binsurance and real estate\b/i.test(t)) return "business";
+    return null;
+  }
+
+  const PROPERTY_LABELS = {
+    land: "Land patents, deeds & acreage",
+    censusEstate: "Census real & personal estate",
+    home: "Home, farm ownership & tenure",
+    mortgage: "Mortgage records",
+    willEstate: "Wills & estate papers",
+    business: "Business ownership",
+  };
+
+  function extractPropertySnapshots(person) {
+    if (!isPublicDeceased(person)) return [];
+    const found = [];
+    const seen = new Set();
+    for (const row of recordTexts(person)) {
+      if (row.kind === "note") continue;
+      if (/^Round \d+/i.test(row.text) || /\bR\d+:/.test(row.text) || /\bAdded r\d+/i.test(row.text) || /^\d{1,2}\s+[A-Za-z]{3,9}\s+20\d\d:/.test(row.text) || /^Sibling of\b/i.test(row.text) || /^An earlier\b/i.test(row.text)) continue;
+      const kind = propertyKind(row.text);
+      if (!kind) continue;
+      if (kind === "censusEstate" && /\bmarried\b.{0,80}\b(farmer worth|personal property)\b/i.test(row.text)) continue;
+      if (kind === "willEstate" && /^(son|daughter|child) of\b/i.test(row.text)) continue;
+      if (kind === "willEstate" && (/\b(father|mother|husband)'s will\b|\bin father'?s will\b/i.test(row.text))
+        && !/\b(his|her) will\b|\bwill (written|dated)\b/i.test(row.text)) continue;
+      const fact = row.text.length > 260 ? row.text.slice(0, 258) + "…" : row.text;
+      const key = kind + "|" + person.id + "|" + fact.replace(/\s+·\s+.*$/, "").slice(0, 70).toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      found.push({
+        id: person.id,
+        name: person.n,
+        kind,
+        kindLabel: PROPERTY_LABELS[kind],
+        year: yearFromText(row.text, row.year),
+        fact,
+        source: row.source,
+        rating: row.rating,
+        place: row.place,
+      });
+    }
+    return found;
+  }
+
+  function computeWorkHistory(people) {
+    const deceased = (people || []).filter(isPublicDeceased);
+    const occupations = [];
+    const snapshots = [];
+    for (const p of deceased) {
+      occupations.push(...extractOccupations(p));
+      snapshots.push(...extractPropertySnapshots(p));
+    }
+    const peopleWithOcc = new Set(occupations.map((o) => o.id));
+    const labelMap = new Map();
+    const catMap = new Map();
+    const eraMap = new Map();
+    for (const row of occupations) {
+      bump(labelMap, row.label.toLowerCase(), row.id, row.label);
+      const cat = catMap.get(row.category) || { id: row.category, label: row.categoryLabel, ids: [], count: 0 };
+      if (!cat.ids.includes(row.id)) { cat.ids.push(row.id); cat.count += 1; }
+      catMap.set(row.category, cat);
+      const era = eraOf(row.year);
+      const er = eraMap.get(era) || { label: era, ids: [], count: 0 };
+      if (!er.ids.includes(row.id)) { er.ids.push(row.id); er.count += 1; }
+      eraMap.set(era, er);
+    }
+    const kindOrder = ["land", "censusEstate", "home", "mortgage", "willEstate", "business"];
+    const groups = kindOrder.map((kind) => {
+      const items = snapshots.filter((s) => s.kind === kind).sort((a, b) => (a.year || 9999) - (b.year || 9999) || a.name.localeCompare(b.name));
+      return { kind, label: PROPERTY_LABELS[kind], n: items.length, items: items.slice(0, 12) };
+    });
+    return {
+      occupations: {
+        n: peopleWithOcc.size,
+        records: occupations.length,
+        top: topCounts(labelMap, 12),
+        categories: [...catMap.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label)),
+        eras: ["Before 1800", "1800–1899", "1900–1949", "1950 and later", "Year not stated"].map((label) => eraMap.get(label)).filter(Boolean),
+        people: [...peopleWithOcc],
+      },
+      property: {
+        n: snapshots.length,
+        people: new Set(snapshots.map((s) => s.id)).size,
+        groups,
+      },
+    };
+  }
+
   function resolvePeople(people, getPerson) {
     return (people || []).map((p) => {
       const v = getPerson ? getPerson(p.id) : p;
@@ -524,6 +756,7 @@
       earliest,
       span,
       monthNames: MONTH_NAMES,
+      work: computeWorkHistory(resolved),
     };
   }
 
@@ -534,6 +767,7 @@
     canUsePrivate, personBirth, personDeath,
     marriageDatesFromPerson, firstMarriage,
     birthRegion, centuryLabel,
+    extractOccupations, extractPropertySnapshots, computeWorkHistory,
     computeFamilyStats,
   };
 });

@@ -5,6 +5,7 @@
 
 const VIZ_IDS = ["fan", "timeline", "map", "3d", "stats"];
 let statsOpen = { kind: null, key: null };
+let statsWorkTab = "occupations";
 const BRANCH = ["#b0893c", "#5d6b3b", "#1e2d47", "#8a5a2b", "#7a2e24", "#4a5160", "#6a4c7a", "#2c6b6b"];
 const STCOL = { proven: "#8d9a63", probable: "#dcc58f", compiled: "#9b9585", hypothesis: "#d07060", family: "#7f93b5", claim: "#b08ab8", living: "#cbbd96" };
 const ORIGIN_COL = { Italy: "#c4a15a", Virginia: "#6f8a4a", "New York": "#7f93b5", England: "#b07060", Other: "#8a8474", Unknown: "#6d675c", Living: "#cbbd96" };
@@ -675,6 +676,38 @@ function statsRank(rows, kind) {
     return `<li><button type="button" class="st-rankbtn${open ? " on" : ""}" data-kind="${kind}" data-key="${R().esc(r.key)}"><span class="st-n">${i + 1}</span><b>${R().esc(r.label)}</b><em>${r.count}</em></button>${open ? `<div class="st-people">${people}</div>` : ""}</li>`;
   }).join("")}</ol>`;
 }
+function statsWorkHTML(st) {
+  const work = st.work || { occupations: { n: 0, top: [], categories: [], eras: [] }, property: { n: 0, people: 0, groups: [] } };
+  const occ = work.occupations;
+  const prop = work.property;
+  const tab = statsWorkTab === "property" ? "property" : "occupations";
+  const occBody = !occ.n
+    ? `<p class="st-empty">No deceased-person occupations are recorded in this tree’s public data.</p>`
+    : `<p class="st-sub">Documented occupations and trades from deceased public records · ${statsN(occ.n)} people · ${occ.records} occupation lines</p>
+       <h4>Grouped trades</h4>
+       <div class="st-chips">${occ.categories.map((c) => {
+         const open = statsOpen.kind === "occ-cat" && statsOpen.key === c.id;
+         return `<button type="button" class="chip${open ? " on" : ""}" data-kind="occ-cat" data-key="${R().esc(c.id)}">${R().esc(c.label)} <span class="cnt">${c.count}</span></button>${open ? `<div class="st-people">${c.ids.map((id) => statsPersonBtn(id)).join("")}</div>` : ""}`;
+       }).join("")}</div>
+       <h4>Most often recorded occupations</h4>
+       ${statsRank(occ.top, "occ-label")}
+       ${occ.eras.length ? `<h4>Era of the occupation record</h4>${statsBars(occ.eras.map((e) => ({ label: e.label, count: e.count })))}` : ""}`;
+  const propBody = !prop.n
+    ? `<p class="st-empty">No property, land, or estate snapshots are recorded in this tree’s public data.</p>`
+    : `<p class="st-sub">Documented property milestones from deceased public records · ${statsN(prop.n)} snapshots · ${prop.people} people. Values are shown as the records state them.</p>
+       ${prop.groups.filter((g) => g.n).map((g) => `<div class="st-propgroup"><h4 class="st-proph">${R().esc(g.label)} · ${statsN(g.n)}</h4>${g.items.map((item) => `<article class="st-snap"><button type="button" class="st-person" data-id="${R().esc(item.id)}"><b>${R().esc(item.name)}</b><small>${item.year ? item.year : "Year not stated"}${item.place ? " · " + R().esc(item.place) : ""}</small></button><p>${R().esc(item.fact)}</p>${item.source ? `<small class="st-cite">${R().esc(String(item.source).slice(0, 180))}</small>` : ""}${item.rating ? `<span class="rt ${R().esc(item.rating)}">${R().esc(item.rating)}</span>` : ""}</article>`).join("")}</div>`).join("")}
+       ${prop.groups.some((g) => !g.n) ? `<p class="st-empty">No records in this tree for: ${prop.groups.filter((g) => !g.n).map((g) => g.label).join("; ")}.</p>` : ""}`;
+  return `<section class="st-work" id="stWork">
+      <div class="st-workhd">
+        <div><h3>Occupations &amp; Property History</h3><p class="st-sub">Factual extracts from deceased public records only. Living relatives are left out of these counts.</p></div>
+        <div class="st-tabs" role="tablist" aria-label="Occupations and property">
+          <button type="button" class="chip${tab === "occupations" ? " on" : ""}" data-worktab="occupations" role="tab" aria-selected="${tab === "occupations"}">Occupations &amp; Trades</button>
+          <button type="button" class="chip${tab === "property" ? " on" : ""}" data-worktab="property" role="tab" aria-selected="${tab === "property"}">Property, Land &amp; Estates</button>
+        </div>
+      </div>
+      <div class="st-card">${tab === "occupations" ? occBody : propBody}</div>
+    </section>`;
+}
 function drawStats() {
   const el = rootEl();
   const S = window.RootsStats;
@@ -827,13 +860,18 @@ function drawStats() {
           <div class="st-people">${st.military.people.map((r) => statsPersonBtn(r.id, (r.wars || []).join(", ") || "Military record")).join("") || `<p class="st-empty">No military records in the public data.</p>`}</div>
         </section>
       </div>
+      ${statsWorkHTML(st)}
     </div>
     <div class="vizlegend"><span>Tap a name to open the person card</span><span>Tap a ranked name or date to list the matching relatives</span><span>Approximate, ranged, and unclear dates stay out of the exact-day counts</span></div>`;
 
   el.querySelectorAll(".st-person").forEach((b) => b.addEventListener("click", () => R().openPerson(b.dataset.id)));
-  el.querySelectorAll(".st-rankbtn").forEach((b) => b.addEventListener("click", () => {
+  el.querySelectorAll(".st-rankbtn, .st-chips [data-kind]").forEach((b) => b.addEventListener("click", () => {
     const kind = b.dataset.kind, key = b.dataset.key;
     statsOpen = statsOpen.kind === kind && statsOpen.key === key ? { kind: null, key: null } : { kind, key };
+    drawStats();
+  }));
+  el.querySelectorAll("[data-worktab]").forEach((b) => b.addEventListener("click", () => {
+    statsWorkTab = b.dataset.worktab;
     drawStats();
   }));
   const wrap = $("#stWrap");

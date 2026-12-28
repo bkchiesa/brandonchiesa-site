@@ -17,6 +17,9 @@ const Stats = (globalThis as unknown as { RootsStats: {
   parsePersonName: (name: string) => { first: string; middle: string[]; last: string };
   firstMarriage: (person: Record<string, unknown>) => { parsed: { year: number | null; month: number | null; day: number | null } } | null;
   computeFamilyStats: (people: unknown[], opts?: { kidsOf?: (id: string) => string[] }) => any;
+  extractOccupations: (person: Record<string, unknown>) => Array<{ id: string; label: string }>;
+  extractPropertySnapshots: (person: Record<string, unknown>) => Array<{ id: string; kind: string; fact: string }>;
+  computeWorkHistory: (people: unknown[]) => any;
 } }).RootsStats;
 
 function load(tree: "brandon" | "holly") {
@@ -140,6 +143,56 @@ describe("Roots stats on the published trees", () => {
       const livingIds = new Set(data.people.filter((p: { liv?: boolean }) => p.liv).map((p: { id: string }) => p.id));
       for (const row of stats.longevity) expect(livingIds.has(row.id)).toBe(false);
       for (const group of stats.sharedBirthdays) for (const id of group.ids) expect(livingIds.has(id)).toBe(false);
+      expect(stats.work.occupations.n).toBeGreaterThan(5);
+      for (const id of stats.work.occupations.people) expect(livingIds.has(id)).toBe(false);
+      for (const group of stats.work.property.groups) for (const item of group.items) expect(livingIds.has(item.id)).toBe(false);
     });
   }
+});
+
+describe("Roots occupation and property extraction", () => {
+  const deceased = {
+    id: "farmer-1",
+    n: "Charles Howell",
+    liv: false,
+    occ: [{ t: "Farmer, owns his farm", y: "1900", s: "1900 census" }],
+    facts: [
+      { t: "Born at San Siro; his father Domenico (56, farmer) registered the birth", s: "birth act" },
+      { t: "Patent 226 acres Amherst, 22 Nov 1781", s: "land patent" },
+      { t: "Farmer (real estate $2,000; personal property $12,000)", s: "1860 census" },
+    ],
+    ev: [{ y: 1910, t: "a farmer on an owned, mortgaged farm", k: null }],
+  };
+  const living = {
+    id: "living-9",
+    n: "Living Farmer",
+    liv: true,
+    occ: [{ t: "Farmer", y: "1990" }],
+    facts: [{ t: "Patent 100 acres and real estate $9,000" }],
+  };
+
+  it("reads occupations and property from deceased records and ignores a parent's occupation", () => {
+    const occ = Stats.extractOccupations(deceased);
+    expect(occ.some((row) => row.label === "Farmer")).toBe(true);
+    expect(occ.every((row) => row.id === "farmer-1")).toBe(true);
+    const child = {
+      id: "child-1",
+      n: "Joseph Chiesa",
+      liv: false,
+      facts: [{ t: "Born at San Siro; registered by his father Domenico Chiesa (56, farmer)." }],
+    };
+    expect(Stats.extractOccupations(child)).toEqual([]);
+    const snaps = Stats.extractPropertySnapshots(deceased);
+    expect(snaps.some((row) => row.kind === "land" && /226 acres/.test(row.fact))).toBe(true);
+    expect(snaps.some((row) => row.kind === "censusEstate")).toBe(true);
+    expect(snaps.some((row) => row.kind === "mortgage")).toBe(true);
+  });
+
+  it("never counts living people in occupation or property history, even if records are present", () => {
+    expect(Stats.extractOccupations(living)).toEqual([]);
+    expect(Stats.extractPropertySnapshots(living)).toEqual([]);
+    const work = Stats.computeWorkHistory([deceased, living]);
+    expect(work.occupations.people).toEqual(["farmer-1"]);
+    expect(work.property.groups.flatMap((g) => g.items.map((item) => item.id))).not.toContain("living-9");
+  });
 });
