@@ -29,13 +29,20 @@ describe("Roots public data privacy", () => {
 
   it("visualization assets stay decoupled from hardcoded people", () => {
     const views = readFileSync(new URL("../../public/roots/assets/views.js", import.meta.url), "utf8");
+    const stats = readFileSync(new URL("../../public/roots/assets/stats.js", import.meta.url), "utf8");
     const html = readFileSync(new URL("../../public/roots/index.html", import.meta.url), "utf8");
+    const holly = readFileSync(new URL("../../public/roots/holly/index.html", import.meta.url), "utf8");
     const app = readFileSync(new URL("../../public/roots/assets/app.js", import.meta.url), "utf8");
     expect(html).toContain("/roots/assets/views.js");
+    expect(html).toContain("/roots/assets/stats.js");
+    expect(holly).toContain("/roots/assets/stats.js");
     expect(html).toContain("/roots/assets/vendor/three.min.js");
     expect(views).toContain("window.Roots");
+    expect(views).toContain('viz === "stats"');
     expect(views).not.toMatch(/pietro-chiesa|living-5/);
+    expect(stats).not.toMatch(/pietro-chiesa|living-5/);
     expect(app).toContain('const DEFAULT_VIZ = "fan"');
     expect(app).toContain('viz: DEFAULT_VIZ');
+    expect(app).toContain('{ id: "stats", label: "Stats"');
   });
 });

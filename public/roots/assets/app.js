@@ -264,6 +264,7 @@ const VIZ = [
   { id: "timeline", label: "Lifespan Timeline", short: "Timeline", icon: "timeline" },
   { id: "map", label: "Migration Map", short: "Map", icon: "pin" },
   { id: "3d", label: "3D Constellation", short: "3D", icon: "cube" },
+  { id: "stats", label: "Stats", short: "Stats", icon: "stats" },
 ];
 function vizMenuHTML() {
   return VIZ.map((v) => `<button type="button" class="vizbtn${(state.viz || DEFAULT_VIZ) === v.id ? " on" : ""}" role="tab" aria-selected="${(state.viz || DEFAULT_VIZ) === v.id}" data-viz="${v.id}" title="${esc(v.label)}">${I[v.icon] || ""}<span class="vl">${esc(v.label)}</span><span class="vs">${esc(v.short)}</span></button>`).join("");
@@ -1045,7 +1046,7 @@ function bindUI() {
   addEventListener("hashchange", handleHash);
 }
 function openVizSheet() {
-  const h = `<div class="flt-h"><span class="bi">${I.views}</span><h3>Visualizations</h3></div><div class="flt-sub">Switch views without losing search, filters, or the open person card. Links keep the current view.</div><div class="vizsheet">${VIZ.map((v) => `<button type="button" class="vizcard${state.viz === v.id ? " on" : ""}" data-viz="${v.id}">${I[v.icon] || ""}<span><b>${esc(v.label)}</b><small>${esc({ tree: "The zoomable family chart", fan: "Ancestor rings around a focal person", timeline: "Who lived at the same time", map: "Places and generational migration", "3d": "Interactive WebGL family constellation" }[v.id])}</small></span></button>`).join("")}</div>`;
+  const h = `<div class="flt-h"><span class="bi">${I.views}</span><h3>Visualizations</h3></div><div class="flt-sub">Switch views without losing search, filters, or the open person card. Links keep the current view.</div><div class="vizsheet">${VIZ.map((v) => `<button type="button" class="vizcard${state.viz === v.id ? " on" : ""}" data-viz="${v.id}">${I[v.icon] || ""}<span><b>${esc(v.label)}</b><small>${esc({ tree: "The zoomable family chart", fan: "Ancestor rings around a focal person", timeline: "Who lived at the same time", map: "Places and generational migration", "3d": "Interactive WebGL family constellation", stats: "Birthdays, names, longevity, and other family figures" }[v.id])}</small></span></button>`).join("")}</div>`;
   openLayer("views", h, "narrow half");
   $("#layer").querySelectorAll("[data-viz]").forEach((b) => b.addEventListener("click", () => { closeLayer(); setViz(b.dataset.viz); }));
   setTab("views");

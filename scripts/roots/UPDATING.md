@@ -80,7 +80,7 @@ The build script maps each record's `status` to the PDF key:
 
 Edit `public/roots/assets/style.css` and `app.js`. These are plain files with no build step.
 
-The visualization menu (Radial Fan, Living Tree, Lifespan Timeline, Migration Map, 3D Constellation) lives in `public/roots/assets/views.js`. Radial Fan is the default view on `/roots/` and `/roots/holly/`. A hash or query such as `#view=tree` or `?view=3d` opens that visualization instead. Every view reads the same `public/roots/data/*.json` files, so a `build-data.mjs` run feeds all of them. Three.js is vendored at `public/roots/assets/vendor/three.min.js`.
+The visualization menu (Radial Fan, Living Tree, Lifespan Timeline, Migration Map, 3D Constellation, Stats) lives in `public/roots/assets/views.js`. Family Stats helpers live in `public/roots/assets/stats.js` and compute every figure from the loaded `public/roots/data/*.json` files, including the Occupations & Property History section. That section uses deceased public records only. Radial Fan is the default view on `/roots/` and `/roots/holly/`. A hash or query such as `#view=tree`, `#view=stats`, or `?view=3d` opens that visualization instead. Every view reads the same JSON, so a `build-data.mjs` run feeds all of them. Living people's private dates stay out of the stats unless the family password has unlocked them. Three.js is vendored at `public/roots/assets/vendor/three.min.js`.
 
 ## Search engines
 
