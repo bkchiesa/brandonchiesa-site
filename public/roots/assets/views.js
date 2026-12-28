@@ -1,9 +1,10 @@
-/* Roots visualizations: radial fan, lifespan timeline, migration map, 3D constellation.
+/* Roots visualizations: radial fan, lifespan timeline, migration map, 3D constellation, family stats.
    Reads window.Roots (loaded from /roots/data/<tree>.json). No tree data is hardcoded here. */
 (function () {
 "use strict";
 
-const VIZ_IDS = ["fan", "timeline", "map", "3d"];
+const VIZ_IDS = ["fan", "timeline", "map", "3d", "stats"];
+let statsOpen = { kind: null, key: null };
 const BRANCH = ["#b0893c", "#5d6b3b", "#1e2d47", "#8a5a2b", "#7a2e24", "#4a5160", "#6a4c7a", "#2c6b6b"];
 const STCOL = { proven: "#8d9a63", probable: "#dcc58f", compiled: "#9b9585", hypothesis: "#d07060", family: "#7f93b5", claim: "#b08ab8", living: "#cbbd96" };
 const ORIGIN_COL = { Italy: "#c4a15a", Virginia: "#6f8a4a", "New York": "#7f93b5", England: "#b07060", Other: "#8a8474", Unknown: "#6d675c", Living: "#cbbd96" };
@@ -120,6 +121,7 @@ function show(viz) {
   else if (viz === "timeline") drawTimeline();
   else if (viz === "map") drawMap();
   else if (viz === "3d") draw3d();
+  else if (viz === "stats") drawStats();
 }
 function refresh() {
   if (current === "3d" && three) { paint3d(); return; }
@@ -139,6 +141,10 @@ function focus(id) {
     if (row) row.scrollIntoView({ block: "center", behavior: "smooth" });
   } else if (current === "3d" && three) flyTo(id);
   else if (current === "map") highlightMapPerson(id);
+  else if (current === "stats") {
+    const node = rootEl() && rootEl().querySelector(`[data-id="${CSS.escape(id)}"]`);
+    if (node) node.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
 }
 
 // ---------- Radial fan ----------
@@ -442,7 +448,7 @@ function colorFor(id, mode) {
 function draw3d() {
   const el = rootEl();
   if (!webglOK() || !window.THREE) {
-    el.innerHTML = `<div class="vizfallback"><h3>3D view unavailable</h3><p>This browser does not support WebGL, so the constellation cannot be drawn. Use Living Tree, Radial Fan, Timeline, or the Migration Map instead.</p></div>`;
+    el.innerHTML = `<div class="vizfallback"><h3>3D view unavailable</h3><p>This browser does not support WebGL, so the constellation cannot be drawn. Use Living Tree, Radial Fan, Timeline, the Migration Map, or Family Stats instead.</p></div>`;
     return;
   }
   el.innerHTML = `<div class="vizhud dark">
@@ -638,6 +644,202 @@ function bind3d() {
   c.addEventListener("wheel", (e) => { e.preventDefault(); if (!three) return; three.radius = Math.max(12, Math.min(220, three.radius * Math.exp(e.deltaY * 0.0014))); three.fly = null; }, { passive: false });
   c.addEventListener("contextmenu", (e) => e.preventDefault());
   window.addEventListener("resize", resize3d);
+}
+
+// ---------- Family stats ----------
+function statsN(n) { return `n = ${n}`; }
+function statsNum(v, digits) {
+  if (v == null || Number.isNaN(v)) return "—";
+  return digits == null ? String(v) : Number(v).toFixed(digits);
+}
+function statsPersonBtn(id, extra) {
+  const p = R().P[id]; if (!p) return "";
+  const years = personYears(id);
+  return `<button type="button" class="st-person${dimClass(id)}" data-id="${R().esc(id)}"><b>${R().esc(p.n)}</b>${extra ? `<small>${extra}</small>` : years ? `<small>${R().esc(years)}</small>` : ""}</button>`;
+}
+function statsBars(rows, maxHint) {
+  const max = Math.max(1, maxHint || 0, ...rows.map((r) => r.count || r.average || 0));
+  return `<div class="st-bars">${rows.map((r) => {
+    const val = r.count != null ? r.count : r.average;
+    const w = Math.max(2, ((val || 0) / max) * 100);
+    const label = r.label || r.key;
+    const right = r.count != null ? r.count : (r.average == null ? "—" : r.average);
+    return `<div class="st-bar"><span>${R().esc(label)}</span><i style="width:${w}%"></i><em>${right}${r.n != null ? ` · ${statsN(r.n)}` : ""}</em></div>`;
+  }).join("")}</div>`;
+}
+function statsRank(rows, kind) {
+  if (!rows.length) return `<p class="st-empty">No documented names in this sample.</p>`;
+  return `<ol class="st-rank">${rows.map((r, i) => {
+    const open = statsOpen.kind === kind && statsOpen.key === r.key;
+    const people = open ? r.ids.map((id) => statsPersonBtn(id)).join("") : "";
+    return `<li><button type="button" class="st-rankbtn${open ? " on" : ""}" data-kind="${kind}" data-key="${R().esc(r.key)}"><span class="st-n">${i + 1}</span><b>${R().esc(r.label)}</b><em>${r.count}</em></button>${open ? `<div class="st-people">${people}</div>` : ""}</li>`;
+  }).join("")}</ol>`;
+}
+function drawStats() {
+  const el = rootEl();
+  const S = window.RootsStats;
+  if (!S) {
+    el.innerHTML = `<div class="vizfallback"><h3>Stats unavailable</h3><p>The family stats helpers did not load.</p></div>`;
+    return;
+  }
+  const prevWrap = el.querySelector("#stWrap");
+  const keepScroll = prevWrap ? prevWrap.scrollTop : 0;
+  const people = R().D.people.map((p) => R().view_(p.id));
+  const st = S.computeFamilyStats(people, { kidsOf: R().kidsOf });
+  const who = R().TREE === "holly" ? "Holly’s" : "Brandon’s";
+  const privacy = st.totals.unlocked
+    ? "Family view is on, so unlocked living records are included where they exist."
+    : "Living relatives stay private: date, age, marriage, birthplace, and military figures use deceased records only. Names and sex still include living people, because those fields are public.";
+  const oldest = st.longevity[0];
+  const sexM = st.sex.malePct, sexF = st.sex.femalePct, sexU = st.sex.unknownPct;
+  const cert = st.certainty;
+  const certRows = [
+    { label: "Proven", count: cert.proven },
+    { label: "Probable", count: cert.probable },
+    { label: "Compiled", count: cert.compiled },
+    { label: "Hypothesis", count: cert.hypothesis },
+    { label: "Family-provided", count: cert.family },
+  ].filter((r) => r.count);
+  el.innerHTML = `<div class="vizhud">
+      <div class="vizhud-l"><b>Family Stats</b><span>${who} tree · ${st.totals.people} people · ${st.totals.deceased} deceased · ${st.totals.living} living</span></div>
+      <div class="vizhud-r"><span class="st-privnote">${st.totals.livingLocked} living records locked</span></div>
+    </div>
+    <div class="st-wrap" id="stWrap">
+      <p class="st-lead">${privacy} Every figure is computed from the loaded tree data, and sample sizes are shown as <i>n</i>.</p>
+      <div class="st-kpis">
+        <div><b>${statsNum(st.ageAtDeath.average, 1)}</b><span>Average age at death</span><small>${statsN(st.ageAtDeath.n)}</small></div>
+        <div><b>${oldest ? oldest.age : "—"}</b><span>Oldest documented life</span><small>${oldest ? R().esc(oldest.name) : statsN(0)}</small></div>
+        <div><b>${statsNum(st.childrenPerMother.average, 1)}</b><span>Children per mother</span><small>${statsN(st.childrenPerMother.n)}</small></div>
+        <div><b>${statsNum(st.ageAtMarriage.average, 1)}</b><span>Average age at marriage</span><small>${statsN(st.ageAtMarriage.n)}</small></div>
+        <div><b>${st.span ? st.span.centuries : "—"}</b><span>Centuries spanned</span><small>${st.span ? st.span.from + "–" + st.span.to : "no dated span"}</small></div>
+        <div><b>${st.immigrants.n}</b><span>Documented immigrants</span><small>${st.immigrants.compiled ? st.immigrants.compiled + " compiled only" : "from the records"}</small></div>
+      </div>
+
+      <div class="st-grid">
+        <section class="st-card">
+          <h3>Male and female</h3>
+          <p class="st-sub">Known sex on the public tree · ${statsN(st.sex.n)}</p>
+          <div class="st-split" role="img" aria-label="Male ${sexM} percent, female ${sexF} percent">
+            <i class="m" style="width:${sexM}%"></i><i class="f" style="width:${sexF}%"></i><i class="u" style="width:${sexU}%"></i>
+          </div>
+          <div class="st-splitlab"><span><i class="m"></i>Male ${st.sex.male} · ${sexM}%</span><span><i class="f"></i>Female ${st.sex.female} · ${sexF}%</span>${st.sex.unknown ? `<span><i class="u"></i>Unspecified ${st.sex.unknown} · ${sexU}%</span>` : ""}</div>
+        </section>
+
+        <section class="st-card">
+          <h3>Average age at death</h3>
+          <p class="st-sub">Documented birth and death years · living people excluded</p>
+          <div class="st-mini">
+            <div><b>${statsNum(st.ageAtDeath.average, 1)}</b><span>All documented</span><small>${statsN(st.ageAtDeath.n)}</small></div>
+            <div><b>${statsNum(st.ageAtDeath.adults.average, 1)}</b><span>Adults 18+</span><small>${statsN(st.ageAtDeath.adults.n)}</small></div>
+            <div><b>${statsNum(st.ageAtDeath.male.average, 1)}</b><span>Male</span><small>${statsN(st.ageAtDeath.male.n)}</small></div>
+            <div><b>${statsNum(st.ageAtDeath.female.average, 1)}</b><span>Female</span><small>${statsN(st.ageAtDeath.female.n)}</small></div>
+          </div>
+        </section>
+
+        <section class="st-card">
+          <h3>Average age at marriage</h3>
+          <p class="st-sub">First documented marriage with a birth year · ${statsN(st.ageAtMarriage.n)}</p>
+          <div class="st-mini">
+            <div><b>${statsNum(st.ageAtMarriage.average, 1)}</b><span>Overall</span><small>${statsN(st.ageAtMarriage.n)}</small></div>
+            <div><b>${statsNum(st.ageAtMarriage.male.average, 1)}</b><span>Male</span><small>${statsN(st.ageAtMarriage.male.n)}</small></div>
+            <div><b>${statsNum(st.ageAtMarriage.female.average, 1)}</b><span>Female</span><small>${statsN(st.ageAtMarriage.female.n)}</small></div>
+          </div>
+        </section>
+
+        <section class="st-card">
+          <h3>Who lived the oldest</h3>
+          <p class="st-sub">Documented ages from birth and death years · ${statsN(st.ageAtDeath.n)}</p>
+          <div class="st-people">${st.longevity.map((r) => statsPersonBtn(r.id, `${r.age} years · ${r.birthYear}–${r.deathYear}${r.exact ? "" : " · year-level"}`)).join("") || `<p class="st-empty">No documented lifespans yet.</p>`}</div>
+        </section>
+
+        <section class="st-card">
+          <h3>Most common birthdays</h3>
+          <p class="st-sub">Exact month and day only · ${statsN(st.birthdays.n)}</p>
+          ${st.birthdays.top.length ? `<ol class="st-days">${st.birthdays.top.map((r) => `<li><button type="button" class="st-rankbtn" data-kind="bday" data-key="${R().esc(r.key)}"><b>${R().esc(r.label)}</b><em>${r.count}</em></button>${statsOpen.kind === "bday" && statsOpen.key === r.key ? `<div class="st-people">${r.ids.map((id) => statsPersonBtn(id)).join("")}</div>` : ""}</li>`).join("")}</ol>` : `<p class="st-empty">No exact birthdays in the public records.</p>`}
+          <h4>Birth month</h4>
+          <p class="st-sub">Exact month, with or without a day · ${statsN(st.birthdays.monthN)}</p>
+          ${statsBars(st.birthdays.months)}
+        </section>
+
+        <section class="st-card">
+          <h3>Most common death days</h3>
+          <p class="st-sub">Exact month and day only · ${statsN(st.deathDays.n)}</p>
+          ${st.deathDays.top.length ? `<ol class="st-days">${st.deathDays.top.map((r) => `<li><button type="button" class="st-rankbtn" data-kind="dday" data-key="${R().esc(r.key)}"><b>${R().esc(r.label)}</b><em>${r.count}</em></button>${statsOpen.kind === "dday" && statsOpen.key === r.key ? `<div class="st-people">${r.ids.map((id) => statsPersonBtn(id)).join("")}</div>` : ""}</li>`).join("")}</ol>` : `<p class="st-empty">No exact death days in the public records.</p>`}
+          <h4>Death month</h4>
+          <p class="st-sub">Exact month, with or without a day · ${statsN(st.deathDays.monthN)}</p>
+          ${statsBars(st.deathDays.months)}
+        </section>
+
+        <section class="st-card">
+          <h3>Most common first names</h3>
+          <p class="st-sub">Public names, including living relatives · tap a name to list people</p>
+          ${statsRank(st.firstNames, "first")}
+        </section>
+
+        <section class="st-card">
+          <h3>Most common middle names</h3>
+          <p class="st-sub">Taken from the words between first and last name · maiden names in parentheses are left out</p>
+          ${statsRank(st.middleNames, "middle")}
+        </section>
+
+        <section class="st-card">
+          <h3>Most common surnames</h3>
+          <p class="st-sub">Last public name after titles, nicknames, and suffixes are removed</p>
+          ${statsRank(st.surnames, "last")}
+        </section>
+
+        <section class="st-card">
+          <h3>Children per mother</h3>
+          <p class="st-sub">Documented mothers with at least one child in the tree · ${statsN(st.childrenPerMother.n)}</p>
+          <div class="st-people">${st.childrenPerMother.largest.map((r) => statsPersonBtn(r.id, `${r.children} children`)).join("")}</div>
+        </section>
+
+        <section class="st-card">
+          <h3>Average lifespan by century</h3>
+          <p class="st-sub">Grouped by birth century · documented ages only</p>
+          ${st.lifespanByCentury.length ? statsBars(st.lifespanByCentury.map((c) => ({ label: c.label, average: c.average, n: c.n }))) : `<p class="st-empty">Not enough dated lifespans.</p>`}
+        </section>
+
+        <section class="st-card">
+          <h3>Birthplaces and immigrants</h3>
+          <p class="st-sub">Deceased and unlocked records with a birthplace · ${statsN(st.birthplaces.n)} · immigrants ${st.immigrants.n}</p>
+          ${st.birthplaces.top.length ? statsRank(st.birthplaces.top, "place") : `<p class="st-empty">No public birthplaces recorded.</p>`}
+        </section>
+
+        <section class="st-card">
+          <h3>Shared birthdays</h3>
+          <p class="st-sub">Relatives born on the same exact month and day · ${statsN(st.birthdays.n)}</p>
+          ${st.sharedBirthdays.length ? st.sharedBirthdays.map((g) => `<div class="st-share"><b>${R().esc(g.label)}</b><small>${g.ids.length} people</small><div class="st-people">${g.ids.map((id) => statsPersonBtn(id)).join("")}</div></div>`).join("") : `<p class="st-empty">No shared exact birthdays in this sample.</p>`}
+        </section>
+
+        <section class="st-card">
+          <h3>Earliest documented ancestor</h3>
+          <p class="st-sub">Earliest public birth year, then the span through the latest dated record</p>
+          ${st.earliest ? statsPersonBtn(st.earliest.id, `${st.earliest.approx ? "about " : ""}${st.earliest.year}${st.earliest.yrs ? " · " + st.earliest.yrs : ""}`) : `<p class="st-empty">No dated ancestor yet.</p>`}
+          ${st.span ? `<p class="st-span">${st.span.from} to ${st.span.to} · ${st.span.years} years · ${st.span.centuries} ${st.span.centuries === 1 ? "century" : "centuries"}</p>` : ""}
+        </section>
+
+        <section class="st-card">
+          <h3>Military service and record certainty</h3>
+          <p class="st-sub">Service uses deceased and unlocked records · certainty covers ${statsN(cert.n)} deceased people</p>
+          ${statsBars(certRows, cert.n)}
+          <p class="st-sub" style="margin-top:12px">${st.military.n} people with a military note or war badge</p>
+          <div class="st-people">${st.military.people.map((r) => statsPersonBtn(r.id, (r.wars || []).join(", ") || "Military record")).join("") || `<p class="st-empty">No military records in the public data.</p>`}</div>
+        </section>
+      </div>
+    </div>
+    <div class="vizlegend"><span>Tap a name to open the person card</span><span>Tap a ranked name or date to list the matching relatives</span><span>Approximate, ranged, and unclear dates stay out of the exact-day counts</span></div>`;
+
+  el.querySelectorAll(".st-person").forEach((b) => b.addEventListener("click", () => R().openPerson(b.dataset.id)));
+  el.querySelectorAll(".st-rankbtn").forEach((b) => b.addEventListener("click", () => {
+    const kind = b.dataset.kind, key = b.dataset.key;
+    statsOpen = statsOpen.kind === kind && statsOpen.key === key ? { kind: null, key: null } : { kind, key };
+    drawStats();
+  }));
+  const wrap = $("#stWrap");
+  if (wrap) wrap.scrollTop = keepScroll;
+  const opened = wrap && wrap.querySelector(".st-rankbtn.on");
+  if (opened) opened.scrollIntoView({ block: "nearest" });
 }
 
 window.RootsViews = { attach, show, hide, refresh, applyFilter, focus };
