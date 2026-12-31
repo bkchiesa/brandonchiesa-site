@@ -77,19 +77,6 @@
   "kind": "place",
   "at": "2026-10-18"
  },
- "926 f st, copeland park, elizabeth city county, virginia": {
-  "raw": "926 F St., Copeland Park, Elizabeth City County, Virginia",
-  "q": "926 F St, Copeland Park, Elizabeth City County, Virginia",
-  "status": "ok",
-  "lat": 36.68081,
-  "lon": -79.88901,
-  "prec": "fuzzy",
-  "matched": "926 F St, Virginia",
-  "osm": "way/20587641",
-  "display": "926, F Street, Martinsville, Virginia, 24112, United States",
-  "kind": "place",
-  "at": "2026-12-28"
- },
  "adkin district, mcdowell, west virginia": {
   "raw": "Adkin District, McDowell, West Virginia",
   "q": "Adkin District, McDowell, West Virginia",
@@ -1338,6 +1325,19 @@
   "kind": "city",
   "at": "2026-12-17"
  },
+ "burial planned at emporia cemetery, emporia, virginia": {
+  "raw": "burial planned at Emporia Cemetery, Emporia, VA",
+  "q": "burial planned at Emporia Cemetery, Emporia, Virginia",
+  "status": "ok",
+  "lat": 36.68598,
+  "lon": -77.54248,
+  "prec": "broader",
+  "matched": "Emporia, Virginia",
+  "osm": "node/158585125",
+  "display": "Emporia, Virginia, 23847, United States",
+  "kind": "town",
+  "at": "2026-12-31"
+ },
  "burial readville baptist church cemetery, sussex county, virginia": {
   "raw": "burial Readville Baptist Church Cemetery, Sussex Co., VA",
   "q": "burial Readville Baptist Church Cemetery, Sussex County, Virginia",
@@ -1994,6 +1994,19 @@
   "kind": "town",
   "at": "2026-12-28"
  },
+ "clear fork township, tazewell county, virginia": {
+  "raw": "Clear Fork Township, Tazewell County, Virginia",
+  "q": "Clear Fork Township, Tazewell County, Virginia",
+  "status": "ok",
+  "lat": 37.1236,
+  "lon": -81.56841,
+  "prec": "broader",
+  "matched": "Tazewell County, Virginia",
+  "osm": "relation/2532638",
+  "display": "Tazewell County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-31"
+ },
  "cleveland, ohio": {
   "raw": "Cleveland, Ohio",
   "q": "Cleveland, Ohio",
@@ -2643,25 +2656,6 @@
   "display": "Elams, Warren County, North Carolina, United States",
   "kind": "hamlet",
   "at": "2026-12-13"
- },
- "electric ave, wythe magisterial district, elizabeth city county, virginia": {
-  "raw": "Electric Ave., Wythe Magisterial District, Elizabeth City County, Virginia",
-  "q": "Electric Ave, Wythe Magisterial District, Elizabeth City County, Virginia",
-  "status": "ok",
-  "lat": 38.89802,
-  "lon": -77.22641,
-  "prec": "fuzzy",
-  "matched": "Electric Ave, Virginia",
-  "osm": "way/8830632",
-  "display": "Electric Avenue, Glenmere, Dunn Loring, Fairfax County, Virginia, 22180, United States",
-  "kind": "tertiary",
-  "at": "2026-12-28"
- },
- "elizabeth buxton hospital": {
-  "raw": "Elizabeth Buxton Hospital",
-  "q": "Elizabeth Buxton Hospital",
-  "status": "not-found",
-  "at": "2026-12-28"
  },
  "elizabeth city, north carolina": {
   "raw": "Elizabeth City, NC",
@@ -4444,19 +4438,6 @@
   "kind": "suburb",
   "at": "2026-10-18"
  },
- "hilton, warwick county, virginia": {
-  "raw": "Hilton, Warwick County, Virginia",
-  "q": "Hilton, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 37.54208,
-  "lon": -77.43758,
-  "prec": "fuzzy",
-  "matched": "Hilton, Virginia",
-  "osm": "way/236488155",
-  "display": "Hilton Richmond Downtown, 501, East Grace Street, City Center, Richmond, Virginia, 23219, United States",
-  "kind": "tourism",
-  "at": "2026-12-28"
- },
  "his fathers house at pieve valmozzola, valmozzola, parma, italy": {
   "raw": "his father's house at Pieve Valmozzola, Valmozzola, Parma, Italy",
   "q": "his father's house at Pieve Valmozzola, Valmozzola, Parma, Italy",
@@ -5211,6 +5192,19 @@
   "kind": "amenity",
   "at": "2026-12-28"
  },
+ "ivor cemetery, ivor, virginia": {
+  "raw": "Ivor Cemetery, Ivor, VA",
+  "q": "Ivor Cemetery, Ivor, Virginia",
+  "status": "ok",
+  "lat": 36.90007,
+  "lon": -76.91025,
+  "prec": "exact",
+  "matched": "Ivor Cemetery, Ivor, Virginia",
+  "osm": "way/1118753337",
+  "display": "Ivor Cemetery, Ivor Road, Ivor, Southampton County, Virginia, 23866, United States",
+  "kind": "amenity",
+  "at": "2026-12-31"
+ },
  "ivor, southampton county, virginia": {
   "raw": "Ivor, Southampton Co., VA",
   "q": "Ivor, Southampton County, Virginia",
@@ -5444,6 +5438,32 @@
   "display": "Kecoughtan, Hampton, Virginia, 23668, United States",
   "kind": "neighbourhood",
   "at": "2026-12-28"
+ },
+ "kenbridge heights cemetery, virginia": {
+  "raw": "Kenbridge Heights Cemetery, Virginia",
+  "q": "Kenbridge Heights Cemetery, Virginia",
+  "status": "ok",
+  "lat": 36.96128,
+  "lon": -78.13774,
+  "prec": "exact",
+  "matched": "Kenbridge Heights Cemetery, Virginia",
+  "osm": "way/67309532",
+  "display": "Kenbridge Heights Cemetery, Kenbridge, Lunenburg County, Virginia, United States",
+  "kind": "cemetery",
+  "at": "2026-12-31"
+ },
+ "kenbridge, virginia": {
+  "raw": "Kenbridge, VA",
+  "q": "Kenbridge, Virginia",
+  "status": "ok",
+  "lat": 36.96219,
+  "lon": -78.12526,
+  "prec": "exact",
+  "matched": "Kenbridge, Virginia",
+  "osm": "relation/206979",
+  "display": "Kenbridge, Lunenburg County, Virginia, United States",
+  "kind": "village",
+  "at": "2026-12-31"
  },
  "kenilworth, warwickshire, england": {
   "raw": "Kenilworth, Warwickshire, England",
@@ -6628,32 +6648,6 @@
   "kind": "city",
   "at": "2026-10-18"
  },
- "newport district, warwick county, virginia": {
-  "raw": "Newport District, Warwick County, Virginia",
-  "q": "Newport District, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 38.90791,
-  "lon": -77.04772,
-  "prec": "exact",
-  "matched": "Newport District (near Virginia)",
-  "osm": "way/6057637",
-  "display": "Newport Place Northwest, Dupont Circle, Ward 2, Washington, District of Columbia, 20526, United States",
-  "kind": "residential",
-  "at": "2026-12-28"
- },
- "newport district, warwick, virginia": {
-  "raw": "Newport District, Warwick, Virginia",
-  "q": "Newport District, Warwick, Virginia",
-  "status": "ok",
-  "lat": 37.5339,
-  "lon": -77.4364,
-  "prec": "exact",
-  "matched": "Newport District (near Warwick, Virginia)",
-  "osm": "node/2722730584",
-  "display": "Christopher Newport Cross, Canal Walk, Central Office District, Richmond, Virginia, Richmond, Virginia, 23298, United States",
-  "kind": "historic",
-  "at": "2026-12-28"
- },
  "newport magisterial district, isle of wight, virginia": {
   "raw": "Newport Magisterial District, Isle of Wight, Virginia",
   "q": "Newport Magisterial District, Isle of Wight, Virginia",
@@ -6665,32 +6659,6 @@
   "osm": "node/158313642",
   "display": "Isle of Wight, Isle of Wight County, Virginia, 23397, United States",
   "kind": "village",
-  "at": "2026-12-28"
- },
- "newport magisterial district, warwick county, virginia": {
-  "raw": "Newport Magisterial District, Warwick County, Virginia",
-  "q": "Newport Magisterial District, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 37.12322,
-  "lon": -78.49277,
-  "prec": "region",
-  "matched": "Virginia",
-  "osm": "relation/224042",
-  "display": "Virginia, United States",
-  "kind": "state",
-  "at": "2026-12-28"
- },
- "newport magisterial district, warwick, virginia": {
-  "raw": "Newport Magisterial District, Warwick, Virginia",
-  "q": "Newport Magisterial District, Warwick, Virginia",
-  "status": "ok",
-  "lat": 37.45904,
-  "lon": -77.42276,
-  "prec": "broader",
-  "matched": "Warwick, Virginia",
-  "osm": "node/158295503",
-  "display": "Warwick, Richmond, Virginia, 23234, United States",
-  "kind": "hamlet",
   "at": "2026-12-28"
  },
  "newport news ward 2, newport news, virginia": {
@@ -6874,6 +6842,19 @@
   "display": "North Emporia, Emporia, Virginia, 23847, United States",
   "kind": "quarter",
   "at": "2026-12-28"
+ },
+ "north palm beach, florida": {
+  "raw": "North Palm Beach, FL",
+  "q": "North Palm Beach, Florida",
+  "status": "ok",
+  "lat": 26.82379,
+  "lon": -80.05593,
+  "prec": "exact",
+  "matched": "North Palm Beach, Florida",
+  "osm": "relation/117914",
+  "display": "North Palm Beach, Palm Beach County, Florida, 33408, United States",
+  "kind": "suburb",
+  "at": "2026-12-31"
  },
  "north union, fayette, pennsylvania": {
   "raw": "North Union, Fayette, Pennsylvania",
@@ -7473,6 +7454,19 @@
   "kind": "state",
   "at": "2026-10-30"
  },
+ "peoria, maricopa county, az": {
+  "raw": "Peoria, Maricopa Co., AZ",
+  "q": "Peoria, Maricopa County, AZ",
+  "status": "ok",
+  "lat": 33.61044,
+  "lon": -112.24227,
+  "prec": "exact",
+  "matched": "Peoria, Maricopa County, AZ",
+  "osm": "relation/110691",
+  "display": "Peoria, Maricopa County, Arizona, United States",
+  "kind": "city",
+  "at": "2026-12-31"
+ },
  "perquimans county, north carolina": {
   "raw": "Perquimans County, North Carolina",
   "q": "Perquimans County, North Carolina",
@@ -7633,19 +7627,6 @@
   "osm": "relation/180140",
   "display": "Pilot Mountain, Surry County, North Carolina, United States",
   "kind": "village",
-  "at": "2026-12-28"
- },
- "pine ave, hilton, warwick county, virginia": {
-  "raw": "Pine Ave., Hilton, Warwick County, Virginia",
-  "q": "Pine Ave, Hilton, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 36.99283,
-  "lon": -76.39524,
-  "prec": "fuzzy",
-  "matched": "Pine Ave, Virginia",
-  "osm": "way/691846300",
-  "display": "Pine Avenue, Salters Creek, Newport News, Virginia, 23607, United States",
-  "kind": "residential",
   "at": "2026-12-28"
  },
  "pittsburgh, allegheny county, pa": {
@@ -8155,19 +8136,6 @@
   "kind": "village",
   "at": "2026-12-28"
  },
- "rfd #1, hilton village, warwick county, virginia": {
-  "raw": "R.F.D. #1, Hilton Village, Warwick County, Virginia",
-  "q": "R.F.D. #1, Hilton Village, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 37.12322,
-  "lon": -78.49277,
-  "prec": "fuzzy",
-  "matched": "R.F.D. #1, Virginia",
-  "osm": "relation/224042",
-  "display": "Virginia, United States",
-  "kind": "state",
-  "at": "2026-12-28"
- },
  "rfd 4 box 114, martinsville, virginia": {
   "raw": "RFD 4 Box 114, Martinsville, Virginia",
   "q": "RFD 4 Box 114, Martinsville, Virginia",
@@ -8401,6 +8369,19 @@
   "display": "Rockville, Montgomery County, Maryland, United States",
   "kind": "city",
   "at": "2026-10-30"
+ },
+ "rome, ga": {
+  "raw": "Rome, GA",
+  "q": "Rome, GA",
+  "status": "ok",
+  "lat": 34.25704,
+  "lon": -85.16467,
+  "prec": "exact",
+  "matched": "Rome, GA",
+  "osm": "relation/119515",
+  "display": "Rome, Floyd County, Georgia, United States",
+  "kind": "city",
+  "at": "2026-12-31"
  },
  "rostraver township, westmoreland county, pennsylvania": {
   "raw": "Rostraver Township, Westmoreland County, Pennsylvania",
@@ -9011,6 +8992,19 @@
   "display": "Shenandoah, Page County, Virginia, United States",
   "kind": "town",
   "at": "2026-12-21"
+ },
+ "skippers, greensville county, virginia": {
+  "raw": "Skippers, Greensville Co., VA",
+  "q": "Skippers, Greensville County, Virginia",
+  "status": "ok",
+  "lat": 36.61182,
+  "lon": -77.54665,
+  "prec": "exact",
+  "matched": "Skippers, Greensville County, Virginia",
+  "osm": "node/158259390",
+  "display": "Skippers, Greensville County, Virginia, 23879, United States",
+  "kind": "hamlet",
+  "at": "2026-12-31"
  },
  "smithfield, virginia": {
   "raw": "Smithfield, Virginia",
@@ -10045,19 +10039,6 @@
   "kind": "hamlet",
   "at": "2026-12-28"
  },
- "ward 3, newport news, newport news city, newport news city, virginia": {
-  "raw": "Ward 3, Newport News, Newport News City, Newport News City, Virginia",
-  "q": "Ward 3, Newport News, Newport News City, Newport News City, Virginia",
-  "status": "ok",
-  "lat": 37.02434,
-  "lon": -76.38944,
-  "prec": "exact",
-  "matched": "Ward 3 (near Newport News, Newport News City, Newport News City, Virginia)",
-  "osm": "way/388489664",
-  "display": "3, Ward Drive, Powhatan Park, Wythe, Hampton, Virginia, 23669, United States",
-  "kind": "building",
-  "at": "2026-12-28"
- },
  "ware creek district, new kent county, virginia": {
   "raw": "Ware Creek District, New Kent County, Virginia",
   "q": "Ware Creek District, New Kent County, Virginia",
@@ -10110,32 +10091,6 @@
   "kind": "residential",
   "at": "2026-12-28"
  },
- "warwick rd, hilton village, warwick county, virginia": {
-  "raw": "Warwick Rd., Hilton Village, Warwick County, Virginia",
-  "q": "Warwick Rd, Hilton Village, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 37.47769,
-  "lon": -77.47151,
-  "prec": "fuzzy",
-  "matched": "Warwick Rd, Virginia",
-  "osm": "way/300832066",
-  "display": "Warwick Road, The Mews, Southside, Richmond, Virginia, 23224, United States",
-  "kind": "secondary",
-  "at": "2026-12-28"
- },
- "warwick road, hilton village, warwick county, virginia": {
-  "raw": "Warwick Road, Hilton Village, Warwick County, Virginia",
-  "q": "Warwick Road, Hilton Village, Warwick County, Virginia",
-  "status": "ok",
-  "lat": 37.47903,
-  "lon": -77.47288,
-  "prec": "fuzzy",
-  "matched": "Warwick Road, Virginia",
-  "osm": "way/46843113",
-  "display": "Warwick Road, Chesterfield Court, Southside, Richmond, Virginia, 23224, United States",
-  "kind": "secondary",
-  "at": "2026-12-28"
- },
  "warwick swamp baptist church cemetery, hobbsville, chowan county, north carolina": {
   "raw": "Warwick Swamp Baptist Church Cemetery, Hobbsville, Chowan County, NC",
   "q": "Warwick Swamp Baptist Church Cemetery, Hobbsville, Chowan County, North Carolina",
@@ -10148,6 +10103,19 @@
   "display": "Chowan County, North Carolina, United States",
   "kind": "county",
   "at": "2026-10-30"
+ },
+ "washington parish, westmoreland county, virginia": {
+  "raw": "Washington Parish, Westmoreland County, Virginia",
+  "q": "Washington Parish, Westmoreland County, Virginia",
+  "status": "ok",
+  "lat": 38.11532,
+  "lon": -76.75674,
+  "prec": "broader",
+  "matched": "Westmoreland County, Virginia",
+  "osm": "relation/3070666",
+  "display": "Westmoreland County, Virginia, United States",
+  "kind": "county",
+  "at": "2026-12-31"
  },
  "washington, dc": {
   "raw": "Washington, D.C",
@@ -10226,6 +10194,19 @@
   "display": "Waverly, Sussex County, Virginia, United States",
   "kind": "town",
   "at": "2026-12-13"
+ },
+ "waynesboro, virginia": {
+  "raw": "Waynesboro, VA",
+  "q": "Waynesboro, Virginia",
+  "status": "ok",
+  "lat": 38.06867,
+  "lon": -78.8894,
+  "prec": "exact",
+  "matched": "Waynesboro, Virginia",
+  "osm": "relation/206651",
+  "display": "Waynesboro, Virginia, 22980, United States",
+  "kind": "city",
+  "at": "2026-12-31"
  },
  "welch, browns creek district, mcdowell county, west virginia": {
   "raw": "Welch, Browns Creek District, McDowell Co., West Virginia",
@@ -10576,32 +10557,6 @@
   "osm": "relation/4873672",
   "display": "Woolpit, Mid Suffolk, Suffolk, England, United Kingdom",
   "kind": "village",
-  "at": "2026-12-28"
- },
- "wythe district, elizabeth city, virginia": {
-  "raw": "Wythe District, Elizabeth City, Virginia",
-  "q": "Wythe District, Elizabeth City, Virginia",
-  "status": "ok",
-  "lat": 36.8605,
-  "lon": -76.30698,
-  "prec": "broader",
-  "matched": "Elizabeth City, Virginia",
-  "osm": "way/398991892",
-  "display": "Elizabeth River Trail - Atlantic City Spur, Norfolk, Virginia, 23507, United States",
-  "kind": "road",
-  "at": "2026-12-28"
- },
- "wythe magisterial district, elizabeth city, virginia": {
-  "raw": "Wythe Magisterial District, Elizabeth City, Virginia",
-  "q": "Wythe Magisterial District, Elizabeth City, Virginia",
-  "status": "ok",
-  "lat": 36.8605,
-  "lon": -76.30698,
-  "prec": "broader",
-  "matched": "Elizabeth City, Virginia",
-  "osm": "way/398991892",
-  "display": "Elizabeth River Trail - Atlantic City Spur, Norfolk, Virginia, 23507, United States",
-  "kind": "road",
   "at": "2026-12-28"
  },
  "wythe, elizabeth city, virginia": {
