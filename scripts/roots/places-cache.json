@@ -1702,6 +1702,19 @@
   "kind": "county",
   "at": "2026-10-18"
  },
+ "carrsville, isle of wight county, virginia": {
+  "raw": "Carrsville, Isle of Wight Co., VA",
+  "q": "Carrsville, Isle of Wight County, Virginia",
+  "status": "ok",
+  "lat": 36.71182,
+  "lon": -76.82607,
+  "prec": "exact",
+  "matched": "Carrsville, Isle of Wight County, Virginia",
+  "osm": "node/158550631",
+  "display": "Carrsville, Isle of Wight County, Virginia, 23315, United States",
+  "kind": "village",
+  "at": "2027-01-01"
+ },
  "carrsville, virginia": {
   "raw": "Carrsville, VA",
   "q": "Carrsville, Virginia",
@@ -1779,6 +1792,19 @@
   "display": "Cedar Hill Cemetery, Suffolk, Virginia, United States",
   "kind": "cemetery",
   "at": "2026-12-28"
+ },
+ "cedarwood cemetery, roanoke rapids, halifax county, north carolina": {
+  "raw": "Cedarwood Cemetery, Roanoke Rapids, Halifax Co., NC",
+  "q": "Cedarwood Cemetery, Roanoke Rapids, Halifax County, North Carolina",
+  "status": "ok",
+  "lat": 36.4718,
+  "lon": -77.66527,
+  "prec": "exact",
+  "matched": "Cedarwood Cemetery, Roanoke Rapids, Halifax County, North Carolina",
+  "osm": "way/88887098",
+  "display": "Cedarwood Cemetery, Roanoke Rapids, Halifax County, North Carolina, United States",
+  "kind": "cemetery",
+  "at": "2027-01-01"
  },
  "cemetery at spencers corners, town of north east": {
   "raw": "cemetery at Spencer's Corners, Town of North East",
@@ -3332,6 +3358,19 @@
   "display": "Gary, McDowell County, West Virginia, 24895, United States",
   "kind": "village",
   "at": "2026-12-28"
+ },
+ "gaston, northampton county, north carolina": {
+  "raw": "Gaston, Northampton Co., NC",
+  "q": "Gaston, Northampton County, North Carolina",
+  "status": "ok",
+  "lat": 36.50043,
+  "lon": -77.64498,
+  "prec": "exact",
+  "matched": "Gaston, Northampton County, North Carolina",
+  "osm": "relation/179924",
+  "display": "Gaston, Northampton County, North Carolina, United States",
+  "kind": "village",
+  "at": "2027-01-01"
  },
  "gate of heaven cemetery, new york": {
   "raw": "Gate of Heaven Cemetery, New York",
@@ -6076,6 +6115,19 @@
   "kind": "hamlet",
   "at": "2026-12-28"
  },
+ "mcguire veterans hospital, richmond, virginia": {
+  "raw": "McGuire Veterans Hospital, Richmond, VA",
+  "q": "McGuire Veterans Hospital, Richmond, Virginia",
+  "status": "ok",
+  "lat": 37.49635,
+  "lon": -77.46564,
+  "prec": "exact",
+  "matched": "McGuire Veterans Hospital, Richmond, Virginia",
+  "osm": "way/46843109",
+  "display": "Hunter Holmes McGuire Veterans Administration Medical Center, 1201, Broad Rock Boulevard, Broad Rock, Southside, Richmond, Virginia, 23249, United States",
+  "kind": "amenity",
+  "at": "2027-01-01"
+ },
  "mcmurray, peters twp, washington, pennsylvania": {
   "raw": "McMurray, Peters Twp, Washington, Pennsylvania",
   "q": "McMurray, Peters Twp, Washington, Pennsylvania",
@@ -6375,18 +6427,18 @@
   "kind": "cemetery",
   "at": "2026-12-28"
  },
- "mt horeb church cemetery": {
-  "raw": "Mt. Horeb Church Cemetery",
-  "q": "Mt. Horeb Church Cemetery",
+ "mt horeb church cemetery, southampton county, virginia": {
+  "raw": "Mt. Horeb Church Cemetery, Southampton Co., VA",
+  "q": "Mt. Horeb Church Cemetery, Southampton County, Virginia",
   "status": "ok",
-  "lat": 30.61104,
-  "lon": -83.32373,
-  "prec": "exact",
-  "matched": "Mt. Horeb Church Cemetery",
-  "osm": "way/753965692",
-  "display": "Mount Horeb Church Cemetery, Leland, Madison County, Florida, United States",
-  "kind": "cemetery",
-  "at": "2026-12-28"
+  "lat": 36.69594,
+  "lon": -77.1586,
+  "prec": "broader",
+  "matched": "Southampton County, Virginia",
+  "osm": "relation/2534205",
+  "display": "Southampton County, Virginia, United States",
+  "kind": "county",
+  "at": "2027-01-01"
  },
  "mt riga, new york": {
   "raw": "Mt. Riga, N.Y",
@@ -7141,6 +7193,19 @@
   "display": "Suffolk, Virginia, United States",
   "kind": "city",
   "at": "2026-11-26"
+ },
+ "ohio": {
+  "raw": "Ohio",
+  "q": "Ohio",
+  "status": "ok",
+  "lat": 40.22536,
+  "lon": -82.68814,
+  "prec": "exact",
+  "matched": "Ohio",
+  "osm": "relation/162061",
+  "display": "Ohio, United States",
+  "kind": "state",
+  "at": "2027-01-01"
  },
  "olive branch cemetery, portsmouth, virginia": {
   "raw": "Olive Branch Cemetery, Portsmouth, VA",
@@ -8227,6 +8292,19 @@
   "kind": "village",
   "at": "2026-12-28"
  },
+ "riverside cemetery, courtland, virginia": {
+  "raw": "Riverside Cemetery, Courtland, VA",
+  "q": "Riverside Cemetery, Courtland, Virginia",
+  "status": "ok",
+  "lat": 36.71626,
+  "lon": -77.06802,
+  "prec": "broader",
+  "matched": "Courtland, Virginia",
+  "osm": "relation/206921",
+  "display": "Courtland, Southampton County, Virginia, 23837, United States",
+  "kind": "village",
+  "at": "2027-01-01"
+ },
  "riverside memorial park, norfolk, virginia": {
   "raw": "Riverside Memorial Park, Norfolk, VA",
   "q": "Riverside Memorial Park, Norfolk, Virginia",
@@ -8382,6 +8460,19 @@
   "display": "Rome, Floyd County, Georgia, United States",
   "kind": "city",
   "at": "2026-12-31"
+ },
+ "rosemont cemetery, sedley, virginia": {
+  "raw": "Rosemont Cemetery, Sedley, VA",
+  "q": "Rosemont Cemetery, Sedley, Virginia",
+  "status": "ok",
+  "lat": 36.77433,
+  "lon": -76.9844,
+  "prec": "broader",
+  "matched": "Sedley, Virginia",
+  "osm": "node/157633466",
+  "display": "Sedley, Southampton County, Virginia, 23878, United States",
+  "kind": "village",
+  "at": "2027-01-01"
  },
  "rostraver township, westmoreland county, pennsylvania": {
   "raw": "Rostraver Township, Westmoreland County, Pennsylvania",
@@ -9596,6 +9687,19 @@
   "display": "Thiells, Town of Haverstraw, Rockland County, New York, 10984, United States",
   "kind": "town",
   "at": "2026-10-18"
+ },
+ "thomas memorial baptist church cemetery, drewryville, virginia": {
+  "raw": "Thomas Memorial Baptist Church Cemetery, Drewryville, VA",
+  "q": "Thomas Memorial Baptist Church Cemetery, Drewryville, Virginia",
+  "status": "ok",
+  "lat": 36.71571,
+  "lon": -77.30636,
+  "prec": "broader",
+  "matched": "Drewryville, Virginia",
+  "osm": "node/158374986",
+  "display": "Drewryville, Southampton County, Virginia, 23844, United States",
+  "kind": "hamlet",
+  "at": "2027-01-01"
  },
  "thompson valley, tazewell county, virginia": {
   "raw": "Thompson Valley, Tazewell County, Virginia",
